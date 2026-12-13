@@ -331,6 +331,18 @@ LOCATION:Ísland
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:vetrarhatid-2027@island-dagatal
+DTSTAMP:20261213T032800Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270208
+SUMMARY:Vetrarhátíð
+DESCRIPTION:Ljósahátíð með Safnanótt\, Sundlauganótt og ljósaslóð
+ .
+LOCATION:Höfuðborgarsvæðið
+TRANSP:TRANSPARENT
+URL:https://www.reykjavik.is/vetrarhatid
+END:VEVENT
+BEGIN:VEVENT
 UID:Skírdagur-2027@island-dagatal
 DTSTAMP:20260711T013613Z
 DTSTART;VALUE=DATE:20270325
@@ -369,6 +381,18 @@ SUMMARY:Annar í páskum
 DESCRIPTION:Almennur frídagur á Íslandi.
 LOCATION:Ísland
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:honnunarmars-2027@island-dagatal
+DTSTAMP:20261213T032800Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270412
+SUMMARY:HönnunarMars
+DESCRIPTION:Hönnunarhátíð með sýningum og viðburðum víðs vegar um
+  borgina.
+LOCATION:Reykjavík
+TRANSP:TRANSPARENT
+URL:https://www.honnunarmidstod.is/honnunarmars
 END:VEVENT
 BEGIN:VEVENT
 UID:Sumardagurinn fyrsti-2027@island-dagatal
@@ -421,6 +445,17 @@ LOCATION:Ísland
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:sjomannadagurinn-2027@island-dagatal
+DTSTAMP:20261213T035400Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Sjómannadagurinn
+DESCRIPTION:Hátíðisdagur íslenskra sjómanna.
+LOCATION:Um land allt
+TRANSP:TRANSPARENT
+URL:https://www.althingi.is/lagas/157b/1987020.html
+END:VEVENT
+BEGIN:VEVENT
 UID:Þjóðhátíðardagurinn-2027@island-dagatal
 DTSTAMP:20260711T013613Z
 DTSTART;VALUE=DATE:20270617
@@ -431,6 +466,39 @@ LOCATION:Ísland
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:landsmot-umfi-50plus-2027@island-dagatal
+DTSTAMP:20261213T035400Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270628
+SUMMARY:Landsmót UMFÍ 50+
+DESCRIPTION:Íþrótta- og hreyfihátíð fyrir fólk 50 ára og eldra.
+LOCATION:Hella
+TRANSP:TRANSPARENT
+URL:https://www.umfi.is/vidburdir/landsmot-umfi-50plus/
+END:VEVENT
+BEGIN:VEVENT
+UID:kotelettan-2027@island-dagatal
+DTSTAMP:20261213T035400Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+SUMMARY:Kótelettan
+DESCRIPTION:Tónlistar-\, grill- og fjölskylduhátíð á Selfossi.
+LOCATION:Selfoss
+TRANSP:TRANSPARENT
+URL:https://kotelettan.is/
+END:VEVENT
+BEGIN:VEVENT
+UID:thjodhatid-2027@island-dagatal
+DTSTAMP:20261213T035400Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270803
+SUMMARY:Þjóðhátíð í Vestmannaeyjum
+DESCRIPTION:Árleg útihátíð með tónlist og brekkusöng.
+LOCATION:Herjólfsdalur\, Vestmannaeyjar
+TRANSP:TRANSPARENT
+URL:https://www.dalurinn.is/
+END:VEVENT
+BEGIN:VEVENT
 UID:Frídagur verslunarmanna-2027@island-dagatal
 DTSTAMP:20260711T013613Z
 DTSTART;VALUE=DATE:20270802
@@ -439,6 +507,51 @@ SUMMARY:Frídagur verslunarmanna
 DESCRIPTION:Almennur frídagur á Íslandi.
 LOCATION:Ísland
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menningarnott-2027@island-dagatal
+DTSTAMP:20261213T032800Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:Menningarnótt
+DESCRIPTION:Afmælis- og borgarhátíð Reykjavíkur með menningarviðbur
+ ðum.
+LOCATION:Reykjavík
+TRANSP:TRANSPARENT
+URL:https://www.reykjavik.is/menningarnott
+END:VEVENT
+BEGIN:VEVENT
+UID:reykjavik-marathon-2027@island-dagatal
+DTSTAMP:20261213T032800Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:Reykjavíkurmaraþon Íslandsbanka
+DESCRIPTION:Maraþon\, hálfmaraþon\, 10 km hlaup og skemmtiskokk.
+LOCATION:Reykjavík
+TRANSP:TRANSPARENT
+URL:https://www.rmi.is/en/registration
+END:VEVENT
+BEGIN:VEVENT
+UID:riff-2027@island-dagatal
+DTSTAMP:20261213T035400Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271011
+SUMMARY:RIFF – Alþjóðleg kvikmyndahátíð í Reykjavík
+DESCRIPTION:Alþjóðleg kvikmyndahátíð með sýningum og viðburðum.
+LOCATION:Reykjavík
+TRANSP:TRANSPARENT
+URL:https://riff.is/en/participate/
+END:VEVENT
+BEGIN:VEVENT
+UID:iceland-airwaves-2027@island-dagatal
+DTSTAMP:20261213T032800Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271114
+SUMMARY:Iceland Airwaves
+DESCRIPTION:Tónlistarhátíð á mörgum tónleikastöðum í Reykjavík.
+LOCATION:Reykjavík
+TRANSP:TRANSPARENT
+URL:https://icelandairwaves.is/
 END:VEVENT
 BEGIN:VEVENT
 UID:Þorláksmessa-2027@island-dagatal
