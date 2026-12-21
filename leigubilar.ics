@@ -1,0 +1,230 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//island-dagatal//Leigubílar//IS
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Leigubílar
+X-WR-CALDESC:Viðburðir sem geta haft áhrif á eftirspurn eftir leigubíl
+ um á höfuðborgarsvæðinu. Eftirspurn er ávallt áætluð.
+X-WR-TIMEZONE:Atlantic/Reykjavik
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:leigubilar-ir-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Þorrablót ÍR
+DESCRIPTION:Húsið opnar kl. 19:00. Tækifæri til aksturs fyrir og eftir 
+ veisluna.
+LOCATION:Skógarsel\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://ir.is/ir/salan-a-thorrablotid-ad-hefjast/
+END:VEVENT
+BEGIN:VEVENT
+UID:leigubilar-breidablik-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Þorrablót Breiðabliks
+DESCRIPTION:Auglýstur tími kl. 18:00–23:30. Líkleg eftirspurn í kring
+ um upphaf og lok viðburðar.
+LOCATION:Smárinn\, Kópavogur
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://breidablik.is/vidburdur/thorrablot-breidabliks/
+END:VEVENT
+BEGIN:VEVENT
+UID:leigubilar-midatlantic-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270201
+SUMMARY:Alþjóðleg ferðakaupstefna Icelandair
+DESCRIPTION:Mid-Atlantic. Áætluð dagskrá: 28. jan. móttaka kl. 19–21
+  í Hafnarfirði\; 29. jan. sýning kl. 08:45–17 og kvöldverður kl. 19
+ :30 á Valsheimilinu\; 30. jan. kvöldverður kl. 19 í Vör\; 31. jan. br
+ ottfarardagur. Möguleiki á hótel- og flugvallarakstri\; hluti gesta kan
+ n að vera með fyrirfram skipulagðan akstur.
+LOCATION:Laugardalshöll og fleiri staðir
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.icelandair.com/en-gb/flights/campaign/midatlantic/
+END:VEVENT
+BEGIN:VEVENT
+UID:leigubilar-hk-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Þorrablót HK
+DESCRIPTION:Hefst kl. 19:30 samkvæmt auglýsingu. Tækifæri til aksturs f
+ yrir og eftir veisluna.
+LOCATION:Kórinn\, Kópavogur
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://tix.is/event/22643/thorrablot-hk-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:leigubilar-vikingur-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Þorrablót Víkings
+DESCRIPTION:Hefst kl. 18:30 samkvæmt auglýsingu. Tækifæri til aksturs f
+ yrir og eftir veisluna.
+LOCATION:Víkin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://arvo.is/e/thorrablot-vikings
+END:VEVENT
+BEGIN:VEVENT
+UID:leigubilar-midbaer-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Þorrablót Miðbæjar og Hlíða
+DESCRIPTION:Húsið opnar kl. 19:00\; borðhald kl. 20:15 og ball frá kl. 
+ 22:45. Möguleg eftirspurn seint um kvöldið.
+LOCATION:N1-höllin\, Hlíðarendi\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.midix.is/is/thorrablot-midbaejar-og-hlida-30-jan-2027/eid/1
+ 295
+END:VEVENT
+BEGIN:VEVENT
+UID:leigubilar-vetrarhatid-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270208
+SUMMARY:Vetrarhátíð
+DESCRIPTION:Ljósalist\, Safnanótt og Sundlauganótt. Skoða dagskrá og m
+ ögulegar götulokanir nær viðburði.
+LOCATION:Höfuðborgarsvæðið
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://reykjavik.is/vetrarhatid
+END:VEVENT
+BEGIN:VEVENT
+UID:leigubilar-designtalks-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Alþjóðleg hönnunarráðstefna – DesignTalks
+DESCRIPTION:Hefst kl. 09:00. Mögulegur akstur ráðstefnugesta milli hóte
+ la og Hörpu.
+LOCATION:Harpa\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.harpa.is/en/events/22480
+END:VEVENT
+BEGIN:VEVENT
+UID:leigubilar-socialchange-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270410
+SUMMARY:Alþjóðleg ráðstefna – Social Change
+DESCRIPTION:Tveggja daga ráðstefna um geðheilbrigði\, bata og félagsle
+ gar breytingar. Hefst kl. 08:00 fyrsta daginn. Mögulegur hótelakstur.
+LOCATION:Harpa\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.harpa.is/en/events/22561
+END:VEVENT
+BEGIN:VEVENT
+UID:leigubilar-igc-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:Alþjóðleg jarðhitaráðstefna (IGC)
+DESCRIPTION:Skipuleggjendur gera ráð fyrir um 700 þátttakendum frá 50
+ –60 þjóðlöndum. Mögulegur akstur milli flugvallar\, hótela og Hör
+ pu.
+LOCATION:Harpa\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://igc.is/
+END:VEVENT
+BEGIN:VEVENT
+UID:leigubilar-igarss-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270717
+SUMMARY:Alþjóðleg ráðstefna um fjarkönnun (IGARSS)
+DESCRIPTION:Háskóli Íslands gerir ráð fyrir yfir 2.500 þátttakendum.
+  Möguleg aukin eftirspurn eftir flugvallar- og hótelakstri fyrir og efti
+ r ráðstefnu.
+LOCATION:Reykjavík
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://english.hi.is/news/major-remote-sensing-conference-coming-reykj
+ avik-2027-call-papers-now-open
+END:VEVENT
+BEGIN:VEVENT
+UID:leigubilar-pride-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270808
+SUMMARY:Hinsegin dagar – bráðabirgðadagsetningar
+DESCRIPTION:Ferðaþjónustuaðili hefur auglýst hátíð frá 3. ágúst 
+ og gleðigöngu 7. ágúst. Endanleg dagskrá skipuleggjenda er óstaðfes
+ t. Athuga götulokanir og opinbera dagskrá síðar.
+LOCATION:Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://www.pinkiceland.is/reykjavik-pride
+END:VEVENT
+BEGIN:VEVENT
+UID:leigubilar-menningarnott-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:Menningarnótt og Reykjavíkurmaraþon
+DESCRIPTION:Fjölmennir viðburðir sama dag. Möguleg aukin eftirspurn eft
+ ir akstri en einnig miklar umferðartafir\; kanna götulokanir þegar dags
+ krá liggur fyrir.
+LOCATION:Miðborg Reykjavíkur
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://reykjavik.is/menningarnott
+END:VEVENT
+BEGIN:VEVENT
+UID:leigubilar-iawp-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270910
+SUMMARY:Alþjóðleg ráðstefna lögreglukvenna (IAWP)
+DESCRIPTION:Alþjóðleg fagráðstefna með gestum víða að. Mögulegur 
+ akstur milli flugvallar\, hótela og Hörpu.
+LOCATION:Harpa\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://iawp.wildapricot.org/2027-Reykjavik-Iceland
+END:VEVENT
+BEGIN:VEVENT
+UID:leigubilar-vestnorden-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271007
+SUMMARY:Vestnorden – ferðakaupstefna
+DESCRIPTION:Alþjóðleg ferðakaupstefna Íslands\, Grænlands og Færeyja
+ . Mögulegur akstur gesta milli flugvallar\, hótela og sýningarstaðar.
+LOCATION:Reykjavík
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://vestnorden.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:leigubilar-airwaves-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271114
+SUMMARY:Iceland Airwaves – tónlistarhátíð
+DESCRIPTION:Tónleikar á mörgum stöðum í borginni. Möguleg aukin efti
+ rspurn eftir kvöld- og næturakstri\; athuga dagskrá og götulokanir sí
+ ðar.
+LOCATION:Reykjavík
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://icelandairwaves.is/
+END:VEVENT
+END:VCALENDAR

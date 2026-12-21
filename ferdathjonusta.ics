@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//island-dagatal//Ferðaþjónusta//IS
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ferðaþjónusta
+X-WR-CALDESC:Fagviðburðir og ferðakaupstefnur á Íslandi.
+X-WR-TIMEZONE:Atlantic/Reykjavik
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ferdathjonusta-nyarsmalstofa-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Nýársmálstofa ferðaþjónustunnar
+DESCRIPTION:Kl. 15:00–17:00. Hluti Ferðaþjónustuvikunnar\; fagleg umr
+ æða um íslenska ferðaþjónustu.
+LOCATION:KPMG\, Borgartún\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.ferdamalastofa.is/is/ferdathjonustuvikan
+END:VEVENT
+BEGIN:VEVENT
+UID:ferdathjonusta-ferdavikan-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Ferðaþjónustuvikan – fagráðstefna
+DESCRIPTION:Kl. 09:00–17:00. Málstofur um gervigreindarstefnu (09:00)\, 
+ markaðsmál (11:15)\, þarfir betur borgandi ferðamanna (13:30)\, Cruise
+  Iceland (14:10)\, ferðalausnir (14:10–16:00) og tengslamyndun (16:00
+ –17:00). Skráning samkvæmt upplýsingum Ferðamálastofu.
+LOCATION:Hilton Reykjavík
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.ferdamalastofa.is/is/um-ferdamalastofu/frettir/skraning-haf
+ in-a-ferdathjonustuvikuna-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:ferdathjonusta-mannamot-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Mannamót markaðsstofa landshlutanna
+DESCRIPTION:Kl. 12:00–17:00. Kynningar og tengslamyndun ferðaþjónustuf
+ yrirtækja. Um 250 fyrirtæki hafa tekið þátt og gestir verið yfir þ
+ úsund. Ókeypis aðgangur gesta\; skráning í boði.
+LOCATION:Kórinn\, Kópavogur
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.markadsstofur.is/is/vidburdir/mannamot/gestir
+END:VEVENT
+BEGIN:VEVENT
+UID:ferdathjonusta-midatlantic-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270201
+SUMMARY:Alþjóðleg ferðakaupstefna Icelandair
+DESCRIPTION:Mid-Atlantic: tengslamyndun og viðskiptafundir íslenskra og e
+ rlendra ferðaþjónustuaðila. Móttaka 28. jan. kl. 19–21\; kaupstefna
+  29. jan. kl. 08:45–17:00\; valfrjálsar ferðir og lokakvöldverður 30
+ . jan.\; brottfarardagur 31. jan. Dagskrá er til bráðabirgða.
+LOCATION:Laugardalshöll og fleiri staðir
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.icelandair.com/en-gb/flights/campaign/midatlantic/
+END:VEVENT
+BEGIN:VEVENT
+UID:ferdathjonusta-vestnorden-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271007
+SUMMARY:Vestnorden – ferðakaupstefna
+DESCRIPTION:Fagviðburður fyrir kaupendur og birgja í ferðaþjónustu á
+  Íslandi\, Grænlandi og í Færeyjum. Nánari dagskrá væntanleg.
+LOCATION:Reykjavík
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://vestnorden.com/
+END:VEVENT
+END:VCALENDAR
