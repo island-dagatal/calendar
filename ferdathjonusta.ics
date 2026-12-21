@@ -4,7 +4,8 @@ PRODID:-//island-dagatal//Ferðaþjónusta//IS
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Ferðaþjónusta
-X-WR-CALDESC:Fagviðburðir og ferðakaupstefnur á Íslandi.
+X-WR-CALDESC:Fagviðburðir\, ferðakaupstefnur og áætlaðar komur
+  skemmtiferðaskipa á Íslandi.
 X-WR-TIMEZONE:Atlantic/Reykjavik
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -65,6 +66,3281 @@ LOCATION:Laugardalshöll og fleiri staðir
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.icelandair.com/en-gb/flights/campaign/midatlantic/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-aidasol-2027-04-08-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270410
+SUMMARY:AIDAsol – 2.194 farþ. hámark
+DESCRIPTION:Koma: 08.04.2027 kl. 15:00.\nBrottför: 09.04.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.194. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-bolette-2027-05-11-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270513
+SUMMARY:Bolette – 1.380 farþ. hámark
+DESCRIPTION:Koma: 11.05.2027 kl. 07:30.\nBrottför: 12.05.2027 kl. 17:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 1.380. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-le-commandant-charcot-2027-05-13-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270516
+SUMMARY:Le Commandant Charcot – 250 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 13.05.2027 kl. 07:00.\nBrottför: 15.05.2027 kl. 22:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 250. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-fridtjof-nansen-2027-05-19-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:Fridtjof Nansen – 530 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 19.05.2027 kl. 06:00.\nBrottför: 19.05.2027 kl. 20:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 530. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-msc-preziosa-2027-05-20-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270522
+SUMMARY:MSC Preziosa – 3.502 farþ. hámark
+DESCRIPTION:Koma: 20.05.2027 kl. 10:00.\nBrottför: 21.05.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 3.502. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-aidasol-2027-05-20-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270522
+SUMMARY:AIDAsol – 2.194 farþ. hámark
+DESCRIPTION:Koma: 20.05.2027 kl. 15:00.\nBrottför: 21.05.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.194. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-le-commandant-charcot-2027-05-24-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270526
+SUMMARY:Le Commandant Charcot – 250 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 24.05.2027 kl. 21:00.\nBrottför: 25.05.2027 kl. 22:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 250. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-fridtjof-nansen-2027-05-26-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Fridtjof Nansen – 530 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 26.05.2027 kl. 06:00.\nBrottför: 26.05.2027 kl. 20:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 530. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-mein-schiff-3-2027-05-27-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270530
+SUMMARY:Mein Schiff 3 – 2.506 farþ. hámark
+DESCRIPTION:Koma: 27.05.2027 kl. 08:00.\nBrottför: 29.05.2027 kl. 13:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.506. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-zuiderdam-2027-05-29-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Zuiderdam – 2.272 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 29.05.2027 kl. 07:00.\nBrottför: 29.05.2027 kl. 23:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.272. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabir
+ gða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt s
+ kipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-sh-vega-2027-05-31-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:SH Vega – 152 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 31.05.2027 kl. 08:00.\nBrottför: 31.05.2027 kl. 17:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 152. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-explora-4-2027-06-01-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270603
+SUMMARY:Explora 4 – 962 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 01.06.2027 kl. 15:00.\nBrottför: 02.06.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 962. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-fridtjof-nansen-2027-06-02-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Fridtjof Nansen – 530 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 02.06.2027 kl. 06:00.\nBrottför: 02.06.2027 kl. 20:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 530. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-sea-spirit-2027-06-02-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Sea Spirit – 114 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 02.06.2027 kl. 06:00.\nBrottför: 02.06.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 114. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Faxagarður\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-ocean-victory-2027-06-03-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:Ocean Victory – 199 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 03.06.2027 kl. 06:00.\nBrottför: 03.06.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 199. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-minerva-2027-06-04-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270606
+SUMMARY:Minerva – 350 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 04.06.2027 kl. 08:00.\nBrottför: 05.06.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 350. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-pacific-world-2027-06-05-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Pacific World – 1.950 farþ. hámark
+DESCRIPTION:Koma: 05.06.2027 kl. 06:00.\nBrottför: 05.06.2027 kl. 22:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 1.950. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-world-voyager-2027-06-05-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:World Voyager – 200 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 05.06.2027 kl. 06:00.\nBrottför: 05.06.2027 kl. 17:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 200. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Faxagarður\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-le-commandant-charcot-2027-06-07-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270609
+SUMMARY:Le Commandant Charcot – 250 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 07.06.2027 kl. 22:00.\nBrottför: 08.06.2027 kl. 22:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 250. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-viking-vesta-2027-06-09-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:Viking Vesta – 998 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 09.06.2027 kl. 07:00.\nBrottför: 11.06.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 998. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-seven-seas-splendor-2027-06-09-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Seven Seas Splendor – 746 farþ. hámark
+DESCRIPTION:Koma: 09.06.2027 kl. 10:00.\nBrottför: 09.06.2027 kl. 22:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 746. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirgða
+ \; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt skipa
+ koma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hjá h
+ öfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-ocean-victory-2027-06-10-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Ocean Victory – 199 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 10.06.2027 kl. 06:00.\nBrottför: 10.06.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 199. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-sea-spirit-2027-06-10-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Sea Spirit – 114 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 10.06.2027 kl. 06:00.\nBrottför: 10.06.2027 kl. 14:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 114. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Faxagarður\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-seaventure-2027-06-11-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Seaventure – 164 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 11.06.2027 kl. 06:00.\nBrottför: 11.06.2027 kl. 17:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 164. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-viking-mars-2027-06-11-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270614
+SUMMARY:Viking Mars – 930 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 11.06.2027 kl. 07:00.\nBrottför: 13.06.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 930. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Korngarður\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-msc-preziosa-2027-06-11-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270613
+SUMMARY:MSC Preziosa – 3.502 farþ. hámark
+DESCRIPTION:Koma: 11.06.2027 kl. 10:00.\nBrottför: 12.06.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 3.502. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-world-voyager-2027-06-12-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:World Voyager – 200 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 12.06.2027 kl. 08:00.\nBrottför: 12.06.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 200. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-rotterdam-2027-06-13-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Rotterdam – 2.601 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 13.06.2027 kl. 07:00.\nBrottför: 13.06.2027 kl. 21:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.601. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabir
+ gða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt s
+ kipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-mein-schiff-2-2027-06-14-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270616
+SUMMARY:Mein Schiff 2 – 2.894 farþ. hámark
+DESCRIPTION:Koma: 14.06.2027 kl. 13:00.\nBrottför: 15.06.2027 kl. 19:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.894. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-regal-princess-2027-06-15-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Regal Princess – 3.560 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 15.06.2027 kl. 07:00.\nBrottför: 15.06.2027 kl. 19:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 3.560. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabir
+ gða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt s
+ kipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-norwegian-prima-2027-06-16-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270618
+SUMMARY:Norwegian Prima – 3.195 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 16.06.2027 kl. 07:00.\nBrottför: 17.06.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 3.195. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabir
+ gða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt s
+ kipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-ambience-2027-06-18-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270620
+SUMMARY:Ambience – 1.596 farþ. hámark
+DESCRIPTION:Koma: 18.06.2027 kl. 07:00.\nBrottför: 19.06.2027 kl. 17:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 1.596. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-ambition-2027-06-20-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Ambition – 1.196 farþ. hámark
+DESCRIPTION:Koma: 20.06.2027 kl. 08:00.\nBrottför: 20.06.2027 kl. 19:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 1.196. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-aidaluna-2027-06-21-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:AIDAluna – 2.050 farþ. hámark
+DESCRIPTION:Koma: 21.06.2027 kl. 08:00.\nBrottför: 21.06.2027 kl. 20:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.050. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-europa-2027-06-22-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Europa – 408 farþ. hámark
+DESCRIPTION:Koma: 22.06.2027 kl. 08:00.\nBrottför: 22.06.2027 kl. 19:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 408. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirgða
+ \; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt skipa
+ koma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hjá h
+ öfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-hanseatic-inspiration-2027-06-22-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270624
+SUMMARY:Hanseatic Inspiration – 230 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 22.06.2027 kl. 13:00.\nBrottför: 23.06.2027 kl. 19:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 230. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-silver-wind-2027-06-25-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:Silver Wind – 302 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 25.06.2027 kl. 07:00.\nBrottför: 25.06.2027 kl. 17:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 302. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-viking-vela-2027-06-25-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:Viking Vela – 998 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 25.06.2027 kl. 07:00.\nBrottför: 25.06.2027 kl. 20:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 998. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-mein-schiff-2-2027-06-25-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270628
+SUMMARY:Mein Schiff 2 – 2.894 farþ. hámark
+DESCRIPTION:Koma: 25.06.2027 kl. 13:00.\nBrottför: 27.06.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.894. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-national-geographic-explorer-2027-06-26-2027@island-da
+ gatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:National Geographic Explorer – 148 farþ. hámark · farþegaskip
+ ti
+DESCRIPTION:Koma: 26.06.2027 kl. 06:00.\nBrottför: 26.06.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 148. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-viking-sea-2027-06-27-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270630
+SUMMARY:Viking Sea – 930 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 27.06.2027 kl. 07:00.\nBrottför: 29.06.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 930. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-majestic-princess-2027-06-28-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Majestic Princess – 3.560 farþ. hámark
+DESCRIPTION:Koma: 28.06.2027 kl. 07:00.\nBrottför: 28.06.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 3.560. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-world-navigator-2027-06-30-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:World Navigator – 196 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 30.06.2027 kl. 08:00.\nBrottför: 30.06.2027 kl. 17:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 196. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-aidasol-2027-07-01-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270703
+SUMMARY:AIDAsol – 2.194 farþ. hámark
+DESCRIPTION:Koma: 01.07.2027 kl. 15:00.\nBrottför: 02.07.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.194. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-celebrity-silhouette-2027-07-02-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270704
+SUMMARY:Celebrity Silhouette – 2.886 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 02.07.2027 kl. 07:00.\nBrottför: 03.07.2027 kl. 19:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.886. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabir
+ gða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt s
+ kipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-national-geographic-explorer-2027-07-03-2027@island-da
+ gatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:National Geographic Explorer – 148 farþ. hámark · farþegaskip
+ ti
+DESCRIPTION:Koma: 03.07.2027 kl. 06:00.\nBrottför: 03.07.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 148. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Faxagarður\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-aurora-2027-07-03-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270705
+SUMMARY:Aurora – 1.868 farþ. hámark
+DESCRIPTION:Koma: 03.07.2027 kl. 07:00.\nBrottför: 04.07.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 1.868. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-seabourn-venture-2027-07-03-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Seabourn Venture – 250 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 03.07.2027 kl. 07:00.\nBrottför: 03.07.2027 kl. 17:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 250. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-insignia-2027-07-04-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Insignia – 670 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 04.07.2027 kl. 07:00.\nBrottför: 04.07.2027 kl. 16:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 670. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Korngarður\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-viking-sea-2027-07-05-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270707
+SUMMARY:Viking Sea – 930 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 05.07.2027 kl. 05:00.\nBrottför: 06.07.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 930. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-sky-princess-2027-07-05-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Sky Princess – 3.660 farþ. hámark
+DESCRIPTION:Koma: 05.07.2027 kl. 08:00.\nBrottför: 05.07.2027 kl. 21:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 3.660. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-msc-preziosa-2027-07-06-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270708
+SUMMARY:MSC Preziosa – 3.502 farþ. hámark
+DESCRIPTION:Koma: 06.07.2027 kl. 10:00.\nBrottför: 07.07.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 3.502. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-costa-favolosa-2027-07-07-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270709
+SUMMARY:Costa Favolosa – 3.016 farþ. hámark
+DESCRIPTION:Koma: 07.07.2027 kl. 07:00.\nBrottför: 08.07.2027 kl. 17:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 3.016. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-norwegian-prima-2027-07-08-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:Norwegian Prima – 3.195 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 08.07.2027 kl. 06:00.\nBrottför: 08.07.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 3.195. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabir
+ gða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt s
+ kipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-star-pride-2027-07-08-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:Star Pride – 212 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 08.07.2027 kl. 08:00.\nBrottför: 08.07.2027 kl. 17:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 212. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-national-geographic-endurance-2027-07-09-2027@island-d
+ agatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:National Geographic Endurance – 170 farþ. hámark · farþegaski
+ pti
+DESCRIPTION:Koma: 09.07.2027 kl. 06:00.\nBrottför: 09.07.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 170. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-celebrity-silhouette-2027-07-09-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270711
+SUMMARY:Celebrity Silhouette – 2.886 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 09.07.2027 kl. 07:00.\nBrottför: 10.07.2027 kl. 19:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.886. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabir
+ gða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt s
+ kipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-borealis-2027-07-09-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:Borealis – 1.404 farþ. hámark
+DESCRIPTION:Koma: 09.07.2027 kl. 07:30.\nBrottför: 09.07.2027 kl. 17:30.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 1.404. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-national-geographic-explorer-2027-07-10-2027@island-da
+ gatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:National Geographic Explorer – 148 farþ. hámark · farþegaskip
+ ti
+DESCRIPTION:Koma: 10.07.2027 kl. 06:00.\nBrottför: 10.07.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 148. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-le-commandant-charcot-2027-07-10-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Le Commandant Charcot – 250 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 10.07.2027 kl. 07:00.\nBrottför: 10.07.2027 kl. 20:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 250. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-renaissance-2027-07-10-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Renaissance – 1.258 farþ. hámark
+DESCRIPTION:Koma: 10.07.2027 kl. 08:00.\nBrottför: 10.07.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 1.258. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Korngarður\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-zuiderdam-2027-07-11-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Zuiderdam – 2.272 farþ. hámark
+DESCRIPTION:Koma: 11.07.2027 kl. 07:00.\nBrottför: 11.07.2027 kl. 23:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.272. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-britannia-2027-07-11-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270713
+SUMMARY:Britannia – 3.647 farþ. hámark
+DESCRIPTION:Koma: 11.07.2027 kl. 09:00.\nBrottför: 12.07.2027 kl. 17:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 3.647. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-viking-sea-2027-07-12-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270714
+SUMMARY:Viking Sea – 930 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 12.07.2027 kl. 05:00.\nBrottför: 13.07.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 930. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-aidasol-2027-07-12-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270714
+SUMMARY:AIDAsol – 2.194 farþ. hámark
+DESCRIPTION:Koma: 12.07.2027 kl. 16:00.\nBrottför: 13.07.2027 kl. 16:30.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.194. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Korngarður\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-insignia-2027-07-14-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Insignia – 670 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 14.07.2027 kl. 07:00.\nBrottför: 14.07.2027 kl. 16:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 670. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-seven-seas-mariner-2027-07-14-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Seven Seas Mariner – 700 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 14.07.2027 kl. 07:00.\nBrottför: 14.07.2027 kl. 17:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 700. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-star-pride-2027-07-15-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Star Pride – 212 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 15.07.2027 kl. 07:00.\nBrottför: 15.07.2027 kl. 17:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 212. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-celebrity-silhouette-2027-07-16-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270718
+SUMMARY:Celebrity Silhouette – 2.886 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 16.07.2027 kl. 07:00.\nBrottför: 17.07.2027 kl. 19:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.886. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabir
+ gða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt s
+ kipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-national-geographic-explorer-2027-07-17-2027@island-da
+ gatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:National Geographic Explorer – 148 farþ. hámark · farþegaskip
+ ti
+DESCRIPTION:Koma: 17.07.2027 kl. 06:00.\nBrottför: 17.07.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 148. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Faxagarður\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-seabourn-venture-2027-07-17-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:Seabourn Venture – 250 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 17.07.2027 kl. 07:00.\nBrottför: 17.07.2027 kl. 17:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 250. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-balmoral-2027-07-17-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:Balmoral – 1.747 farþ. hámark
+DESCRIPTION:Koma: 17.07.2027 kl. 09:00.\nBrottför: 17.07.2027 kl. 20:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 1.747. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Korngarður\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-national-geographic-endurance-2027-07-18-2027@island-d
+ agatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:National Geographic Endurance – 170 farþ. hámark · farþegaski
+ pti
+DESCRIPTION:Koma: 18.07.2027 kl. 06:00.\nBrottför: 18.07.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 170. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-rotterdam-2027-07-18-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Rotterdam – 2.601 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 18.07.2027 kl. 07:00.\nBrottför: 18.07.2027 kl. 22:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.601. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabir
+ gða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt s
+ kipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-douglas-mawson-2027-07-18-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Douglas Mawson – 170 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 18.07.2027 kl. 09:00.\nBrottför: 18.07.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 170. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Faxagarður\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-viking-sea-2027-07-19-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270721
+SUMMARY:Viking Sea – 930 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 19.07.2027 kl. 05:00.\nBrottför: 20.07.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 930. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-silver-wind-2027-07-19-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:Silver Wind – 302 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 19.07.2027 kl. 07:30.\nBrottför: 19.07.2027 kl. 19:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 302. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-ocean-victory-2027-07-20-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Ocean Victory – 199 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 20.07.2027 kl. 06:00.\nBrottför: 20.07.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 199. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Faxagarður\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-regal-princess-2027-07-20-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Regal Princess – 3.560 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 20.07.2027 kl. 07:00.\nBrottför: 20.07.2027 kl. 19:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 3.560. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabir
+ gða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt s
+ kipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-world-navigator-2027-07-20-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:World Navigator – 196 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 20.07.2027 kl. 08:00.\nBrottför: 20.07.2027 kl. 22:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 196. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-star-pride-2027-07-22-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Star Pride – 212 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 22.07.2027 kl. 07:00.\nBrottför: 22.07.2027 kl. 17:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 212. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-vasco-da-gama-2027-07-22-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270724
+SUMMARY:Vasco da Gama – 1.260 farþ. hámark
+DESCRIPTION:Koma: 22.07.2027 kl. 08:00.\nBrottför: 23.07.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 1.260. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Korngarður\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-viking-vela-2027-07-23-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270725
+SUMMARY:Viking Vela – 998 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 23.07.2027 kl. 05:00.\nBrottför: 24.07.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 998. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-celebrity-silhouette-2027-07-23-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270725
+SUMMARY:Celebrity Silhouette – 2.886 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 23.07.2027 kl. 07:00.\nBrottför: 24.07.2027 kl. 19:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.886. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabir
+ gða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt s
+ kipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-national-geographic-explorer-2027-07-24-2027@island-da
+ gatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:National Geographic Explorer – 148 farþ. hámark · farþegaskip
+ ti
+DESCRIPTION:Koma: 24.07.2027 kl. 06:00.\nBrottför: 24.07.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 148. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-aidaluna-2027-07-25-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:AIDAluna – 2.050 farþ. hámark
+DESCRIPTION:Koma: 25.07.2027 kl. 08:00.\nBrottför: 25.07.2027 kl. 20:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.050. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-mein-schiff-3-2027-07-25-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270728
+SUMMARY:Mein Schiff 3 – 2.506 farþ. hámark
+DESCRIPTION:Koma: 25.07.2027 kl. 13:00.\nBrottför: 27.07.2027 kl. 14:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.506. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-viking-sea-2027-07-26-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270728
+SUMMARY:Viking Sea – 930 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 26.07.2027 kl. 05:00.\nBrottför: 27.07.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 930. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-ultramarine-2027-07-26-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:Ultramarine – 199 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 26.07.2027 kl. 07:00.\nBrottför: 26.07.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 199. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-national-geographic-endurance-2027-07-27-2027@island-d
+ agatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:National Geographic Endurance – 170 farþ. hámark · farþegaski
+ pti
+DESCRIPTION:Koma: 27.07.2027 kl. 06:00.\nBrottför: 27.07.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 170. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-douglas-mawson-2027-07-27-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:Douglas Mawson – 170 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 27.07.2027 kl. 08:00.\nBrottför: 27.07.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 170. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Faxagarður\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-ocean-albatros-2027-07-28-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Ocean Albatros – 186 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 28.07.2027 kl. 06:00.\nBrottför: 28.07.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 186. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-norwegian-prima-2027-07-28-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270730
+SUMMARY:Norwegian Prima – 3.195 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 28.07.2027 kl. 07:00.\nBrottför: 29.07.2027 kl. 21:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 3.195. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabir
+ gða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt s
+ kipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-arcadia-2027-07-28-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270730
+SUMMARY:Arcadia – 1.994 farþ. hámark
+DESCRIPTION:Koma: 28.07.2027 kl. 08:00.\nBrottför: 29.07.2027 kl. 17:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 1.994. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-star-pride-2027-07-29-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Star Pride – 212 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 29.07.2027 kl. 07:00.\nBrottför: 29.07.2027 kl. 17:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 212. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-sh-vega-2027-07-29-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:SH Vega – 152 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 29.07.2027 kl. 08:00.\nBrottför: 29.07.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 152. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Faxagarður\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-celebrity-silhouette-2027-07-30-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270801
+SUMMARY:Celebrity Silhouette – 2.886 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 30.07.2027 kl. 07:00.\nBrottför: 31.07.2027 kl. 19:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.886. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabir
+ gða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt s
+ kipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-national-geographic-explorer-2027-07-31-2027@island-da
+ gatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:National Geographic Explorer – 148 farþ. hámark · farþegaskip
+ ti
+DESCRIPTION:Koma: 31.07.2027 kl. 06:00.\nBrottför: 31.07.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 148. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Faxagarður\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-silver-endeavour-2027-07-31-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Silver Endeavour – 260 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 31.07.2027 kl. 07:00.\nBrottför: 31.07.2027 kl. 21:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 260. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-hamburg-2027-07-31-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Hamburg – 408 farþ. hámark
+DESCRIPTION:Koma: 31.07.2027 kl. 07:30.\nBrottför: 31.07.2027 kl. 19:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 408. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirgða
+ \; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt skipa
+ koma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hjá h
+ öfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-msc-preziosa-2027-08-01-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:MSC Preziosa – 3.502 farþ. hámark
+DESCRIPTION:Koma: 01.08.2027 kl. 07:00.\nBrottför: 01.08.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 3.502. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-spirit-of-discovery-2027-08-01-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Spirit of Discovery – 999 farþ. hámark
+DESCRIPTION:Koma: 01.08.2027 kl. 08:00.\nBrottför: 01.08.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 999. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirgða
+ \; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt skipa
+ koma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hjá h
+ öfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-sylvia-earle-2027-08-01-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Sylvia Earle – 120 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 01.08.2027 kl. 08:00.\nBrottför: 01.08.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 120. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-viking-sea-2027-08-02-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270804
+SUMMARY:Viking Sea – 930 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 02.08.2027 kl. 05:00.\nBrottför: 03.08.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 930. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-mein-schiff-7-2027-08-02-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Mein Schiff 7 – 2.894 farþ. hámark
+DESCRIPTION:Koma: 02.08.2027 kl. 08:00.\nBrottför: 02.08.2027 kl. 19:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.894. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-amera-2027-08-03-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:Amera – 835 farþ. hámark
+DESCRIPTION:Koma: 03.08.2027 kl. 08:00.\nBrottför: 03.08.2027 kl. 20:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 835. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirgða
+ \; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt skipa
+ koma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hjá h
+ öfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-discoverer-2027-08-04-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Discoverer – 144 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 04.08.2027 kl. 06:00.\nBrottför: 04.08.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 144. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Faxagarður\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-scenic-eclipse-2027-08-04-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Scenic Eclipse – 228 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 04.08.2027 kl. 08:00.\nBrottför: 04.08.2027 kl. 21:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 228. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-national-geographic-endurance-2027-08-05-2027@island-d
+ agatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:National Geographic Endurance – 170 farþ. hámark · farþegaski
+ pti
+DESCRIPTION:Koma: 05.08.2027 kl. 06:00.\nBrottför: 05.08.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 170. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Faxagarður\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-star-pride-2027-08-05-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Star Pride – 212 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 05.08.2027 kl. 07:00.\nBrottför: 05.08.2027 kl. 17:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 212. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-ultramarine-2027-08-05-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Ultramarine – 199 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 05.08.2027 kl. 07:00.\nBrottför: 05.08.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 199. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-artania-2027-08-06-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Artania – 1.176 farþ. hámark
+DESCRIPTION:Koma: 06.08.2027 kl. 07:00.\nBrottför: 06.08.2027 kl. 17:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 1.176. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Korngarður\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-celebrity-silhouette-2027-08-06-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270808
+SUMMARY:Celebrity Silhouette – 2.886 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 06.08.2027 kl. 07:00.\nBrottför: 07.08.2027 kl. 19:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.886. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabir
+ gða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt s
+ kipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-ocean-explorer-2027-08-06-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Ocean Explorer – 160 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 06.08.2027 kl. 07:00.\nBrottför: 06.08.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 160. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-crystal-symphony-2027-08-06-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270808
+SUMMARY:Crystal Symphony – 960 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 06.08.2027 kl. 08:00.\nBrottför: 07.08.2027 kl. 19:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 960. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-national-geographic-explorer-2027-08-07-2027@island-da
+ gatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:National Geographic Explorer – 148 farþ. hámark · farþegaskip
+ ti
+DESCRIPTION:Koma: 07.08.2027 kl. 06:00.\nBrottför: 07.08.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 148. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-seven-seas-splendor-2027-08-08-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270810
+SUMMARY:Seven Seas Splendor – 746 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 08.08.2027 kl. 07:00.\nBrottför: 09.08.2027 kl. 17:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 746. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Korngarður\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-marina-2027-08-08-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Marina – 1.250 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 08.08.2027 kl. 08:00.\nBrottför: 08.08.2027 kl. 19:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 1.250. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabir
+ gða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt s
+ kipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-sh-vega-2027-08-08-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:SH Vega – 152 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 08.08.2027 kl. 08:00.\nBrottför: 08.08.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 152. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-viking-sea-2027-08-09-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270811
+SUMMARY:Viking Sea – 930 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 09.08.2027 kl. 05:00.\nBrottför: 10.08.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 930. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-fram-2027-08-09-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:Fram – 254 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 09.08.2027 kl. 06:00.\nBrottför: 09.08.2027 kl. 20:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 254. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-volendam-2027-08-09-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270811
+SUMMARY:Volendam – 1.432 farþ. hámark
+DESCRIPTION:Koma: 09.08.2027 kl. 13:00.\nBrottför: 10.08.2027 kl. 23:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 1.432. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-sylvia-earle-2027-08-10-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:Sylvia Earle – 120 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 10.08.2027 kl. 08:00.\nBrottför: 10.08.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 120. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Faxagarður\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-star-pride-2027-08-12-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Star Pride – 212 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 12.08.2027 kl. 07:00.\nBrottför: 12.08.2027 kl. 17:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 212. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-sea-spirit-2027-08-13-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:Sea Spirit – 114 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 13.08.2027 kl. 06:00.\nBrottför: 13.08.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 114. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Faxagarður\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-celebrity-silhouette-2027-08-13-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270815
+SUMMARY:Celebrity Silhouette – 2.886 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 13.08.2027 kl. 07:00.\nBrottför: 14.08.2027 kl. 19:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.886. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabir
+ gða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt s
+ kipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-borealis-2027-08-13-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:Borealis – 1.404 farþ. hámark
+DESCRIPTION:Koma: 13.08.2027 kl. 07:30.\nBrottför: 13.08.2027 kl. 18:30.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 1.404. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-minerva-2027-08-13-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270815
+SUMMARY:Minerva – 350 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 13.08.2027 kl. 08:00.\nBrottför: 14.08.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 350. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-regal-princess-2027-08-14-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Regal Princess – 3.560 farþ. hámark
+DESCRIPTION:Koma: 14.08.2027 kl. 07:00.\nBrottför: 14.08.2027 kl. 19:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 3.560. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-renaissance-2027-08-14-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Renaissance – 1.258 farþ. hámark
+DESCRIPTION:Koma: 14.08.2027 kl. 07:00.\nBrottför: 14.08.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 1.258. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Korngarður\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-viking-mira-2027-08-15-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Viking Mira – 990 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 15.08.2027 kl. 07:00.\nBrottför: 15.08.2027 kl. 20:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 990. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-mein-schiff-2-2027-08-15-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270817
+SUMMARY:Mein Schiff 2 – 2.894 farþ. hámark
+DESCRIPTION:Koma: 15.08.2027 kl. 08:00.\nBrottför: 16.08.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.894. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-sh-diana-2027-08-15-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:SH Diana – 192 farþ. hámark
+DESCRIPTION:Koma: 15.08.2027 kl. 08:00.\nBrottför: 15.08.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 192. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirgða
+ \; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt skipa
+ koma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hjá h
+ öfninni fyrir akstur.
+LOCATION:Faxagarður\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-scenic-eclipse-2027-08-15-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Scenic Eclipse – 228 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 15.08.2027 kl. 08:00.\nBrottför: 15.08.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 228. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-aidasol-2027-08-15-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270817
+SUMMARY:AIDAsol – 2.194 farþ. hámark
+DESCRIPTION:Koma: 15.08.2027 kl. 09:00.\nBrottför: 16.08.2027 kl. 13:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.194. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Korngarður\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-viking-sea-2027-08-16-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270818
+SUMMARY:Viking Sea – 930 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 16.08.2027 kl. 05:00.\nBrottför: 17.08.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 930. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-national-geographic-endurance-2027-08-16-2027@island-d
+ agatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:National Geographic Endurance – 170 farþ. hámark · farþegaski
+ pti
+DESCRIPTION:Koma: 16.08.2027 kl. 06:00.\nBrottför: 16.08.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 170. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-costa-favolosa-2027-08-17-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Costa Favolosa – 3.016 farþ. hámark
+DESCRIPTION:Koma: 17.08.2027 kl. 09:00.\nBrottför: 17.08.2027 kl. 20:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 3.016. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-norwegian-prima-2027-08-18-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:Norwegian Prima – 3.195 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 18.08.2027 kl. 07:00.\nBrottför: 18.08.2027 kl. 23:30.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 3.195. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabir
+ gða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt s
+ kipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-seven-seas-splendor-2027-08-18-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270820
+SUMMARY:Seven Seas Splendor – 746 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 18.08.2027 kl. 07:00.\nBrottför: 19.08.2027 kl. 17:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 746. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-marina-2027-08-19-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:Marina – 1.250 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 19.08.2027 kl. 06:00.\nBrottför: 19.08.2027 kl. 16:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 1.250. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabir
+ gða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt s
+ kipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-regatta-2027-08-19-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270821
+SUMMARY:Regatta – 670 farþ. hámark
+DESCRIPTION:Koma: 19.08.2027 kl. 07:00.\nBrottför: 20.08.2027 kl. 17:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 670. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirgða
+ \; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt skipa
+ koma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hjá h
+ öfninni fyrir akstur.
+LOCATION:Korngarður\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-star-pride-2027-08-19-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:Star Pride – 212 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 19.08.2027 kl. 07:00.\nBrottför: 19.08.2027 kl. 17:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 212. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-ambition-2027-08-20-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:Ambition – 1.196 farþ. hámark
+DESCRIPTION:Koma: 20.08.2027 kl. 07:00.\nBrottför: 20.08.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 1.196. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-celebrity-silhouette-2027-08-20-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270822
+SUMMARY:Celebrity Silhouette – 2.886 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 20.08.2027 kl. 07:00.\nBrottför: 21.08.2027 kl. 19:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.886. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabir
+ gða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt s
+ kipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-crystal-symphony-2027-08-21-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:Crystal Symphony – 960 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 21.08.2027 kl. 07:00.\nBrottför: 21.08.2027 kl. 19:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 960. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Korngarður\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-vista-2027-08-21-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270823
+SUMMARY:Vista – 1.200 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 21.08.2027 kl. 07:00.\nBrottför: 22.08.2027 kl. 17:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 1.200. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabir
+ gða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt s
+ kipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-rotterdam-2027-08-22-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:Rotterdam – 2.601 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 22.08.2027 kl. 07:00.\nBrottför: 22.08.2027 kl. 22:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.601. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabir
+ gða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt s
+ kipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-the-world-2027-08-22-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:The World – 699 farþ. hámark
+DESCRIPTION:Koma: 22.08.2027 kl. 09:00.\nBrottför: 22.08.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 699. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirgða
+ \; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt skipa
+ koma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hjá h
+ öfninni fyrir akstur.
+LOCATION:Korngarður\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-zuiderdam-2027-08-23-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+SUMMARY:Zuiderdam – 2.272 farþ. hámark
+DESCRIPTION:Koma: 23.08.2027 kl. 07:00.\nBrottför: 23.08.2027 kl. 21:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.272. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-aidaluna-2027-08-23-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270825
+SUMMARY:AIDAluna – 2.050 farþ. hámark
+DESCRIPTION:Koma: 23.08.2027 kl. 19:30.\nBrottför: 24.08.2027 kl. 16:30.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.050. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-msc-preziosa-2027-08-24-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270826
+SUMMARY:MSC Preziosa – 3.502 farþ. hámark
+DESCRIPTION:Koma: 24.08.2027 kl. 10:00.\nBrottför: 25.08.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 3.502. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-azamara-quest-2027-08-25-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270827
+SUMMARY:Azamara Quest – 716 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 25.08.2027 kl. 06:00.\nBrottför: 26.08.2027 kl. 17:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 716. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Korngarður\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-evrima-2027-08-25-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Evrima – 298 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 25.08.2027 kl. 07:00.\nBrottför: 25.08.2027 kl. 19:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 298. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-star-pride-2027-08-26-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Star Pride – 212 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 26.08.2027 kl. 07:00.\nBrottför: 26.08.2027 kl. 17:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 212. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-national-geographic-endurance-2027-08-27-2027@island-d
+ agatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:National Geographic Endurance – 170 farþ. hámark · farþegaski
+ pti
+DESCRIPTION:Koma: 27.08.2027 kl. 06:00.\nBrottför: 27.08.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 170. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-amadea-2027-08-27-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:Amadea – 594 farþ. hámark
+DESCRIPTION:Koma: 27.08.2027 kl. 08:00.\nBrottför: 27.08.2027 kl. 20:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 594. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirgða
+ \; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt skipa
+ koma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hjá h
+ öfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-queen-mary-2-2027-08-27-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:Queen Mary 2 – 2.691 farþ. hámark
+DESCRIPTION:Koma: 27.08.2027 kl. 08:00.\nBrottför: 27.08.2027 kl. 21:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.691. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-silver-endeavour-2027-08-28-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Silver Endeavour – 260 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 28.08.2027 kl. 06:00.\nBrottför: 28.08.2027 kl. 19:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 260. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-seven-seas-splendor-2027-08-28-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Seven Seas Splendor – 746 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 28.08.2027 kl. 07:00.\nBrottför: 28.08.2027 kl. 17:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 746. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-queen-victoria-2027-08-29-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270831
+SUMMARY:Queen Victoria – 2.023 farþ. hámark
+DESCRIPTION:Koma: 29.08.2027 kl. 08:00.\nBrottför: 30.08.2027 kl. 23:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.023. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-caribbean-princess-2027-08-30-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+SUMMARY:Caribbean Princess – 3.140 farþ. hámark
+DESCRIPTION:Koma: 30.08.2027 kl. 08:00.\nBrottför: 30.08.2027 kl. 20:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 3.140. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-star-pride-2027-09-02-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:Star Pride – 212 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 02.09.2027 kl. 07:00.\nBrottför: 02.09.2027 kl. 17:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 212. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-viking-mars-2027-09-02-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:Viking Mars – 930 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 02.09.2027 kl. 07:00.\nBrottför: 02.09.2027 kl. 20:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 930. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-crystal-symphony-2027-09-02-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270904
+SUMMARY:Crystal Symphony – 960 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 02.09.2027 kl. 08:00.\nBrottför: 03.09.2027 kl. 19:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 960. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-fram-2027-09-03-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:Fram – 254 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 03.09.2027 kl. 06:00.\nBrottför: 03.09.2027 kl. 20:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 254. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-explora-4-2027-09-03-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270905
+SUMMARY:Explora 4 – 962 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 03.09.2027 kl. 09:00.\nBrottför: 04.09.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 962. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-world-voyager-2027-09-04-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270906
+SUMMARY:World Voyager – 200 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 04.09.2027 kl. 07:00.\nBrottför: 05.09.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 200. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-mein-schiff-1-2027-09-04-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270906
+SUMMARY:Mein Schiff 1 – 2.894 farþ. hámark
+DESCRIPTION:Koma: 04.09.2027 kl. 13:00.\nBrottför: 05.09.2027 kl. 19:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.894. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-sea-spirit-2027-09-06-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Sea Spirit – 114 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 06.09.2027 kl. 06:30.\nBrottför: 06.09.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 114. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-silver-endeavour-2027-09-07-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:Silver Endeavour – 260 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 07.09.2027 kl. 07:30.\nBrottför: 07.09.2027 kl. 19:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 260. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-aidaluna-2027-09-07-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:AIDAluna – 2.050 farþ. hámark
+DESCRIPTION:Koma: 07.09.2027 kl. 08:00.\nBrottför: 07.09.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.050. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-norwegian-prima-2027-09-08-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270910
+SUMMARY:Norwegian Prima – 3.195 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 08.09.2027 kl. 07:00.\nBrottför: 09.09.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 3.195. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabir
+ gða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt s
+ kipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-sirena-2027-09-09-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+SUMMARY:Sirena – 670 farþ. hámark
+DESCRIPTION:Koma: 09.09.2027 kl. 07:00.\nBrottför: 09.09.2027 kl. 19:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 670. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirgða
+ \; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt skipa
+ koma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hjá h
+ öfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-douglas-mawson-2027-09-09-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+SUMMARY:Douglas Mawson – 170 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 09.09.2027 kl. 08:00.\nBrottför: 09.09.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 170. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-ocean-albatros-2027-09-10-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:Ocean Albatros – 186 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 10.09.2027 kl. 06:00.\nBrottför: 10.09.2027 kl. 20:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 186. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-seabourn-quest-2027-09-11-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Seabourn Quest – 450 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 11.09.2027 kl. 07:00.\nBrottför: 11.09.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 450. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-viking-mira-2027-09-12-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Viking Mira – 990 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 12.09.2027 kl. 05:00.\nBrottför: 12.09.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 990. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-sea-spirit-2027-09-15-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Sea Spirit – 114 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 15.09.2027 kl. 03:00.\nBrottför: 15.09.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 114. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-fram-2027-09-17-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:Fram – 254 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 17.09.2027 kl. 06:00.\nBrottför: 17.09.2027 kl. 20:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 254. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-ocean-albatros-2027-09-17-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:Ocean Albatros – 186 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 17.09.2027 kl. 06:00.\nBrottför: 17.09.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 186. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Faxagarður\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-hamburg-2027-09-18-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:Hamburg – 408 farþ. hámark
+DESCRIPTION:Koma: 18.09.2027 kl. 06:30.\nBrottför: 18.09.2027 kl. 17:30.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 408. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirgða
+ \; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt skipa
+ koma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hjá h
+ öfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-douglas-mawson-2027-09-18-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:Douglas Mawson – 170 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 18.09.2027 kl. 08:00.\nBrottför: 18.09.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 170. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Faxagarður\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-national-geographic-endurance-2027-09-21-2027@island-d
+ agatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:National Geographic Endurance – 170 farþ. hámark · farþegaski
+ pti
+DESCRIPTION:Koma: 21.09.2027 kl. 06:00.\nBrottför: 21.09.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 170. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-sea-spirit-2027-09-24-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:Sea Spirit – 114 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 24.09.2027 kl. 03:00.\nBrottför: 24.09.2027 kl. 15:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 114. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-norwegian-jewel-2027-09-25-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270927
+SUMMARY:Norwegian Jewel – 2.368 farþ. hámark
+DESCRIPTION:Koma: 25.09.2027 kl. 10:00.\nBrottför: 26.09.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 2.368. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Vör\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-fram-2027-09-26-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Fram – 254 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 26.09.2027 kl. 06:00.\nBrottför: 26.09.2027 kl. 20:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 254. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-ocean-albatros-2027-09-28-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:Ocean Albatros – 186 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 28.09.2027 kl. 06:00.\nBrottför: 28.09.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 186. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-le-commandant-charcot-2027-09-29-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271001
+SUMMARY:Le Commandant Charcot – 250 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 29.09.2027 kl. 21:30.\nBrottför: 30.09.2027 kl. 14:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 250. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-discoverer-2027-10-03-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:Discoverer – 144 farþ. hámark · farþegaskipti
+DESCRIPTION:Koma: 03.10.2027 kl. 06:00.\nBrottför: 03.10.2027 kl. 18:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 144. Raunfjöldi óþekk
+ tur.\nFarþegaskipti: já\, samkvæmt áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Miðbakki\, Gamla höfnin\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:skemmtiferdaskip-pacific-world-2027-10-04-2027@island-dagatal
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:Pacific World – 1.950 farþ. hámark
+DESCRIPTION:Koma: 04.10.2027 kl. 06:00.\nBrottför: 04.10.2027 kl. 20:00.\n
+ Hámarksfarþegafjöldi samkvæmt birtum gögnum: 1.950. Raunfjöldi óþe
+ kktur.\nFarþegaskipti: ekki merkt í áætlun.\nÁætlun til bráðabirg
+ ða\; tímar\, legustaðir og skip geta breyst. Heimild: birt samantekt sk
+ ipakoma úr DOKK (Faxaflóahafnir)\, skoðuð 21.12.2026. Staðfestið hj
+ á höfninni fyrir akstur.
+LOCATION:Skarfabakki\, Sundahöfn\, Reykjavík
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://reykjavikshoreexcursions.com/cruise-ship-schedule/2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:ferdathjonusta-vestnorden-2027@island-dagatal
