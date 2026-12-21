@@ -654,6 +654,23 @@ TRANSP:TRANSPARENT
 URL:https://www.rmi.is/en/registration
 END:VEVENT
 BEGIN:VEVENT
+UID:ljosanott-2027@island-dagatal
+DTSTAMP:20261221T061000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270906
+SUMMARY:Ljósanótt
+DESCRIPTION:Menningar- og fjölskylduhátíð Reykjanesbæjar með tónlist
+ \, myndlist og fjölbreyttri dagskrá. Hápunktur hátíðarinnar er venju
+ lega á laugardagskvöldi með lýsingu Bergsins og flugeldasýningu.\nÁ
+ ætluð dagsetning 2.–5. september 2027 samkvæmt árlegri tímasetningu
+  hátíðarinnar. Nákvæm dagsetning og dagskrá 2027 bíða formlegrar s
+ taðfestingar.\nHeimild: https://www.ljosanott.is/um-ljosanott
+LOCATION:Reykjanesbær
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://www.ljosanott.is/
+END:VEVENT
+BEGIN:VEVENT
 UID:riff-2027@island-dagatal
 DTSTAMP:20261213T035400Z
 DTSTART;VALUE=DATE:20270930
