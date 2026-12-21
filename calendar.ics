@@ -271,6 +271,20 @@ TRANSP:TRANSPARENT
 URL:https://icelandairwaves.is/
 END:VEVENT
 BEGIN:VEVENT
+UID:vetrarsolstodur-2026@island-dagatal
+DTSTAMP:20261221T050600Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Vetrarsólstöður
+DESCRIPTION:Vetrarsólstöður verða kl. 20:50 að íslenskum tíma.
+  Þetta er stysti dagur ársins á norðurhveli jarðar. Eftir
+  vetrarsólstöður fer daginn að lengja. Í Reykjavík er
+  dagsbirtan um 4 klst. og 7 mínútur.
+LOCATION:Ísland
+TRANSP:TRANSPARENT
+URL:https://www.timeanddate.com/calendar/seasons.html?n=211
+END:VEVENT
+BEGIN:VEVENT
 UID:Þorláksmessa-2026@island-dagatal
 DTSTAMP:20260711T013613Z
 DTSTART;VALUE=DATE:20261223
