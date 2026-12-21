@@ -345,6 +345,88 @@ LOCATION:Ísland
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:thorrablot-ir-2027@island-dagatal
+DTSTAMP:20261221T050600Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Þorrablót ÍR
+DESCRIPTION:Þorrablót Íþróttafélags Reykjavíkur. Húsið opnar kl. 1
+ 9:00. Veislumatur frá Lux veitingum. Siggi Gunnars er veislustjóri og fr
+ am koma Stuðlabandið\, Ragga Gísla\, Herra Hnetusmjör og Emmsjé Gauti
+ . Auglýst miðaverð: 16.900 kr.
+LOCATION:Skógarsel\, Reykjavík
+TRANSP:TRANSPARENT
+URL:https://ir.is/ir/salan-a-thorrablotid-ad-hefjast/
+END:VEVENT
+BEGIN:VEVENT
+UID:bondadagur-2027@island-dagatal
+DTSTAMP:20261221T050600Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Bóndadagur – upphaf Þorra
+DESCRIPTION:Fyrsti dagur þorra samkvæmt gamla íslenska tímatalinu. Dagu
+ rinn er alltaf á föstudegi. Hefð er fyrir að gleðja bónda eða maka 
+ með blómum eða gjöf. Þorri stendur til og með 20. febrúar 2027.
+LOCATION:Ísland
+TRANSP:TRANSPARENT
+URL:https://reykjavik.is/hatidir-og-tyllidagar
+END:VEVENT
+BEGIN:VEVENT
+UID:thorrablot-breidablik-2027@island-dagatal
+DTSTAMP:20261221T050600Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Þorrablót Breiðabliks
+DESCRIPTION:Þorrablót íþróttafélagsins Breiðabliks. Samkvæmt viðbu
+ rðadagatali félagsins hefst veislan kl. 18:00 og lýkur kl. 23:30. Sjá 
+ nánari upplýsingar hjá félaginu.
+LOCATION:Smárinn\, Kópavogur
+TRANSP:TRANSPARENT
+URL:https://breidablik.is/vidburdur/thorrablot-breidabliks/
+END:VEVENT
+BEGIN:VEVENT
+UID:thorrablot-hk-2027@island-dagatal
+DTSTAMP:20261221T050600Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Þorrablót HK
+DESCRIPTION:Þorrablót Handknattleiksfélags Kópavogs kl. 19:30. Auddi og
+  Steindi sjá um veislustjórn. Hreimur og Made in Sveitin ásamt Diljá P
+ étursdóttur koma fram. Auglýst miðaverð frá 16.900 kr.
+LOCATION:Kórinn\, Kópavogur
+TRANSP:TRANSPARENT
+URL:https://tix.is/event/22643/thorrablot-hk-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:thorrablot-vikingur-2027@island-dagatal
+DTSTAMP:20261221T050600Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Þorrablót Víkings
+DESCRIPTION:Þorrablót Víkings í Víkinni. Hefst kl. 18:30. Upplýsingar
+  um viðburðinn og miðasölu eru á ARVO. Athugið framboð miða hjá m
+ iðasölunni.
+LOCATION:Víkin\, Traðarland 1\, Reykjavík
+TRANSP:TRANSPARENT
+URL:https://arvo.is/e/thorrablot-vikings
+END:VEVENT
+BEGIN:VEVENT
+UID:thorrablot-midbaer-hlidar-2027@island-dagatal
+DTSTAMP:20261221T050600Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Þorrablót Miðbæjar og Hlíða
+DESCRIPTION:Hverfishátíð með þorraveislu\, hefðbundnum veislumat og v
+ egan réttum frá Lux veitingum. Húsið opnar kl. 19:00\, borðhald hefst
+  kl. 20:15 og ballgestir geta mætt frá kl. 22:45. Eva Ruza\, Hjálmar\, 
+ Daníel Ágúst\, Salka Sól og Stuðlabandið koma fram. Aldurstakmark 18
+  ár\; einnig eru auglýstir ballmiðar.
+LOCATION:N1-höllin\, Hlíðarendi\, Reykjavík
+TRANSP:TRANSPARENT
+URL:https://www.midix.is/is/thorrablot-midbaejar-og-hlida-30-jan-2027/eid/1
+ 295
+END:VEVENT
+BEGIN:VEVENT
 UID:vetrarhatid-2027@island-dagatal
 DTSTAMP:20261213T032800Z
 DTSTART;VALUE=DATE:20270204
@@ -355,6 +437,32 @@ DESCRIPTION:Ljósahátíð með Safnanótt\, Sundlauganótt og ljósaslóð
 LOCATION:Höfuðborgarsvæðið
 TRANSP:TRANSPARENT
 URL:https://www.reykjavik.is/vetrarhatid
+END:VEVENT
+BEGIN:VEVENT
+UID:thorrathraell-2027@island-dagatal
+DTSTAMP:20261221T050600Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Þorraþræll – síðasti dagur Þorra
+DESCRIPTION:Síðasti dagur þorra samkvæmt gamla íslenska tímatalinu. N
+ æsti dagur er konudagur og upphaf góu. Þorrablót eru haldin til að fa
+ gna þorramánuði og íslenskum matarhefðum.
+LOCATION:Ísland
+TRANSP:TRANSPARENT
+URL:https://www.dagviti.is/thorrablot
+END:VEVENT
+BEGIN:VEVENT
+UID:konudagur-2027@island-dagatal
+DTSTAMP:20261221T050600Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Konudagur – upphaf Góu
+DESCRIPTION:Fyrsti dagur góu samkvæmt gamla íslenska tímatalinu. Hefð 
+ er fyrir að gleðja konur með blómum\, gjöfum eða athygli. Konudagur 
+ er alltaf á sunnudegi.
+LOCATION:Ísland
+TRANSP:TRANSPARENT
+URL:https://reykjavik.is/hatidir-og-tyllidagar
 END:VEVENT
 BEGIN:VEVENT
 UID:Skírdagur-2027@island-dagatal
