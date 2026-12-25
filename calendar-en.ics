@@ -1,0 +1,1274 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//island-dagatal//Iceland - Holidays and Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Iceland – Holidays and Events
+X-WR-CALDESC:Icelandic public holidays\, traditions and major annual events
+ .
+X-WR-TIMEZONE:Atlantic/Reykjavik
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:Nýársdagur-2026-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year's Day
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vetrarhatid-2026-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20260205
+DTEND;VALUE=DATE:20260209
+SUMMARY:Winter Lights Festival
+DESCRIPTION:A festival of light and darkness in the capital region. The pro
+ gramme includes the Light Trail\, Museum Night and Pool Night.
+LOCATION:Capital Region
+TRANSP:TRANSPARENT
+URL:https://vetrarhatid.is/
+END:VEVENT
+BEGIN:VEVENT
+UID:Skírdagur-2026-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20260402
+DTEND;VALUE=DATE:20260403
+SUMMARY:Maundy Thursday
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Föstudagurinn langi-2026-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Páskadagur-2026-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Annar í páskum-2026-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Sumardagurinn fyrsti-2026-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20260423
+DTEND;VALUE=DATE:20260424
+SUMMARY:First Day of Summer
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Verkalýðsdagurinn-2026-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:honnunarmars-2026-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20260506
+DTEND;VALUE=DATE:20260511
+SUMMARY:DesignMarch
+DESCRIPTION:Annual design festival focusing on design\, innovation and arch
+ itecture.
+LOCATION:Reykjavík
+TRANSP:TRANSPARENT
+URL:https://designmarch.is/
+END:VEVENT
+BEGIN:VEVENT
+UID:Uppstigningardagur-2026-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20260514
+DTEND;VALUE=DATE:20260515
+SUMMARY:Ascension Day
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Hvítasunnudagur-2026-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20260524
+DTEND;VALUE=DATE:20260525
+SUMMARY:Whit Sunday
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Annar í hvítasunnu-2026-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20260525
+DTEND;VALUE=DATE:20260526
+SUMMARY:Whit Monday
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sjomannadagurinn-2026-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20260607
+DTEND;VALUE=DATE:20260608
+SUMMARY:Seafarers' Day
+DESCRIPTION:A celebration of Icelandic seafarers held throughout the countr
+ y.
+LOCATION:Nationwide
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Þjóðhátíðardagurinn-2026-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20260617
+DTEND;VALUE=DATE:20260618
+SUMMARY:Icelandic National Day
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:landsmot-umfi-50plus-2026-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20260626
+DTEND;VALUE=DATE:20260629
+SUMMARY:UMFÍ National Sports Festival 50+
+DESCRIPTION:UMFÍ sports and physical activity festival for people aged 50 
+ and over.
+LOCATION:Hrafnagilshverfi\, Akureyri and Dalvík
+TRANSP:TRANSPARENT
+URL:https://www.umfi.is/vidburdir/landsmot-umfi-50plus/
+END:VEVENT
+BEGIN:VEVENT
+UID:landsmot-hestamanna-2026-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20260705
+DTEND;VALUE=DATE:20260712
+SUMMARY:National Icelandic Horse Festival (Landsmót)
+DESCRIPTION:Iceland's largest equestrian event\, featuring competitions\, b
+ reeding shows and a varied programme.
+LOCATION:Hólar í Hjaltadal\, Skagafjörður
+TRANSP:TRANSPARENT
+URL:https://www.landsmot.is/is
+END:VEVENT
+BEGIN:VEVENT
+UID:kotelettan-2026-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20260710
+DTEND;VALUE=DATE:20260712
+SUMMARY:Kótelettan Festival
+DESCRIPTION:Music\, barbecue and family festival in Selfoss.
+LOCATION:Selfoss
+TRANSP:TRANSPARENT
+URL:https://kotelettan.is/
+END:VEVENT
+BEGIN:VEVENT
+UID:unglingalandsmot-umfi-2026-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20260731
+DTEND;VALUE=DATE:20260804
+SUMMARY:UMFÍ Youth Sports Festival
+DESCRIPTION:UMFÍ sports and family festival for children and young people 
+ over the Commerce Day weekend.
+LOCATION:Sauðárkrókur
+TRANSP:TRANSPARENT
+URL:https://www.umfi.is/vidburdir/unglingalandsmot/
+END:VEVENT
+BEGIN:VEVENT
+UID:thjodhatid-2026-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20260731
+DTEND;VALUE=DATE:20260804
+SUMMARY:Þjóðhátíð – Westman Islands Festival
+DESCRIPTION:Annual outdoor festival in Herjólfsdalur with music\, hillside
+  singalongs and the traditional festival programme.
+LOCATION:Herjólfsdalur\, Westman Islands (Vestmannaeyjar)
+TRANSP:TRANSPARENT
+URL:https://www.dalurinn.is/
+END:VEVENT
+BEGIN:VEVENT
+UID:Frídagur verslunarmanna-2026-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20260803
+DTEND;VALUE=DATE:20260804
+SUMMARY:Commerce Day (Bank Holiday)
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:reykjavik-pride-2026-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20260804
+DTEND;VALUE=DATE:20260810
+SUMMARY:Reykjavík Pride
+DESCRIPTION:Annual celebration of Reykjavík's LGBTQ+ community. The Pride 
+ parade takes place on Saturday\, 8 August.
+LOCATION:Reykjavík
+TRANSP:TRANSPARENT
+URL:https://hinsegindagar.is/
+END:VEVENT
+BEGIN:VEVENT
+UID:menningarnott-2026-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:Reykjavík Culture Night
+DESCRIPTION:Reykjavík's largest anniversary and city festival with a varie
+ d cultural programme in the city centre.
+LOCATION:Central Reykjavík
+TRANSP:TRANSPARENT
+URL:https://reykjavik.is/menningarnott
+END:VEVENT
+BEGIN:VEVENT
+UID:reykjavik-marathon-2026-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:Íslandsbanki Reykjavík Marathon
+DESCRIPTION:Annual running event in Reykjavík featuring a marathon\, half 
+ marathon\, 10 km race and fun run.
+LOCATION:Reykjavík
+TRANSP:TRANSPARENT
+URL:https://www.rmi.is/
+END:VEVENT
+BEGIN:VEVENT
+UID:riff-2026-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20261005
+SUMMARY:RIFF – Reykjavík International Film Festival
+DESCRIPTION:Iceland's largest film festival\, featuring Icelandic and inter
+ national films\, events and guests.
+LOCATION:Reykjavík
+TRANSP:TRANSPARENT
+URL:https://riff.is/
+END:VEVENT
+BEGIN:VEVENT
+UID:iceland-airwaves-2026-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261108
+SUMMARY:Iceland Airwaves
+DESCRIPTION:Annual music festival in Reykjavík featuring Icelandic and int
+ ernational musicians.
+LOCATION:Central Reykjavík
+TRANSP:TRANSPARENT
+URL:https://icelandairwaves.is/
+END:VEVENT
+BEGIN:VEVENT
+UID:vetrarsolstodur-2026-en@island-dagatal
+DTSTAMP:20261221T050600Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Winter Solstice
+DESCRIPTION:The winter solstice occurs at 20:50 Icelandic time. This is the
+  shortest day of the year in the Northern Hemisphere. Days begin to get lo
+ nger after the solstice. Reykjavík has around 4 hours and 7 minutes of da
+ ylight.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+URL:https://www.timeanddate.com/calendar/seasons.html?n=211
+END:VEVENT
+BEGIN:VEVENT
+UID:Þorláksmessa-2026-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:St. Thorlak's Day
+DESCRIPTION:Traditional Icelandic day before Christmas Eve. Many people eat
+  fermented skate and finish their Christmas preparations.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Aðfangadagur (frá kl. 13)-2026-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Christmas Eve (from 1 pm)
+DESCRIPTION:Public holiday in Iceland from 1 pm.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Jóladagur-2026-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Annar í jólum-2026-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Gamlársdagur (frá kl. 13)-2026-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:New Year's Eve (from 1 pm)
+DESCRIPTION:Public holiday in Iceland from 1 pm.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Nýársdagur-2027-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year's Day
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:thorrablot-ir-2027-en@island-dagatal
+DTSTAMP:20261221T050600Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:ÍR Þorrablót (Midwinter Feast)
+DESCRIPTION:Midwinter feast of the Reykjavík Sports Club (ÍR). Doors open
+  at 19:00. Festive food from Lux veitingar. Siggi Gunnars hosts\, with per
+ formances by Stuðlabandið\, Ragga Gísla\, Herra Hnetusmjör and Emmsjé
+  Gauti. Advertised ticket price: ISK 16\,900.
+LOCATION:Skógarsel\, Reykjavík
+TRANSP:TRANSPARENT
+URL:https://ir.is/ir/salan-a-thorrablotid-ad-hefjast/
+END:VEVENT
+BEGIN:VEVENT
+UID:bondadagur-2027-en@island-dagatal
+DTSTAMP:20261221T050600Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Husband's Day – Start of Þorri
+DESCRIPTION:The first day of Þorri according to the old Icelandic calendar
+ . It always falls on a Friday. Traditionally\, husbands or partners are tr
+ eated to flowers or a gift. Þorri runs through 20 February 2027.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+URL:https://reykjavik.is/hatidir-og-tyllidagar
+END:VEVENT
+BEGIN:VEVENT
+UID:thorrablot-breidablik-2027-en@island-dagatal
+DTSTAMP:20261221T050600Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Breiðablik Þorrablót (Midwinter Feast)
+DESCRIPTION:Midwinter feast of Breiðablik Sports Club. According to the cl
+ ub's event calendar\, the feast starts at 18:00 and ends at 23:30. See the
+  club for further information.
+LOCATION:Smárinn\, Kópavogur
+TRANSP:TRANSPARENT
+URL:https://breidablik.is/vidburdur/thorrablot-breidabliks/
+END:VEVENT
+BEGIN:VEVENT
+UID:thorrablot-hk-2027-en@island-dagatal
+DTSTAMP:20261221T050600Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:HK Þorrablót (Midwinter Feast)
+DESCRIPTION:Midwinter feast of HK (Handball Club of Kópavogur) at 19:30. A
+ uddi and Steindi host. Hreimur and Made in Sveitin perform alongside Dilj
+ á Pétursdóttir. Advertised ticket prices start at ISK 16\,900.
+LOCATION:Kórinn\, Kópavogur
+TRANSP:TRANSPARENT
+URL:https://tix.is/event/22643/thorrablot-hk-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:thorrablot-vikingur-2027-en@island-dagatal
+DTSTAMP:20261221T050600Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Víkingur Þorrablót (Midwinter Feast)
+DESCRIPTION:Víkingur's midwinter feast at Víkin. Starts at 18:30. Event a
+ nd ticket information is available on ARVO. Check ticket availability with
+  the seller.
+LOCATION:Víkin\, Traðarland 1\, Reykjavík
+TRANSP:TRANSPARENT
+URL:https://arvo.is/e/thorrablot-vikings
+END:VEVENT
+BEGIN:VEVENT
+UID:thorrablot-midbaer-hlidar-2027-en@island-dagatal
+DTSTAMP:20261221T050600Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Miðbær and Hlíðar Þorrablót (Midwinter Feast)
+DESCRIPTION:Neighbourhood festival featuring a Þorri feast\, traditional f
+ estive food and vegan dishes from Lux veitingar. Doors open at 19:00\, din
+ ner starts at 20:15 and dance guests can arrive from 22:45. Eva Ruza\, Hj
+ álmar\, Daníel Ágúst\, Salka Sól and Stuðlabandið perform. Minimum 
+ age: 18\; dance-only tickets are also advertised.
+LOCATION:N1 Hall\, Hlíðarendi\, Reykjavík
+TRANSP:TRANSPARENT
+URL:https://www.midix.is/is/thorrablot-midbaejar-og-hlida-30-jan-2027/eid/1
+ 295
+END:VEVENT
+BEGIN:VEVENT
+UID:vetrarhatid-2027-en@island-dagatal
+DTSTAMP:20261213T032800Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270208
+SUMMARY:Winter Lights Festival
+DESCRIPTION:Festival of lights featuring Museum Night\, Pool Night and a li
+ ght trail.
+LOCATION:Capital Region
+TRANSP:TRANSPARENT
+URL:https://www.reykjavik.is/vetrarhatid
+END:VEVENT
+BEGIN:VEVENT
+UID:thorrathraell-2027-en@island-dagatal
+DTSTAMP:20261221T050600Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Þorraþræll – Last Day of Þorri
+DESCRIPTION:The last day of Þorri according to the old Icelandic calendar.
+  The following day is Women's Day and the start of Góa. Þorrablót feast
+ s celebrate the month of Þorri and Icelandic food traditions.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+URL:https://www.dagviti.is/thorrablot
+END:VEVENT
+BEGIN:VEVENT
+UID:konudagur-2027-en@island-dagatal
+DTSTAMP:20261221T050600Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Women's Day – Start of Góa
+DESCRIPTION:The first day of Góa according to the old Icelandic calendar. 
+ Traditionally\, women are treated to flowers\, gifts or attention. Women's
+  Day always falls on a Sunday.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+URL:https://reykjavik.is/hatidir-og-tyllidagar
+END:VEVENT
+BEGIN:VEVENT
+UID:Skírdagur-2027-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Maundy Thursday
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Föstudagurinn langi-2027-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Páskadagur-2027-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Annar í páskum-2027-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:honnunarmars-2027-en@island-dagatal
+DTSTAMP:20261213T032800Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270412
+SUMMARY:DesignMarch
+DESCRIPTION:Design festival featuring exhibitions and events throughout the
+  city.
+LOCATION:Reykjavík
+TRANSP:TRANSPARENT
+URL:https://www.honnunarmidstod.is/honnunarmars
+END:VEVENT
+BEGIN:VEVENT
+UID:Sumardagurinn fyrsti-2027-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:First Day of Summer
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Verkalýðsdagurinn-2027-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Uppstigningardagur-2027-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Ascension Day
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Hvítasunnudagur-2027-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Whit Sunday
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Annar í hvítasunnu-2027-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Whit Monday
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sjomannadagurinn-2027-en@island-dagatal
+DTSTAMP:20261213T035400Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Seafarers' Day
+DESCRIPTION:A celebration of Icelandic seafarers.
+LOCATION:Nationwide
+TRANSP:TRANSPARENT
+URL:https://www.althingi.is/lagas/157b/1987020.html
+END:VEVENT
+BEGIN:VEVENT
+UID:Þjóðhátíðardagurinn-2027-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Icelandic National Day
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:landsmot-umfi-50plus-2027-en@island-dagatal
+DTSTAMP:20261213T035400Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270628
+SUMMARY:UMFÍ National Sports Festival 50+
+DESCRIPTION:Sports and physical activity festival for people aged 50 and ov
+ er.
+LOCATION:Hella
+TRANSP:TRANSPARENT
+URL:https://www.umfi.is/vidburdir/landsmot-umfi-50plus/
+END:VEVENT
+BEGIN:VEVENT
+UID:kotelettan-2027-en@island-dagatal
+DTSTAMP:20261213T035400Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+SUMMARY:Kótelettan Festival
+DESCRIPTION:Music\, barbecue and family festival in Selfoss.
+LOCATION:Selfoss
+TRANSP:TRANSPARENT
+URL:https://kotelettan.is/
+END:VEVENT
+BEGIN:VEVENT
+UID:thjodhatid-2027-en@island-dagatal
+DTSTAMP:20261213T035400Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270803
+SUMMARY:Þjóðhátíð – Westman Islands Festival
+DESCRIPTION:Annual outdoor festival with music and hillside singalongs.
+LOCATION:Herjólfsdalur\, Westman Islands (Vestmannaeyjar)
+TRANSP:TRANSPARENT
+URL:https://www.dalurinn.is/
+END:VEVENT
+BEGIN:VEVENT
+UID:Frídagur verslunarmanna-2027-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Commerce Day (Bank Holiday)
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menningarnott-2027-en@island-dagatal
+DTSTAMP:20261213T032800Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:Reykjavík Culture Night
+DESCRIPTION:Reykjavík's anniversary and city festival featuring cultural e
+ vents.
+LOCATION:Reykjavík
+TRANSP:TRANSPARENT
+URL:https://www.reykjavik.is/menningarnott
+END:VEVENT
+BEGIN:VEVENT
+UID:reykjavik-marathon-2027-en@island-dagatal
+DTSTAMP:20261213T032800Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:Íslandsbanki Reykjavík Marathon
+DESCRIPTION:Marathon\, half marathon\, 10 km race and fun run.
+LOCATION:Reykjavík
+TRANSP:TRANSPARENT
+URL:https://www.rmi.is/en/registration
+END:VEVENT
+BEGIN:VEVENT
+UID:ljosanott-2027-en@island-dagatal
+DTSTAMP:20261221T061000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270906
+SUMMARY:Ljósanótt – Night of Lights
+DESCRIPTION:Reykjanesbær's cultural and family festival featuring music\, 
+ visual arts and a varied programme. The festival usually culminates on Sat
+ urday evening with the illumination of the Bergið cliffs and a fireworks 
+ display.\nEstimated dates: 2–5 September 2027\, based on the festival's 
+ annual timing. The exact dates and programme for 2027 await formal confirm
+ ation.\nSource: https://www.ljosanott.is/um-ljosanott
+LOCATION:Reykjanesbær
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://www.ljosanott.is/
+END:VEVENT
+BEGIN:VEVENT
+UID:riff-2027-en@island-dagatal
+DTSTAMP:20261213T035400Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271011
+SUMMARY:RIFF – Reykjavík International Film Festival
+DESCRIPTION:International film festival featuring screenings and events.
+LOCATION:Reykjavík
+TRANSP:TRANSPARENT
+URL:https://riff.is/en/participate/
+END:VEVENT
+BEGIN:VEVENT
+UID:iceland-airwaves-2027-en@island-dagatal
+DTSTAMP:20261213T032800Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271114
+SUMMARY:Iceland Airwaves
+DESCRIPTION:Music festival at multiple concert venues across Reykjavík.
+LOCATION:Reykjavík
+TRANSP:TRANSPARENT
+URL:https://icelandairwaves.is/
+END:VEVENT
+BEGIN:VEVENT
+UID:Þorláksmessa-2027-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:St. Thorlak's Day
+DESCRIPTION:Traditional Icelandic day before Christmas Eve. Many people eat
+  fermented skate and finish their Christmas preparations.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Aðfangadagur (frá kl. 13)-2027-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Christmas Eve (from 1 pm)
+DESCRIPTION:Public holiday in Iceland from 1 pm.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Jóladagur-2027-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Annar í jólum-2027-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Gamlársdagur (frá kl. 13)-2027-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:New Year's Eve (from 1 pm)
+DESCRIPTION:Public holiday in Iceland from 1 pm.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Nýársdagur-2028-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year's Day
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Skírdagur-2028-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20280413
+DTEND;VALUE=DATE:20280414
+SUMMARY:Maundy Thursday
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Föstudagurinn langi-2028-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Páskadagur-2028-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20280416
+DTEND;VALUE=DATE:20280417
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Annar í páskum-2028-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20280417
+DTEND;VALUE=DATE:20280418
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Sumardagurinn fyrsti-2028-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20280420
+DTEND;VALUE=DATE:20280421
+SUMMARY:First Day of Summer
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Verkalýðsdagurinn-2028-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Uppstigningardagur-2028-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20280525
+DTEND;VALUE=DATE:20280526
+SUMMARY:Ascension Day
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Hvítasunnudagur-2028-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20280604
+DTEND;VALUE=DATE:20280605
+SUMMARY:Whit Sunday
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Annar í hvítasunnu-2028-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20280605
+DTEND;VALUE=DATE:20280606
+SUMMARY:Whit Monday
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Þjóðhátíðardagurinn-2028-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20280617
+DTEND;VALUE=DATE:20280618
+SUMMARY:Icelandic National Day
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Frídagur verslunarmanna-2028-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20280807
+DTEND;VALUE=DATE:20280808
+SUMMARY:Commerce Day (Bank Holiday)
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Þorláksmessa-2028-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20281223
+DTEND;VALUE=DATE:20281224
+SUMMARY:St. Thorlak's Day
+DESCRIPTION:Traditional Icelandic day before Christmas Eve. Many people eat
+  fermented skate and finish their Christmas preparations.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Aðfangadagur (frá kl. 13)-2028-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20281224
+DTEND;VALUE=DATE:20281225
+SUMMARY:Christmas Eve (from 1 pm)
+DESCRIPTION:Public holiday in Iceland from 1 pm.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Jóladagur-2028-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Annar í jólum-2028-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20281226
+DTEND;VALUE=DATE:20281227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Gamlársdagur (frá kl. 13)-2028-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20281231
+DTEND;VALUE=DATE:20290101
+SUMMARY:New Year's Eve (from 1 pm)
+DESCRIPTION:Public holiday in Iceland from 1 pm.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Nýársdagur-2029-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20290101
+DTEND;VALUE=DATE:20290102
+SUMMARY:New Year's Day
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Skírdagur-2029-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20290329
+DTEND;VALUE=DATE:20290330
+SUMMARY:Maundy Thursday
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Föstudagurinn langi-2029-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20290330
+DTEND;VALUE=DATE:20290331
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Páskadagur-2029-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20290401
+DTEND;VALUE=DATE:20290402
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Annar í páskum-2029-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20290402
+DTEND;VALUE=DATE:20290403
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Sumardagurinn fyrsti-2029-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20290419
+DTEND;VALUE=DATE:20290420
+SUMMARY:First Day of Summer
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Verkalýðsdagurinn-2029-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20290501
+DTEND;VALUE=DATE:20290502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Uppstigningardagur-2029-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20290510
+DTEND;VALUE=DATE:20290511
+SUMMARY:Ascension Day
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Hvítasunnudagur-2029-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20290520
+DTEND;VALUE=DATE:20290521
+SUMMARY:Whit Sunday
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Annar í hvítasunnu-2029-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20290521
+DTEND;VALUE=DATE:20290522
+SUMMARY:Whit Monday
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Þjóðhátíðardagurinn-2029-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20290617
+DTEND;VALUE=DATE:20290618
+SUMMARY:Icelandic National Day
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Frídagur verslunarmanna-2029-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20290806
+DTEND;VALUE=DATE:20290807
+SUMMARY:Commerce Day (Bank Holiday)
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Þorláksmessa-2029-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20291223
+DTEND;VALUE=DATE:20291224
+SUMMARY:St. Thorlak's Day
+DESCRIPTION:Traditional Icelandic day before Christmas Eve. Many people eat
+  fermented skate and finish their Christmas preparations.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Aðfangadagur (frá kl. 13)-2029-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20291224
+DTEND;VALUE=DATE:20291225
+SUMMARY:Christmas Eve (from 1 pm)
+DESCRIPTION:Public holiday in Iceland from 1 pm.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Jóladagur-2029-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20291225
+DTEND;VALUE=DATE:20291226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Annar í jólum-2029-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20291226
+DTEND;VALUE=DATE:20291227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Gamlársdagur (frá kl. 13)-2029-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20291231
+DTEND;VALUE=DATE:20300101
+SUMMARY:New Year's Eve (from 1 pm)
+DESCRIPTION:Public holiday in Iceland from 1 pm.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Nýársdagur-2030-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20300101
+DTEND;VALUE=DATE:20300102
+SUMMARY:New Year's Day
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Skírdagur-2030-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20300418
+DTEND;VALUE=DATE:20300419
+SUMMARY:Maundy Thursday
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Föstudagurinn langi-2030-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20300419
+DTEND;VALUE=DATE:20300420
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Páskadagur-2030-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20300421
+DTEND;VALUE=DATE:20300422
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Annar í páskum-2030-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20300422
+DTEND;VALUE=DATE:20300423
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Sumardagurinn fyrsti-2030-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20300425
+DTEND;VALUE=DATE:20300426
+SUMMARY:First Day of Summer
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Verkalýðsdagurinn-2030-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20300501
+DTEND;VALUE=DATE:20300502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Uppstigningardagur-2030-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20300530
+DTEND;VALUE=DATE:20300531
+SUMMARY:Ascension Day
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Hvítasunnudagur-2030-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20300609
+DTEND;VALUE=DATE:20300610
+SUMMARY:Whit Sunday
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Annar í hvítasunnu-2030-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20300610
+DTEND;VALUE=DATE:20300611
+SUMMARY:Whit Monday
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Þjóðhátíðardagurinn-2030-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20300617
+DTEND;VALUE=DATE:20300618
+SUMMARY:Icelandic National Day
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Frídagur verslunarmanna-2030-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20300805
+DTEND;VALUE=DATE:20300806
+SUMMARY:Commerce Day (Bank Holiday)
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Þorláksmessa-2030-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20301223
+DTEND;VALUE=DATE:20301224
+SUMMARY:St. Thorlak's Day
+DESCRIPTION:Traditional Icelandic day before Christmas Eve. Many people eat
+  fermented skate and finish their Christmas preparations.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Aðfangadagur (frá kl. 13)-2030-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20301224
+DTEND;VALUE=DATE:20301225
+SUMMARY:Christmas Eve (from 1 pm)
+DESCRIPTION:Public holiday in Iceland from 1 pm.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Jóladagur-2030-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20301225
+DTEND;VALUE=DATE:20301226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Annar í jólum-2030-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20301226
+DTEND;VALUE=DATE:20301227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:Gamlársdagur (frá kl. 13)-2030-en@island-dagatal
+DTSTAMP:20260711T013613Z
+DTSTART;VALUE=DATE:20301231
+DTEND;VALUE=DATE:20310101
+SUMMARY:New Year's Eve (from 1 pm)
+DESCRIPTION:Public holiday in Iceland from 1 pm.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
