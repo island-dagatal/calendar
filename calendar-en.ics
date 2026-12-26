@@ -557,16 +557,20 @@ URL:https://www.honnunarmidstod.is/honnunarmars
 END:VEVENT
 BEGIN:VEVENT
 UID:nagladekk-takmorkun-2027-en@island-dagatal
-DTSTAMP:20261226T094700Z
-SEQUENCE:0
+DTSTAMP:20261226T095258Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
-SUMMARY:Studded tyres – general restriction begins
-DESCRIPTION:Under the general Icelandic vehicle equipment rule\, studded ty
- res are restricted from 15 April through 31 October\, except where driving
-  conditions require them. Date follows the standing rule\; check official 
- changes and road conditions.\nSources: https://adverts.stjornartidindi.is/
- 822_2004.pdf#page=73\nhttps://island.is/s/logreglan/frett/nagladekk-5
+SUMMARY:Summer tyres – end of studded tyre season
+DESCRIPTION:The general restriction on studded tyres begins 15 April and la
+ sts through 31 October. Change to suitable non-studded tyres when conditio
+ ns allow\; studded tyres remain permitted if driving conditions require th
+ em. Using studs without justification during the restricted period can res
+ ult in a fine. Summer tyres are not mandatory if suitable non-studded wint
+ er tyres are needed. Date follows the standing rule\; check current police
+  guidance and road conditions.\nSources: https://adverts.stjornartidindi.i
+ s/822_2004.pdf#page=73\nhttps://island.is/s/logreglan/frett/nagladekk-5\nh
+ ttps://island.is/s/logreglan/frett/nagladekk4%20ma%C3%AD
 URL:https://adverts.stjornartidindi.is/822_2004.pdf#page=73
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -795,17 +799,17 @@ URL:https://riff.is/en/participate/
 END:VEVENT
 BEGIN:VEVENT
 UID:nagladekk-heimild-2027-en@island-dagatal
-DTSTAMP:20261226T094700Z
-SEQUENCE:0
+DTSTAMP:20261226T095258Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271102
-SUMMARY:Studded tyres – general permitted period begins
-DESCRIPTION:The general studded-tyre restriction ends on 31 October\, so th
- ey are generally permitted from 1 November. Studded tyres are not mandator
- y\; choose equipment suitable for the driving conditions. Date follows the
-  standing rule\; check official changes.\nSources: https://adverts.stjorna
- rtidindi.is/822_2004.pdf#page=73\nhttps://island.is/s/logreglan/frett/nagl
- adekk-5
+SUMMARY:Studded tyres – season begins
+DESCRIPTION:The general period for using studded tyres begins on 1 November
+ . Studded tyres are not mandatory\; use tyres suitable for road conditions
+ \, including before November if conditions require. Date follows the stand
+ ing rule\; check current police guidance and road conditions.\nSources: ht
+ tps://adverts.stjornartidindi.is/822_2004.pdf#page=73\nhttps://island.is/s
+ /logreglan/frett/nagladekk-5
 URL:https://adverts.stjornartidindi.is/822_2004.pdf#page=73
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT

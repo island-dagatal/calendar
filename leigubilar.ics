@@ -143,17 +143,20 @@ URL:https://www.harpa.is/en/events/22561
 END:VEVENT
 BEGIN:VEVENT
 UID:leigubilar-nagladekk-takmorkun-2027@island-dagatal
-DTSTAMP:20261226T094700Z
-SEQUENCE:0
+DTSTAMP:20261226T095258Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
-SUMMARY:Nagladekk – almenn takmörkun hefst
-DESCRIPTION:Samkvæmt almennri reglu um búnað ökutækja er notkun naglad
- ekkja takmörkuð frá 15. apríl til og með 31. október. Undantekning g
- ildir þegar akstursaðstæður krefjast þeirra. Dagsetning er leidd af g
- ildandi almennri reglu\; fylgist með opinberum breytingum og færð.\nHei
- mildir: https://adverts.stjornartidindi.is/822_2004.pdf#page=73\nhttps://i
- sland.is/s/logreglan/frett/nagladekk-5
+SUMMARY:Sumardekk – lok nagladekkjatímabils
+DESCRIPTION:Almenn takmörkun á nagladekkjum gildir frá 15. apríl til og
+  með 31. október. Skiptið yfir á viðeigandi óneglda hjólbarða þeg
+ ar færð leyfir. Nagladekk eru áfram heimil ef akstursaðstæður krefja
+ st þeirra. Óheimil notkun nagladekkja á tímabilinu getur varðað sekt
+ um. Sumardekk eru ekki skyldubundin ef þörf er á viðeigandi ónegldum 
+ vetrardekkjum. Dagsetning er leidd af almennri reglu\; fylgist með leiðb
+ einingum lögreglu og færð.\nHeimildir: https://adverts.stjornartidindi.
+ is/822_2004.pdf#page=73\nhttps://island.is/s/logreglan/frett/nagladekk-5\n
+ https://island.is/s/logreglan/frett/nagladekk4%20ma%C3%AD
 URL:https://adverts.stjornartidindi.is/822_2004.pdf#page=73
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -248,17 +251,17 @@ URL:https://vestnorden.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:leigubilar-nagladekk-heimild-2027@island-dagatal
-DTSTAMP:20261226T094700Z
-SEQUENCE:0
+DTSTAMP:20261226T095258Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271102
-SUMMARY:Nagladekk – almennt leyfð frá deginum í dag
-DESCRIPTION:Almenna takmörkunin á nagladekkjum lýkur 31. október og þv
- í eru þau almennt heimil frá 1. nóvember. Notkun er ekki skyldubundin\
- ; velja skal búnað eftir akstursaðstæðum. Dagsetning er leidd af gild
- andi almennri reglu\; fylgist með opinberum breytingum.\nHeimildir: https
- ://adverts.stjornartidindi.is/822_2004.pdf#page=73\nhttps://island.is/s/lo
- greglan/frett/nagladekk-5
+SUMMARY:Nagladekk – tímabil hefst
+DESCRIPTION:Almennt nagladekkjatímabil hefst 1. nóvember. Nagladekk eru e
+ kki skyldubundin\; velja skal hjólbarða sem henta akstursaðstæðum\, e
+ innig fyrir 1. nóvember ef færð krefst. Dagsetning er leidd af almennri
+  reglu\; fylgist með leiðbeiningum lögreglu og færð.\nHeimildir: http
+ s://adverts.stjornartidindi.is/822_2004.pdf#page=73\nhttps://island.is/s/l
+ ogreglan/frett/nagladekk-5
 URL:https://adverts.stjornartidindi.is/822_2004.pdf#page=73
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
