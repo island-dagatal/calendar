@@ -11,26 +11,29 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:leigubilar-ir-2027@island-dagatal
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261226T075528Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Þorrablót ÍR
 DESCRIPTION:Húsið opnar kl. 19:00. Tækifæri til aksturs fyrir og eftir 
- veisluna.
-LOCATION:Skógarsel\, Reykjavík
+ veisluna.\nHeimild um staðsetningu: https://ir.is/starfsfolk/
+LOCATION:ÍR-heimilið\, Skógarsel 12\, Reykjavík\, Ísland
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://ir.is/ir/salan-a-thorrablotid-ad-hefjast/
 END:VEVENT
 BEGIN:VEVENT
 UID:leigubilar-breidablik-2027@island-dagatal
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261226T075528Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Þorrablót Breiðabliks
 DESCRIPTION:Auglýstur tími kl. 18:00–23:30. Líkleg eftirspurn í kring
- um upphaf og lok viðburðar.
-LOCATION:Smárinn\, Kópavogur
+ um upphaf og lok viðburðar.\nHeimild um staðsetningu: https://breidabli
+ k.is/venue/smarinn/
+LOCATION:Smárinn\, Dalsmári 5\, 201 Kópavogur\, Ísland
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://breidablik.is/vidburdur/thorrablot-breidabliks/
@@ -53,26 +56,30 @@ URL:https://www.icelandair.com/en-gb/flights/campaign/midatlantic/
 END:VEVENT
 BEGIN:VEVENT
 UID:leigubilar-hk-2027@island-dagatal
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261226T075528Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Þorrablót HK
 DESCRIPTION:Hefst kl. 19:30 samkvæmt auglýsingu. Tækifæri til aksturs f
- yrir og eftir veisluna.
-LOCATION:Kórinn\, Kópavogur
+ yrir og eftir veisluna.\nHeimild um staðsetningu: https://www.hk.is/stati
+ c/files/fotbolti/foreldrahandbok-2020-2021-lokautgafa.pdf#page=3
+LOCATION:Kórinn\, Vallakór 12–14\, 203 Kópavogur\, Ísland
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://tix.is/event/22643/thorrablot-hk-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:leigubilar-vikingur-2027@island-dagatal
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261226T075528Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Þorrablót Víkings
 DESCRIPTION:Hefst kl. 18:30 samkvæmt auglýsingu. Tækifæri til aksturs f
- yrir og eftir veisluna.
-LOCATION:Víkin\, Reykjavík
+ yrir og eftir veisluna.\nHeimild um staðsetningu: https://vikingur.is/vik
+ in/
+LOCATION:Víkin\, Traðarland 1\, 108 Reykjavík\, Ísland
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://arvo.is/e/thorrablot-vikings
@@ -106,54 +113,61 @@ URL:https://reykjavik.is/vetrarhatid
 END:VEVENT
 BEGIN:VEVENT
 UID:leigubilar-designtalks-2027@island-dagatal
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261226T075528Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:Alþjóðleg hönnunarráðstefna – DesignTalks
 DESCRIPTION:Hefst kl. 09:00. Mögulegur akstur ráðstefnugesta milli hóte
- la og Hörpu.
-LOCATION:Harpa\, Reykjavík
+ la og Hörpu.\nHeimild um staðsetningu: https://www.harpa.is/eftirlitsmyn
+ davelar
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.harpa.is/en/events/22480
 END:VEVENT
 BEGIN:VEVENT
 UID:leigubilar-socialchange-2027@island-dagatal
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261226T075528Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270410
 SUMMARY:Alþjóðleg ráðstefna – Social Change
 DESCRIPTION:Tveggja daga ráðstefna um geðheilbrigði\, bata og félagsle
- gar breytingar. Hefst kl. 08:00 fyrsta daginn. Mögulegur hótelakstur.
-LOCATION:Harpa\, Reykjavík
+ gar breytingar. Hefst kl. 08:00 fyrsta daginn. Mögulegur hótelakstur.\nH
+ eimild um staðsetningu: https://www.harpa.is/eftirlitsmyndavelar
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.harpa.is/en/events/22561
 END:VEVENT
 BEGIN:VEVENT
 UID:leigubilar-igc-2027@island-dagatal
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261226T075528Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270528
 SUMMARY:Alþjóðleg jarðhitaráðstefna (IGC)
 DESCRIPTION:Skipuleggjendur gera ráð fyrir um 700 þátttakendum frá 50
  –60 þjóðlöndum. Mögulegur akstur milli flugvallar\, hótela og Hör
- pu.
-LOCATION:Harpa\, Reykjavík
+ pu.\nHeimild um staðsetningu: https://www.harpa.is/eftirlitsmyndavelar
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://igc.is/
 END:VEVENT
 BEGIN:VEVENT
 UID:leigubilar-igarss-2027@island-dagatal
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261226T075528Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270711
 DTEND;VALUE=DATE:20270717
 SUMMARY:Alþjóðleg ráðstefna um fjarkönnun (IGARSS)
 DESCRIPTION:Háskóli Íslands gerir ráð fyrir yfir 2.500 þátttakendum.
   Möguleg aukin eftirspurn eftir flugvallar- og hótelakstri fyrir og efti
- r ráðstefnu.
-LOCATION:Reykjavík
+ r ráðstefnu.\nHeimild um staðsetningu: https://2027.ieeeigarss.org/venu
+ e.php
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://english.hi.is/news/major-remote-sensing-conference-coming-reykj
@@ -189,13 +203,15 @@ URL:https://reykjavik.is/menningarnott
 END:VEVENT
 BEGIN:VEVENT
 UID:leigubilar-iawp-2027@island-dagatal
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261226T075528Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270910
 SUMMARY:Alþjóðleg ráðstefna lögreglukvenna (IAWP)
 DESCRIPTION:Alþjóðleg fagráðstefna með gestum víða að. Mögulegur 
- akstur milli flugvallar\, hótela og Hörpu.
-LOCATION:Harpa\, Reykjavík
+ akstur milli flugvallar\, hótela og Hörpu.\nHeimild um staðsetningu: ht
+ tps://www.harpa.is/eftirlitsmyndavelar
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://iawp.wildapricot.org/2027-Reykjavik-Iceland

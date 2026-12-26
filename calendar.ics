@@ -24,7 +24,8 @@ DTSTAMP:20260711T013613Z
 DTSTART;VALUE=DATE:20260205
 DTEND;VALUE=DATE:20260209
 SUMMARY:Vetrarhátíð
-DESCRIPTION:Hátíð ljóss og myrkurs á höfuðborgarsvæðinu. Meðal dagskrárliða eru Ljósaslóð\, Safnanótt og Sundlauganótt.
+DESCRIPTION:Hátíð ljóss og myrkurs á höfuðborgarsvæðinu. Meðal da
+ gskrárliða eru Ljósaslóð\, Safnanótt og Sundlauganótt.
 LOCATION:Höfuðborgarsvæðið
 TRANSP:TRANSPARENT
 URL:https://vetrarhatid.is/
@@ -95,7 +96,8 @@ DTSTAMP:20260711T013613Z
 DTSTART;VALUE=DATE:20260506
 DTEND;VALUE=DATE:20260511
 SUMMARY:HönnunarMars
-DESCRIPTION:Árleg hönnunarhátíð þar sem hönnun\, nýsköpun og arkitektúr eru í forgrunni.
+DESCRIPTION:Árleg hönnunarhátíð þar sem hönnun\, nýsköpun og arkit
+ ektúr eru í forgrunni.
 LOCATION:Reykjavík
 TRANSP:TRANSPARENT
 URL:https://designmarch.is/
@@ -136,7 +138,8 @@ DTSTAMP:20260711T013613Z
 DTSTART;VALUE=DATE:20260607
 DTEND;VALUE=DATE:20260608
 SUMMARY:Sjómannadagurinn
-DESCRIPTION:Hátíðisdagur íslenskra sjómanna sem haldinn er víða um land.
+DESCRIPTION:Hátíðisdagur íslenskra sjómanna sem haldinn er víða um l
+ and.
 LOCATION:Um land allt
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -156,7 +159,8 @@ DTSTAMP:20260711T013613Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20260629
 SUMMARY:Landsmót UMFÍ 50+
-DESCRIPTION:Íþrótta- og hreyfihátíð UMFÍ fyrir fólk 50 ára og eldra.
+DESCRIPTION:Íþrótta- og hreyfihátíð UMFÍ fyrir fólk 50 ára og eldr
+ a.
 LOCATION:Hrafnagilshverfi\, Akureyri og Dalvík
 TRANSP:TRANSPARENT
 URL:https://www.umfi.is/vidburdir/landsmot-umfi-50plus/
@@ -167,7 +171,8 @@ DTSTAMP:20260711T013613Z
 DTSTART;VALUE=DATE:20260705
 DTEND;VALUE=DATE:20260712
 SUMMARY:Landsmót hestamanna
-DESCRIPTION:Stærsta hestamannamót landsins með keppni\, kynbótasýningum og fjölbreyttri dagskrá.
+DESCRIPTION:Stærsta hestamannamót landsins með keppni\, kynbótasýningu
+ m og fjölbreyttri dagskrá.
 LOCATION:Hólar í Hjaltadal\, Skagafjörður
 TRANSP:TRANSPARENT
 URL:https://www.landsmot.is/is
@@ -189,7 +194,8 @@ DTSTAMP:20260711T013613Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260804
 SUMMARY:Unglingalandsmót UMFÍ
-DESCRIPTION:Íþrótta- og fjölskylduhátíð UMFÍ fyrir börn og ungmenni um verslunarmannahelgina.
+DESCRIPTION:Íþrótta- og fjölskylduhátíð UMFÍ fyrir börn og ungmenn
+ i um verslunarmannahelgina.
 LOCATION:Sauðárkrókur
 TRANSP:TRANSPARENT
 URL:https://www.umfi.is/vidburdir/unglingalandsmot/
@@ -200,7 +206,8 @@ DTSTAMP:20260711T013613Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260804
 SUMMARY:Þjóðhátíð í Vestmannaeyjum
-DESCRIPTION:Árleg útihátíð í Herjólfsdal með tónlist\, brekkusöng og hefðbundinni þjóðhátíðardagskrá.
+DESCRIPTION:Árleg útihátíð í Herjólfsdal með tónlist\, brekkusöng
+  og hefðbundinni þjóðhátíðardagskrá.
 LOCATION:Herjólfsdalur\, Vestmannaeyjar
 TRANSP:TRANSPARENT
 URL:https://www.dalurinn.is/
@@ -221,7 +228,8 @@ DTSTAMP:20260711T013613Z
 DTSTART;VALUE=DATE:20260804
 DTEND;VALUE=DATE:20260810
 SUMMARY:Hinsegin dagar – Reykjavík Pride
-DESCRIPTION:Árleg hátíð hinsegin samfélagsins í Reykjavík. Gleðigangan fer fram laugardaginn 8. ágúst.
+DESCRIPTION:Árleg hátíð hinsegin samfélagsins í Reykjavík. Gleðigan
+ gan fer fram laugardaginn 8. ágúst.
 LOCATION:Reykjavík
 TRANSP:TRANSPARENT
 URL:https://hinsegindagar.is/
@@ -232,7 +240,8 @@ DTSTAMP:20260711T013613Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Menningarnótt
-DESCRIPTION:Stærsta afmælis- og borgarhátíð Reykjavíkur með fjölbreyttri menningardagskrá í miðborginni.
+DESCRIPTION:Stærsta afmælis- og borgarhátíð Reykjavíkur með fjölbre
+ yttri menningardagskrá í miðborginni.
 LOCATION:Miðborg Reykjavíkur
 TRANSP:TRANSPARENT
 URL:https://reykjavik.is/menningarnott
@@ -243,7 +252,8 @@ DTSTAMP:20260711T013613Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Íslandsbankamaraton Reykjavíkur
-DESCRIPTION:Árlegt hlaup í Reykjavík með maraþoni\, hálfmaraþoni\, 10 km hlaupi og skemmtiskokki.
+DESCRIPTION:Árlegt hlaup í Reykjavík með maraþoni\, hálfmaraþoni\, 1
+ 0 km hlaupi og skemmtiskokki.
 LOCATION:Reykjavík
 TRANSP:TRANSPARENT
 URL:https://www.rmi.is/
@@ -254,7 +264,8 @@ DTSTAMP:20260711T013613Z
 DTSTART;VALUE=DATE:20260924
 DTEND;VALUE=DATE:20261005
 SUMMARY:RIFF – Alþjóðleg kvikmyndahátíð í Reykjavík
-DESCRIPTION:Stærsta kvikmyndahátíð landsins með íslenskum og alþjóðlegum kvikmyndum\, viðburðum og gestum.
+DESCRIPTION:Stærsta kvikmyndahátíð landsins með íslenskum og alþjó
+ ðlegum kvikmyndum\, viðburðum og gestum.
 LOCATION:Reykjavík
 TRANSP:TRANSPARENT
 URL:https://riff.is/
@@ -265,7 +276,8 @@ DTSTAMP:20260711T013613Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261108
 SUMMARY:Iceland Airwaves
-DESCRIPTION:Árleg tónlistarhátíð í Reykjavík með íslenskum og alþjóðlegum tónlistarmönnum.
+DESCRIPTION:Árleg tónlistarhátíð í Reykjavík með íslenskum og alþ
+ jóðlegum tónlistarmönnum.
 LOCATION:Miðborg Reykjavíkur
 TRANSP:TRANSPARENT
 URL:https://icelandairwaves.is/
@@ -290,7 +302,8 @@ DTSTAMP:20260711T013613Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Þorláksmessa
-DESCRIPTION:Íslenskur hefðardagur fyrir aðfangadag. Margir borða skötu og ljúka jólaundirbúningi.
+DESCRIPTION:Íslenskur hefðardagur fyrir aðfangadag. Margir borða skötu
+  og ljúka jólaundirbúningi.
 LOCATION:Ísland
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -346,15 +359,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:thorrablot-ir-2027@island-dagatal
-DTSTAMP:20261221T050600Z
+DTSTAMP:20261226T075528Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Þorrablót ÍR
 DESCRIPTION:Þorrablót Íþróttafélags Reykjavíkur. Húsið opnar kl. 1
  9:00. Veislumatur frá Lux veitingum. Siggi Gunnars er veislustjóri og fr
  am koma Stuðlabandið\, Ragga Gísla\, Herra Hnetusmjör og Emmsjé Gauti
- . Auglýst miðaverð: 16.900 kr.
-LOCATION:Skógarsel\, Reykjavík
+ . Auglýst miðaverð: 16.900 kr.\nHeimild um staðsetningu: https://ir.is
+ /starfsfolk/
+LOCATION:ÍR-heimilið\, Skógarsel 12\, Reykjavík\, Ísland
 TRANSP:TRANSPARENT
 URL:https://ir.is/ir/salan-a-thorrablotid-ad-hefjast/
 END:VEVENT
@@ -373,40 +388,46 @@ URL:https://reykjavik.is/hatidir-og-tyllidagar
 END:VEVENT
 BEGIN:VEVENT
 UID:thorrablot-breidablik-2027@island-dagatal
-DTSTAMP:20261221T050600Z
+DTSTAMP:20261226T075528Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Þorrablót Breiðabliks
 DESCRIPTION:Þorrablót íþróttafélagsins Breiðabliks. Samkvæmt viðbu
  rðadagatali félagsins hefst veislan kl. 18:00 og lýkur kl. 23:30. Sjá 
- nánari upplýsingar hjá félaginu.
-LOCATION:Smárinn\, Kópavogur
+ nánari upplýsingar hjá félaginu.\nHeimild um staðsetningu: https://br
+ eidablik.is/venue/smarinn/
+LOCATION:Smárinn\, Dalsmári 5\, 201 Kópavogur\, Ísland
 TRANSP:TRANSPARENT
 URL:https://breidablik.is/vidburdur/thorrablot-breidabliks/
 END:VEVENT
 BEGIN:VEVENT
 UID:thorrablot-hk-2027@island-dagatal
-DTSTAMP:20261221T050600Z
+DTSTAMP:20261226T075528Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Þorrablót HK
 DESCRIPTION:Þorrablót Handknattleiksfélags Kópavogs kl. 19:30. Auddi og
   Steindi sjá um veislustjórn. Hreimur og Made in Sveitin ásamt Diljá P
- étursdóttur koma fram. Auglýst miðaverð frá 16.900 kr.
-LOCATION:Kórinn\, Kópavogur
+ étursdóttur koma fram. Auglýst miðaverð frá 16.900 kr.\nHeimild um s
+ taðsetningu: https://www.hk.is/static/files/fotbolti/foreldrahandbok-2020
+ -2021-lokautgafa.pdf#page=3
+LOCATION:Kórinn\, Vallakór 12–14\, 203 Kópavogur\, Ísland
 TRANSP:TRANSPARENT
 URL:https://tix.is/event/22643/thorrablot-hk-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:thorrablot-vikingur-2027@island-dagatal
-DTSTAMP:20261221T050600Z
+DTSTAMP:20261226T075528Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Þorrablót Víkings
 DESCRIPTION:Þorrablót Víkings í Víkinni. Hefst kl. 18:30. Upplýsingar
   um viðburðinn og miðasölu eru á ARVO. Athugið framboð miða hjá m
- iðasölunni.
-LOCATION:Víkin\, Traðarland 1\, Reykjavík
+ iðasölunni.\nHeimild um staðsetningu: https://vikingur.is/vikin/
+LOCATION:Víkin\, Traðarland 1\, 108 Reykjavík\, Ísland
 TRANSP:TRANSPARENT
 URL:https://arvo.is/e/thorrablot-vikings
 END:VEVENT
@@ -698,7 +719,8 @@ DTSTAMP:20260711T013613Z
 DTSTART;VALUE=DATE:20271223
 DTEND;VALUE=DATE:20271224
 SUMMARY:Þorláksmessa
-DESCRIPTION:Íslenskur hefðardagur fyrir aðfangadag. Margir borða skötu og ljúka jólaundirbúningi.
+DESCRIPTION:Íslenskur hefðardagur fyrir aðfangadag. Margir borða skötu
+  og ljúka jólaundirbúningi.
 LOCATION:Ísland
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -868,7 +890,8 @@ DTSTAMP:20260711T013613Z
 DTSTART;VALUE=DATE:20281223
 DTEND;VALUE=DATE:20281224
 SUMMARY:Þorláksmessa
-DESCRIPTION:Íslenskur hefðardagur fyrir aðfangadag. Margir borða skötu og ljúka jólaundirbúningi.
+DESCRIPTION:Íslenskur hefðardagur fyrir aðfangadag. Margir borða skötu
+  og ljúka jólaundirbúningi.
 LOCATION:Ísland
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1038,7 +1061,8 @@ DTSTAMP:20260711T013613Z
 DTSTART;VALUE=DATE:20291223
 DTEND;VALUE=DATE:20291224
 SUMMARY:Þorláksmessa
-DESCRIPTION:Íslenskur hefðardagur fyrir aðfangadag. Margir borða skötu og ljúka jólaundirbúningi.
+DESCRIPTION:Íslenskur hefðardagur fyrir aðfangadag. Margir borða skötu
+  og ljúka jólaundirbúningi.
 LOCATION:Ísland
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1208,7 +1232,8 @@ DTSTAMP:20260711T013613Z
 DTSTART;VALUE=DATE:20301223
 DTEND;VALUE=DATE:20301224
 SUMMARY:Þorláksmessa
-DESCRIPTION:Íslenskur hefðardagur fyrir aðfangadag. Margir borða skötu og ljúka jólaundirbúningi.
+DESCRIPTION:Íslenskur hefðardagur fyrir aðfangadag. Margir borða skötu
+  og ljúka jólaundirbúningi.
 LOCATION:Ísland
 TRANSP:TRANSPARENT
 END:VEVENT

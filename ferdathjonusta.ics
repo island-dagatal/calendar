@@ -11,28 +11,33 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ferdathjonusta-nyarsmalstofa-2027@island-dagatal
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261226T075528Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Nýársmálstofa ferðaþjónustunnar
 DESCRIPTION:Kl. 15:00–17:00. Hluti Ferðaþjónustuvikunnar\; fagleg umr
- æða um íslenska ferðaþjónustu.
-LOCATION:KPMG\, Borgartún\, Reykjavík
+ æða um íslenska ferðaþjónustu.\nHeimild um staðsetningu: https://kp
+ mg.com/is/is/um-kpmg/offices.html
+LOCATION:KPMG\, Borgartún 27\, Reykjavík\, Ísland
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.ferdamalastofa.is/is/ferdathjonustuvikan
 END:VEVENT
 BEGIN:VEVENT
 UID:ferdathjonusta-ferdavikan-2027@island-dagatal
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261226T075528Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Ferðaþjónustuvikan – fagráðstefna
 DESCRIPTION:Kl. 09:00–17:00. Málstofur um gervigreindarstefnu (09:00)\, 
  markaðsmál (11:15)\, þarfir betur borgandi ferðamanna (13:30)\, Cruise
   Iceland (14:10)\, ferðalausnir (14:10–16:00) og tengslamyndun (16:00
- –17:00). Skráning samkvæmt upplýsingum Ferðamálastofu.
-LOCATION:Hilton Reykjavík
+ –17:00). Skráning samkvæmt upplýsingum Ferðamálastofu.\nHeimild um 
+ staðsetningu: https://www.hilton.com/en/hotels/kefhfhi-hilton-reykjavik/
+LOCATION:Hilton Reykjavík Nordica\, Suðurlandsbraut 2\, 108 Reykjavík\, 
+ Ísland
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.ferdamalastofa.is/is/um-ferdamalastofu/frettir/skraning-haf
@@ -40,14 +45,17 @@ URL:https://www.ferdamalastofa.is/is/um-ferdamalastofu/frettir/skraning-haf
 END:VEVENT
 BEGIN:VEVENT
 UID:ferdathjonusta-mannamot-2027@island-dagatal
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261226T075528Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Mannamót markaðsstofa landshlutanna
 DESCRIPTION:Kl. 12:00–17:00. Kynningar og tengslamyndun ferðaþjónustuf
  yrirtækja. Um 250 fyrirtæki hafa tekið þátt og gestir verið yfir þ
- úsund. Ókeypis aðgangur gesta\; skráning í boði.
-LOCATION:Kórinn\, Kópavogur
+ úsund. Ókeypis aðgangur gesta\; skráning í boði.\nHeimild um staðse
+ tningu: https://www.hk.is/static/files/fotbolti/foreldrahandbok-2020-2021-
+ lokautgafa.pdf#page=3
+LOCATION:Kórinn\, Vallakór 12–14\, 203 Kópavogur\, Ísland
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.markadsstofur.is/is/vidburdir/mannamot/gestir

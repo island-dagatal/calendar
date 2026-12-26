@@ -360,15 +360,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:thorrablot-ir-2027-en@island-dagatal
-DTSTAMP:20261221T050600Z
+DTSTAMP:20261226T075528Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:ÍR Þorrablót (Midwinter Feast)
 DESCRIPTION:Midwinter feast of the Reykjavík Sports Club (ÍR). Doors open
   at 19:00. Festive food from Lux veitingar. Siggi Gunnars hosts\, with per
  formances by Stuðlabandið\, Ragga Gísla\, Herra Hnetusmjör and Emmsjé
-  Gauti. Advertised ticket price: ISK 16\,900.
-LOCATION:Skógarsel\, Reykjavík
+  Gauti. Advertised ticket price: ISK 16\,900.\nVenue address source: https
+ ://ir.is/starfsfolk/
+LOCATION:ÍR-heimilið\, Skógarsel 12\, Reykjavík\, Iceland
 TRANSP:TRANSPARENT
 URL:https://ir.is/ir/salan-a-thorrablotid-ad-hefjast/
 END:VEVENT
@@ -387,40 +389,46 @@ URL:https://reykjavik.is/hatidir-og-tyllidagar
 END:VEVENT
 BEGIN:VEVENT
 UID:thorrablot-breidablik-2027-en@island-dagatal
-DTSTAMP:20261221T050600Z
+DTSTAMP:20261226T075528Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Breiðablik Þorrablót (Midwinter Feast)
 DESCRIPTION:Midwinter feast of Breiðablik Sports Club. According to the cl
  ub's event calendar\, the feast starts at 18:00 and ends at 23:30. See the
-  club for further information.
-LOCATION:Smárinn\, Kópavogur
+  club for further information.\nVenue address source: https://breidablik.i
+ s/venue/smarinn/
+LOCATION:Smárinn\, Dalsmári 5\, 201 Kópavogur\, Iceland
 TRANSP:TRANSPARENT
 URL:https://breidablik.is/vidburdur/thorrablot-breidabliks/
 END:VEVENT
 BEGIN:VEVENT
 UID:thorrablot-hk-2027-en@island-dagatal
-DTSTAMP:20261221T050600Z
+DTSTAMP:20261226T075528Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:HK Þorrablót (Midwinter Feast)
 DESCRIPTION:Midwinter feast of HK (Handball Club of Kópavogur) at 19:30. A
  uddi and Steindi host. Hreimur and Made in Sveitin perform alongside Dilj
- á Pétursdóttir. Advertised ticket prices start at ISK 16\,900.
-LOCATION:Kórinn\, Kópavogur
+ á Pétursdóttir. Advertised ticket prices start at ISK 16\,900.\nVenue a
+ ddress source: https://www.hk.is/static/files/fotbolti/foreldrahandbok-202
+ 0-2021-lokautgafa.pdf#page=3
+LOCATION:Kórinn\, Vallakór 12–14\, 203 Kópavogur\, Iceland
 TRANSP:TRANSPARENT
 URL:https://tix.is/event/22643/thorrablot-hk-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:thorrablot-vikingur-2027-en@island-dagatal
-DTSTAMP:20261221T050600Z
+DTSTAMP:20261226T075528Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Víkingur Þorrablót (Midwinter Feast)
 DESCRIPTION:Víkingur's midwinter feast at Víkin. Starts at 18:30. Event a
  nd ticket information is available on ARVO. Check ticket availability with
-  the seller.
-LOCATION:Víkin\, Traðarland 1\, Reykjavík
+  the seller.\nVenue address source: https://vikingur.is/vikin/
+LOCATION:Víkin\, Traðarland 1\, 108 Reykjavík\, Iceland
 TRANSP:TRANSPARENT
 URL:https://arvo.is/e/thorrablot-vikings
 END:VEVENT
