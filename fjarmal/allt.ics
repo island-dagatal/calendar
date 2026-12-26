@@ -3030,6 +3030,26 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:orlofsuppbot-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T094700Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Orlofsuppbót
+DESCRIPTION:Samkvæmt kjarasamningum VR er almenn orlofsuppbót 2027 64.000
+  kr. fyrir fullan rétt. Greiðist í maí eða eigi síðar en 1. júní 
+ samkvæmt samningi. Réttur og fjárhæð ráðast af gildandi kjarasamnin
+ gi\, starfstíma og starfshlutfalli\; verktakar eiga ekki sjálfkrafa rét
+ t.\nHeimildir: https://www.vr.is/kjaramal/laun/orlofsuppbot/\nhttps://www.
+ vr.is/media/ms2pxdpe/launataxtar-almenn-leidsogn-2027.pdf#page=1\n\n──
+ ──────────────\nÚTSKÝRING – Hvað þýðir
+  þetta?\nOrlofsuppbót er kjarasamningsbundin greiðsla til launafólks\,
+  önnur en venjuleg orlofslaun.
+URL:https://www.vr.is/kjaramal/laun/orlofsuppbot/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:nordicsif-2027@fjarmal.island-dagatal
 DTSTAMP:20261226T075528Z
 SEQUENCE:2
@@ -4187,6 +4207,28 @@ DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
  eðtalin í þessum mælikvarða.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arsreikningar-skilafrestur-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T094700Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Skatturinn – Lokafrestur til skila ársreikninga
+DESCRIPTION:Miðað við almenna opinbera reglu: lokafrestur er 31. ágúst
+  2027 fyrir skilaskyld félög með reikningsár sem lauk 31. desember 202
+ 6. Skila þarf innan mánaðar frá samþykkt á aðalfundi\; sérreglur g
+ ilda m.a. um IFRS-félög\, örfélög sem nota Hnappinn og önnur reiknin
+ gsár. Dagsetning er leidd af almennri reglu og bíður árlegrar staðfes
+ tingar.\nHeimildir: https://www.skatturinn.is/fyrirtaekjaskra/arsreikninga
+ skra/skil-a-arsreikningum/\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nÁrsreikningur lýsir fjá
+ rhagsstöðu og afkomu fyrirtækis og er skilað til opinberrar birtingar 
+ í ársreikningaskrá. Þetta er ekki sami frestur og skil skattframtals.
+URL:https://www.skatturinn.is/fyrirtaekjaskra/arsreikningaskra/skil-a-arsre
+ ikningum/
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5427,6 +5469,26 @@ DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
  álum hins opinbera\, meðal annars tekjum\, útgjöldum og afkomu. Þær 
  nýtast til að meta ríkisfjármál og fjármál sveitarfélaga í heild.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:desemberuppbot-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T094700Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Desemberuppbót
+DESCRIPTION:Samkvæmt kjarasamningum VR er desemberuppbót 2027 118.000 kr.
+  fyrir fullan rétt og greiðist eigi síðar en 15. desember. Réttur og 
+ fjárhæð ráðast af gildandi kjarasamningi\, starfstíma og starfshlutf
+ alli\; verktakar eiga ekki sjálfkrafa rétt.\nHeimildir: https://www.vr.i
+ s/kjaramal/laun/desemberuppbot/\nhttps://www.vr.is/media/ms2pxdpe/launatax
+ tar-almenn-leidsogn-2027.pdf#page=1\n\n───────────
+ ─────\nÚTSKÝRING – Hvað þýðir þetta?\nDesemberuppbót e
+ r sérstök kjarasamningsbundin greiðsla til launafólks\, ekki almenn gr
+ eiðsla til allra.
+URL:https://www.vr.is/kjaramal/laun/desemberuppbot/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
