@@ -556,6 +556,22 @@ TRANSP:TRANSPARENT
 URL:https://www.honnunarmidstod.is/honnunarmars
 END:VEVENT
 BEGIN:VEVENT
+UID:nagladekk-takmorkun-2027-en@island-dagatal
+DTSTAMP:20261226T094700Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Studded tyres – general restriction begins
+DESCRIPTION:Under the general Icelandic vehicle equipment rule\, studded ty
+ res are restricted from 15 April through 31 October\, except where driving
+  conditions require them. Date follows the standing rule\; check official 
+ changes and road conditions.\nSources: https://adverts.stjornartidindi.is/
+ 822_2004.pdf#page=73\nhttps://island.is/s/logreglan/frett/nagladekk-5
+URL:https://adverts.stjornartidindi.is/822_2004.pdf#page=73
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:Sumardagurinn fyrsti-2027-en@island-dagatal
 DTSTAMP:20260711T013613Z
 DTSTART;VALUE=DATE:20270422
@@ -641,6 +657,23 @@ DESCRIPTION:2027 settlement for the 2026 income year.\nRefund: Any tax cred
  staklingar/framtal-og-alagning/nidurstodur-alagningar
 URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
  edill-og-forsendur/2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orlofsuppbot-2027-en@island-dagatal
+DTSTAMP:20261226T094700Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Holiday bonus – payment deadline
+DESCRIPTION:Under VR collective agreements\, the 2027 full holiday bonus is
+  ISK 64\,000\, payable in May or by 1 June under the agreement. Eligibilit
+ y and amount depend on the applicable collective agreement\, length of emp
+ loyment and working hours\; contractors are not automatically eligible.\nS
+ ources: https://www.vr.is/kjaramal/laun/orlofsuppbot/\nhttps://www.vr.is/m
+ edia/ms2pxdpe/launataxtar-almenn-leidsogn-2027.pdf#page=1
+URL:https://www.vr.is/kjaramal/laun/orlofsuppbot/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -761,6 +794,23 @@ TRANSP:TRANSPARENT
 URL:https://riff.is/en/participate/
 END:VEVENT
 BEGIN:VEVENT
+UID:nagladekk-heimild-2027-en@island-dagatal
+DTSTAMP:20261226T094700Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Studded tyres – general permitted period begins
+DESCRIPTION:The general studded-tyre restriction ends on 31 October\, so th
+ ey are generally permitted from 1 November. Studded tyres are not mandator
+ y\; choose equipment suitable for the driving conditions. Date follows the
+  standing rule\; check official changes.\nSources: https://adverts.stjorna
+ rtidindi.is/822_2004.pdf#page=73\nhttps://island.is/s/logreglan/frett/nagl
+ adekk-5
+URL:https://adverts.stjornartidindi.is/822_2004.pdf#page=73
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:iceland-airwaves-2027-en@island-dagatal
 DTSTAMP:20261213T032800Z
 DTSTART;VALUE=DATE:20271111
@@ -770,6 +820,23 @@ DESCRIPTION:Music festival at multiple concert venues across Reykjavík.
 LOCATION:Reykjavík
 TRANSP:TRANSPARENT
 URL:https://icelandairwaves.is/
+END:VEVENT
+BEGIN:VEVENT
+UID:desemberuppbot-2027-en@island-dagatal
+DTSTAMP:20261226T094700Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Christmas bonus – payment deadline
+DESCRIPTION:Under VR collective agreements\, the full 2027 Christmas bonus 
+ is ISK 118\,000\, payable by 15 December. Eligibility and amount depend on
+  the applicable collective agreement\, length of employment and working ho
+ urs\; contractors are not automatically eligible.\nSources: https://www.vr
+ .is/kjaramal/laun/desemberuppbot/\nhttps://www.vr.is/media/ms2pxdpe/launat
+ axtar-almenn-leidsogn-2027.pdf#page=1
+URL:https://www.vr.is/kjaramal/laun/desemberuppbot/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:Þorláksmessa-2027-en@island-dagatal

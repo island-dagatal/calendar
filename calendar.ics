@@ -555,6 +555,23 @@ TRANSP:TRANSPARENT
 URL:https://www.honnunarmidstod.is/honnunarmars
 END:VEVENT
 BEGIN:VEVENT
+UID:nagladekk-takmorkun-2027@island-dagatal
+DTSTAMP:20261226T094700Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Nagladekk – almenn takmörkun hefst
+DESCRIPTION:Samkvæmt almennri reglu um búnað ökutækja er notkun naglad
+ ekkja takmörkuð frá 15. apríl til og með 31. október. Undantekning g
+ ildir þegar akstursaðstæður krefjast þeirra. Dagsetning er leidd af g
+ ildandi almennri reglu\; fylgist með opinberum breytingum og færð.\nHei
+ mildir: https://adverts.stjornartidindi.is/822_2004.pdf#page=73\nhttps://i
+ sland.is/s/logreglan/frett/nagladekk-5
+URL:https://adverts.stjornartidindi.is/822_2004.pdf#page=73
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:Sumardagurinn fyrsti-2027@island-dagatal
 DTSTAMP:20260711T013613Z
 DTSTART;VALUE=DATE:20270422
@@ -640,6 +657,23 @@ DESCRIPTION:Uppgjör vegna álagningar 2027 á tekjur ársins 2026.\nInneig
  s/einstaklingar/framtal-og-alagning/nidurstodur-alagningar
 URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
  edill-og-forsendur/2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orlofsuppbot-2027@island-dagatal
+DTSTAMP:20261226T094700Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Orlofsuppbót
+DESCRIPTION:Samkvæmt kjarasamningum VR er almenn orlofsuppbót 2027 64.000
+  kr. fyrir fullan rétt. Greiðist í maí eða eigi síðar en 1. júní 
+ samkvæmt samningi. Réttur og fjárhæð ráðast af gildandi kjarasamnin
+ gi\, starfstíma og starfshlutfalli\; verktakar eiga ekki sjálfkrafa rét
+ t.\nHeimildir: https://www.vr.is/kjaramal/laun/orlofsuppbot/\nhttps://www.
+ vr.is/media/ms2pxdpe/launataxtar-almenn-leidsogn-2027.pdf#page=1
+URL:https://www.vr.is/kjaramal/laun/orlofsuppbot/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -759,6 +793,23 @@ TRANSP:TRANSPARENT
 URL:https://riff.is/en/participate/
 END:VEVENT
 BEGIN:VEVENT
+UID:nagladekk-heimild-2027@island-dagatal
+DTSTAMP:20261226T094700Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Nagladekk – almennt leyfð frá deginum í dag
+DESCRIPTION:Almenna takmörkunin á nagladekkjum lýkur 31. október og þv
+ í eru þau almennt heimil frá 1. nóvember. Notkun er ekki skyldubundin\
+ ; velja skal búnað eftir akstursaðstæðum. Dagsetning er leidd af gild
+ andi almennri reglu\; fylgist með opinberum breytingum.\nHeimildir: https
+ ://adverts.stjornartidindi.is/822_2004.pdf#page=73\nhttps://island.is/s/lo
+ greglan/frett/nagladekk-5
+URL:https://adverts.stjornartidindi.is/822_2004.pdf#page=73
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:iceland-airwaves-2027@island-dagatal
 DTSTAMP:20261213T032800Z
 DTSTART;VALUE=DATE:20271111
@@ -768,6 +819,23 @@ DESCRIPTION:Tónlistarhátíð á mörgum tónleikastöðum í Reykjavík.
 LOCATION:Reykjavík
 TRANSP:TRANSPARENT
 URL:https://icelandairwaves.is/
+END:VEVENT
+BEGIN:VEVENT
+UID:desemberuppbot-2027@island-dagatal
+DTSTAMP:20261226T094700Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Desemberuppbót
+DESCRIPTION:Samkvæmt kjarasamningum VR er desemberuppbót 2027 118.000 kr.
+  fyrir fullan rétt og greiðist eigi síðar en 15. desember. Réttur og 
+ fjárhæð ráðast af gildandi kjarasamningi\, starfstíma og starfshlutf
+ alli\; verktakar eiga ekki sjálfkrafa rétt.\nHeimildir: https://www.vr.i
+ s/kjaramal/laun/desemberuppbot/\nhttps://www.vr.is/media/ms2pxdpe/launatax
+ tar-almenn-leidsogn-2027.pdf#page=1
+URL:https://www.vr.is/kjaramal/laun/desemberuppbot/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:Þorláksmessa-2027@island-dagatal

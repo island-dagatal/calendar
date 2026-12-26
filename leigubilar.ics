@@ -142,6 +142,23 @@ STATUS:CONFIRMED
 URL:https://www.harpa.is/en/events/22561
 END:VEVENT
 BEGIN:VEVENT
+UID:leigubilar-nagladekk-takmorkun-2027@island-dagatal
+DTSTAMP:20261226T094700Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Nagladekk – almenn takmörkun hefst
+DESCRIPTION:Samkvæmt almennri reglu um búnað ökutækja er notkun naglad
+ ekkja takmörkuð frá 15. apríl til og með 31. október. Undantekning g
+ ildir þegar akstursaðstæður krefjast þeirra. Dagsetning er leidd af g
+ ildandi almennri reglu\; fylgist með opinberum breytingum og færð.\nHei
+ mildir: https://adverts.stjornartidindi.is/822_2004.pdf#page=73\nhttps://i
+ sland.is/s/logreglan/frett/nagladekk-5
+URL:https://adverts.stjornartidindi.is/822_2004.pdf#page=73
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:leigubilar-igc-2027@island-dagatal
 DTSTAMP:20261226T075528Z
 SEQUENCE:1
@@ -228,6 +245,23 @@ LOCATION:Reykjavík
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://vestnorden.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:leigubilar-nagladekk-heimild-2027@island-dagatal
+DTSTAMP:20261226T094700Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Nagladekk – almennt leyfð frá deginum í dag
+DESCRIPTION:Almenna takmörkunin á nagladekkjum lýkur 31. október og þv
+ í eru þau almennt heimil frá 1. nóvember. Notkun er ekki skyldubundin\
+ ; velja skal búnað eftir akstursaðstæðum. Dagsetning er leidd af gild
+ andi almennri reglu\; fylgist með opinberum breytingum.\nHeimildir: https
+ ://adverts.stjornartidindi.is/822_2004.pdf#page=73\nhttps://island.is/s/lo
+ greglan/frett/nagladekk-5
+URL:https://adverts.stjornartidindi.is/822_2004.pdf#page=73
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:leigubilar-airwaves-2027@island-dagatal
