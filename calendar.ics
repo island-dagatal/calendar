@@ -622,39 +622,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:skattur-inneign-einstaklingar-2027@island-dagatal
-DTSTAMP:20261226T092358Z
-SEQUENCE:1
+DTSTAMP:20261226T092908Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
-SUMMARY:Skatturinn – Útborgun skattinneigna
-DESCRIPTION:Almenn skattinneign vegna álagningar 2027 á tekjur ársins 20
- 26 er greidd í einu lagi 1. júní\, ef inneign stendur eftir að loknum 
- skuldajöfnuði\, inn á skráðan bankareikning. Barnabætur fylgja sérr
- eglum. Athugið eigin stöðu á álagningarseðli.\nHeimildir: https://ww
- w.skatturinn.is/einstaklingar/framtal-og-alagning/alagningarsedill-og-fors
- endur/2027/\nhttps://www.skatturinn.is/einstaklingar/framtal-og-alagning/n
- idurstodur-alagningar
-URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
- edill-og-forsendur/2027/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:skattur-gjalddagi-einstaklingar-2027-1@island-dagatal
-DTSTAMP:20261226T092358Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270601
-DTEND;VALUE=DATE:20270602
-SUMMARY:Skatturinn – Fyrsti gjalddagi skattaskuldar
-DESCRIPTION:Fyrsti almenni gjalddagi eftirstöðva tekjuskatts og útsvars 
- einstaklinga vegna álagningar 2027 er 1. júní. Skuld er að jafnaði dr
- eift á allt að sjö gjalddaga frá júní til desember. Heimilt er að g
- reiða skuldina upp fyrr eða semja um greiðsluáætlun við Skattinn. In
- nheimta getur farið fram hjá launagreiðanda eða með kröfu í heimaba
- nka. Athugið eigin greiðslufjárhæðir og gjalddaga á álagningarseðl
- i.\nHeimildir: https://www.skatturinn.is/einstaklingar/framtal-og-alagning
- /alagningarsedill-og-forsendur/2027/\nhttps://www.skatturinn.is/einstaklin
- gar/framtal-og-alagning/nidurstodur-alagningar
+SUMMARY:Skatturinn – Skattauppgjör
+DESCRIPTION:Uppgjör vegna álagningar 2027 á tekjur ársins 2026.\nInneig
+ n: Skattinneign að loknum skuldajöfnuði er greidd í einu lagi 1. jún
+ í inn á skráðan bankareikning. Barnabætur fylgja sérreglum.\nSkuld: 
+ 1. júní er fyrsti almenni gjalddagi eftirstöðva tekjuskatts og útsvar
+ s. Skuld er að jafnaði dreift á allt að sjö gjalddaga frá júní til
+  desember. Hægt er að greiða skuldina upp fyrr eða semja um greiðslu
+ áætlun við Skattinn. Innheimta getur farið fram hjá launagreiðanda e
+ ða með kröfu í heimabanka. Athugið eigin stöðu og gjalddaga á ála
+ gningarseðli.\nHeimildir: https://www.skatturinn.is/einstaklingar/framtal
+ -og-alagning/alagningarsedill-og-forsendur/2027/\nhttps://www.skatturinn.i
+ s/einstaklingar/framtal-og-alagning/nidurstodur-alagningar
 URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
  edill-og-forsendur/2027/
 STATUS:CONFIRMED

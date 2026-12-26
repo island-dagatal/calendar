@@ -623,39 +623,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:skattur-inneign-einstaklingar-2027-en@island-dagatal
-DTSTAMP:20261226T092358Z
-SEQUENCE:1
+DTSTAMP:20261226T092908Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
-SUMMARY:Tax refunds paid – individuals
-DESCRIPTION:A general tax refund from the 2027 assessment of 2026 income is
-  paid in one lump sum on 1 June if a credit remains after debt offsets\, t
- o the registered bank account. Child benefits follow separate rules. Check
-  your assessment for the actual balance.\nSources: https://www.skatturinn.
- is/einstaklingar/framtal-og-alagning/alagningarsedill-og-forsendur/2027/\n
- https://www.skatturinn.is/einstaklingar/framtal-og-alagning/nidurstodur-al
- agningar
-URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
- edill-og-forsendur/2027/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:skattur-gjalddagi-einstaklingar-2027-1-en@island-dagatal
-DTSTAMP:20261226T092358Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270601
-DTEND;VALUE=DATE:20270602
-SUMMARY:Income tax balance – first payment due
-DESCRIPTION:The first standard due date for outstanding individual income t
- ax and local income tax assessed in 2027 is 1 June. Any balance is normall
- y spread over up to seven due dates from June to December\; you may pay th
- e full amount sooner or contact Iceland Revenue and Customs about a paymen
- t plan. Collection may be through payroll or an online banking claim. Chec
- k your assessment for your actual payment amounts and deadlines.\nSources:
-  https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningarsed
- ill-og-forsendur/2027/\nhttps://www.skatturinn.is/einstaklingar/framtal-og
- -alagning/nidurstodur-alagningar
+SUMMARY:Tax settlement – individuals
+DESCRIPTION:2027 settlement for the 2026 income year.\nRefund: Any tax cred
+ it remaining after debt offsets is paid in one lump sum to the registered 
+ bank account on 1 June. Child benefits follow separate rules.\nBalance due
+ : 1 June is the first standard due date for unpaid individual income and l
+ ocal income tax. The balance is normally spread over up to seven due dates
+  from June to December\; you can pay in full sooner or arrange a payment p
+ lan with Iceland Revenue and Customs. Collection may be through payroll or
+  an online banking claim. Check the assessment for your actual balance and
+  due dates.\nSources: https://www.skatturinn.is/einstaklingar/framtal-og-a
+ lagning/alagningarsedill-og-forsendur/2027/\nhttps://www.skatturinn.is/ein
+ staklingar/framtal-og-alagning/nidurstodur-alagningar
 URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
  edill-og-forsendur/2027/
 STATUS:CONFIRMED
