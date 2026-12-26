@@ -519,6 +519,20 @@ URL:https://www.langanesbyggd.is/is/vidburdadagatal/thorrablot-a-thorshofn-
  2027
 END:VEVENT
 BEGIN:VEVENT
+UID:thorrablot-113-2027-en@island-dagatal
+DTSTAMP:20261226T120921Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Þorrablót 113 – Fram (Midwinter Feast)
+DESCRIPTION:Midwinter feast in the 113 Reykjavík neighbourhood. Advertised
+  start at 18:30. See the event listing for programme and ticket informatio
+ n\; ticket price and full programme not verified.
+LOCATION:Lambhagahöllin\, Úlfarsbraut 128\, 113 Reykjavík\, Iceland
+TRANSP:TRANSPARENT
+URL:https://gjugg.is/event/thorrablot-113-30-januar-2027/69de2431-a95f-4b6f
+ -9f55-b1552972def4
+END:VEVENT
+BEGIN:VEVENT
 UID:vetrarhatid-2027-en@island-dagatal
 DTSTAMP:20261213T032800Z
 DTSTART;VALUE=DATE:20270204

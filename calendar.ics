@@ -518,6 +518,20 @@ URL:https://www.langanesbyggd.is/is/vidburdadagatal/thorrablot-a-thorshofn-
  2027
 END:VEVENT
 BEGIN:VEVENT
+UID:thorrablot-113-2027@island-dagatal
+DTSTAMP:20261226T120921Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Þorrablót 113 – Fram
+DESCRIPTION:Þorrablót í hverfi 113 í Reykjavík. Auglýstur upphafstím
+ i kl. 18:30. Sjá viðburðarsíðu fyrir dagskrá og miðaupplýsingar\; 
+ miðaverð og heildardagskrá ekki staðfest.
+LOCATION:Lambhagahöllin\, Úlfarsbraut 128\, 113 Reykjavík\, Ísland
+TRANSP:TRANSPARENT
+URL:https://gjugg.is/event/thorrablot-113-30-januar-2027/69de2431-a95f-4b6f
+ -9f55-b1552972def4
+END:VEVENT
+BEGIN:VEVENT
 UID:vetrarhatid-2027@island-dagatal
 DTSTAMP:20261213T032800Z
 DTSTART;VALUE=DATE:20270204
