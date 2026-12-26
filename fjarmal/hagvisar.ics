@@ -506,6 +506,20 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hag-trade-2027-jun-jul@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART:20270809T090000Z
+SUMMARY:Hagstofan – Vöruviðskipti – júní 2027 og bráðabirgðatöl
+ ur júlí 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hag-wages-2027-07@fjarmal.island-dagatal
 DTSTAMP:20261226T000000Z
 SEQUENCE:0
@@ -690,6 +704,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hag-labor-2027-09@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART:20271027T090000Z
+SUMMARY:Hagstofan – Vinnumarkaður – september 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-cpi-2027-10@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART:20271028T090000Z
+SUMMARY:Hagstofan – Vísitala neysluverðs – október 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hag-trade-2027-18@fjarmal.island-dagatal
 DTSTAMP:20261226T000000Z
 SEQUENCE:0
@@ -748,6 +788,32 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:0
 DTSTART:20271126T090000Z
 SUMMARY:Hagstofan – Vísitala neysluverðs – nóvember 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-gdp-2027-q3@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART:20271130T090000Z
+SUMMARY:Hagstofan – Þjóðhagsreikningar – 3. ársfj. 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-trade-2027-oct-final@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART:20271130T090000Z
+SUMMARY:Hagstofan – Vöruviðskipti – október 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
  /frettasafn/birtingaraaetlun/

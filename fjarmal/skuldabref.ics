@@ -7,6 +7,20 @@ X-WR-CALNAME:Skuldabréf og lífeyrissjóðir
 X-WR-TIMEZONE:Atlantic/Reykjavik
 X-APPLE-CALENDAR-COLOR:#27A1AE
 BEGIN:VEVENT
+UID:gdm-bond-1-2027-01@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cbi-pensions-2026-11@fjarmal.island-dagatal
 DTSTAMP:20261226T000000Z
 SEQUENCE:0
@@ -19,17 +33,16 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:gdm-bond-1-2027-01@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
+UID:gdm-market-information-2027-01@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
 SEQUENCE:0
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
-DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
- r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
-URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
-STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Lánamál ríkisins – Markaðsupplýsingar
+DESCRIPTION:Fyrirhuguð birting markaðsupplýsinga samkvæmt viðburðadag
+ atali Lánamála ríkisins.\nHeimild: https://www.lanamal.is/EN
+URL:https://www.lanamal.is/EN
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -75,6 +88,19 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-pensions-2026-12@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART:20270208T090000Z
+SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða
+DESCRIPTION:Fyrirhuguð birting tölfræði lífeyrissjóða fyrir desember
+  2026.\nHeimild: https://cb.is/statistics/statistics-release-calendar/?ind
+ ex=12
+URL:https://cb.is/statistics/statistics-release-calendar/?index=12
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gdm-bill-2027-02@fjarmal.island-dagatal
 DTSTAMP:20261226T000000Z
 SEQUENCE:0
@@ -86,6 +112,19 @@ DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  ndar/auction-calendar
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rikv-27-0217-maturity@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:RIKV 27 0217 – Gjalddagi ríkisvíxils
+DESCRIPTION:Gjalddagi samkvæmt upplýsingum Lánamála ríkisins.\nHeimild
+ : https://lanamal.is/asset/14011/market-information-november-2026.pdf
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -131,6 +170,19 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:rikv-27-0317-maturity@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:RIKV 27 0317 – Gjalddagi ríkisvíxils
+DESCRIPTION:Gjalddagi samkvæmt upplýsingum Lánamála ríkisins.\nHeimild
+ : https://lanamal.is/asset/14011/market-information-november-2026.pdf
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gdm-bond-2-2027-03@fjarmal.island-dagatal
 DTSTAMP:20261226T000000Z
 SEQUENCE:0
@@ -170,6 +222,21 @@ DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  ndar/auction-calendar
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-rikb-27-0415-maturity@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:RIKB 27 0415 – Gjalddagi ríkisbréfs
+DESCRIPTION:Gjalddagi og lokagreiðsla samkvæmt útgáfulýsingu.\nHeimild
+ : https://www.lanamal.is/asset/13558/description-of-treasury-bond-rikb-27-
+ 0415.pdf
+URL:https://www.lanamal.is/asset/13558/description-of-treasury-bond-rikb-27
+ -0415.pdf
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -215,6 +282,19 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:rikv-27-0519-maturity@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:RIKV 27 0519 – Gjalddagi ríkisvíxils
+DESCRIPTION:Gjalddagi samkvæmt upplýsingum Lánamála ríkisins.\nHeimild
+ : https://www.lanamal.is/EN/treasury-securities/treasury-bills
+URL:https://www.lanamal.is/EN/treasury-securities/treasury-bills
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gdm-bond-2-2027-05@fjarmal.island-dagatal
 DTSTAMP:20261226T000000Z
 SEQUENCE:0
@@ -254,6 +334,19 @@ DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  ndar/auction-calendar
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rikv-27-0616-maturity@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:RIKV 27 0616 – Gjalddagi ríkisvíxils
+DESCRIPTION:Gjalddagi samkvæmt upplýsingum Lánamála ríkisins.\nHeimild
+ : https://www.lanamal.is/EN/treasury-securities/treasury-bills
+URL:https://www.lanamal.is/EN/treasury-securities/treasury-bills
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

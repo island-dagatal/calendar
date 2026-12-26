@@ -22,16 +22,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:isb-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Íslandsbanki – Uppgjör (4. ársfj. 2026)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
+ etur breyst.\nHeimild: https://www.islandsbanki.is/en/article/financial-ca
+ lendar
+URL:https://www.islandsbanki.is/en/article/financial-calendar
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -44,6 +44,20 @@ SUMMARY:Landsbankinn – Ársuppgjör 2026
 DESCRIPTION:Fyrirhuguð birting\; dagsetning getur breyst.\nHeimild: https:
  //www.landsbankinn.is/en/the-bank/investor-relations
 URL:https://www.landsbankinn.is/en/the-bank/investor-relations
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isb-q4-2026-investor@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Íslandsbanki – Fjárfestafundur vegna ársuppgjörs 2026
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://www.islandsbanki.is/en/arti
+ cle/financial-calendar
+URL:https://www.islandsbanki.is/en/article/financial-calendar
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -64,16 +78,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kvika-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Kvika banki – Uppgjör (4. ársfj. 2026)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
+ etur breyst.\nHeimild: https://kvika.is/en/fjarfestaupplysingar/?category=
+ Financial+Calendar
+URL:https://kvika.is/en/fjarfestaupplysingar/?category=Financial+Calendar
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -107,6 +121,20 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:isb-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Íslandsbanki – Aðalfundur 2027
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://www.islandsbanki.is/en/arti
+ cle/financial-calendar
+URL:https://www.islandsbanki.is/en/article/financial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:arion-agm-2027@fjarmal.island-dagatal
 DTSTAMP:20261226T000000Z
 SEQUENCE:0
@@ -118,6 +146,20 @@ DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
  ation/financial-calendar
 URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
  inancial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-fsc-2027-1@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART:20270317T083000Z
+SUMMARY:Seðlabankinn – Yfirlýsing fjármálastöðugleikanefndar
+DESCRIPTION:Fyrirhuguð birting yfirlýsingar fjármálastöðugleikanefnda
+ r samkvæmt opinberu dagatali.\nHeimild: https://cb.is/news-and-publicatio
+ ns/events/event/statement-of-the-financial-stability-committee-2027-03-17
+URL:https://cb.is/news-and-publications/events/event/statement-of-the-finan
+ cial-stability-committee-2027-03-17
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -137,16 +179,30 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:isb-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:Íslandsbanki – Uppgjör (1. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
+ etur breyst.\nHeimild: https://www.islandsbanki.is/en/article/financial-ca
+ lendar
+URL:https://www.islandsbanki.is/en/article/financial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isb-q1-2027-investor@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Íslandsbanki – Fjárfestafundur 1. ársfj. 2027
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://www.islandsbanki.is/en/arti
+ cle/financial-calendar
+URL:https://www.islandsbanki.is/en/article/financial-calendar
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -194,6 +250,20 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-fsc-2027-2@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART:20270609T083000Z
+SUMMARY:Seðlabankinn – Yfirlýsing fjármálastöðugleikanefndar
+DESCRIPTION:Fyrirhuguð birting yfirlýsingar fjármálastöðugleikanefnda
+ r samkvæmt opinberu dagatali.\nHeimild: https://cb.is/news-and-publicatio
+ ns/events/event/statement-of-the-financial-stability-committee-2027-06-09
+URL:https://cb.is/news-and-publications/events/event/statement-of-the-finan
+ cial-stability-committee-2027-06-09
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:arion-q2-2027@fjarmal.island-dagatal
 DTSTAMP:20261226T000000Z
 SEQUENCE:0
@@ -210,16 +280,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:isb-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270729
 SUMMARY:Íslandsbanki – Uppgjör (2. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
+ etur breyst.\nHeimild: https://www.islandsbanki.is/en/article/financial-ca
+ lendar
+URL:https://www.islandsbanki.is/en/article/financial-calendar
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -238,6 +308,20 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:isb-q2-2027-investor@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Íslandsbanki – Fjárfestafundur 2. ársfj. 2027
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://www.islandsbanki.is/en/arti
+ cle/financial-calendar
+URL:https://www.islandsbanki.is/en/article/financial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cbi-mpc-2027-4@fjarmal.island-dagatal
 DTSTAMP:20261226T000000Z
 SEQUENCE:0
@@ -249,6 +333,21 @@ DESCRIPTION:Fyrirhuguð birting yfirlýsingar peningastefnunefndar. Dagsetn
  nt/statement-of-the-monetary-policy-committee-2027-02-03
 URL:https://cb.is/news-and-publications/events/event/statement-of-the-monet
  ary-policy-committee-2027-02-03
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-fsc-2027-3@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+SUMMARY:Seðlabankinn – Yfirlýsing fjármálastöðugleikanefndar
+DESCRIPTION:Fyrirhuguð birting yfirlýsingar fjármálastöðugleikanefnda
+ r samkvæmt opinberu dagatali.\nHeimild: https://cb.is/news-and-publicatio
+ ns/events/event/statement-of-the-financial-stability-committee-2027-03-17
+URL:https://cb.is/news-and-publications/events/event/statement-of-the-finan
+ cial-stability-committee-2027-03-17
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -284,16 +383,30 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:isb-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271028
 DTEND;VALUE=DATE:20271029
 SUMMARY:Íslandsbanki – Uppgjör (3. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
+ etur breyst.\nHeimild: https://www.islandsbanki.is/en/article/financial-ca
+ lendar
+URL:https://www.islandsbanki.is/en/article/financial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isb-q3-2027-investor@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Íslandsbanki – Fjárfestafundur 3. ársfj. 2027
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://www.islandsbanki.is/en/arti
+ cle/financial-calendar
+URL:https://www.islandsbanki.is/en/article/financial-calendar
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -308,6 +421,21 @@ DESCRIPTION:Fyrirhuguð birting yfirlýsingar peningastefnunefndar. Dagsetn
  nt/statement-of-the-monetary-policy-committee-2027-02-03
 URL:https://cb.is/news-and-publications/events/event/statement-of-the-monet
  ary-policy-committee-2027-02-03
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-fsc-2027-4@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Seðlabankinn – Yfirlýsing fjármálastöðugleikanefndar
+DESCRIPTION:Fyrirhuguð birting yfirlýsingar fjármálastöðugleikanefnda
+ r samkvæmt opinberu dagatali.\nHeimild: https://cb.is/news-and-publicatio
+ ns/events/event/statement-of-the-financial-stability-committee-2027-03-17
+URL:https://cb.is/news-and-publications/events/event/statement-of-the-finan
+ cial-stability-committee-2027-03-17
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

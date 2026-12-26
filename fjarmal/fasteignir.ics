@@ -7,6 +7,19 @@ X-WR-CALNAME:Fasteignamarkaður
 X-WR-TIMEZONE:Atlantic/Reykjavik
 X-APPLE-CALENDAR-COLOR:#CE9136
 BEGIN:VEVENT
+UID:hms-assessed-value-2027-effective@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:HMS – Fasteignamat 2027 tekur gildi
+DESCRIPTION:Dagsetning samkvæmt birtingaráætlun HMS.\nHeimild: https://h
+ ms.is/utgafuaaetlun
+URL:https://hms.is/utgafuaaetlun
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hms-price-2027-01@fjarmal.island-dagatal
 DTSTAMP:20261226T000000Z
 SEQUENCE:0
@@ -371,19 +384,6 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hag-build-2027-07@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
-DTSTART:20270722T090000Z
-SUMMARY:Hagstofan – Vísitala byggingarkostnaðar – júlí 2027
-DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
-  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
-URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hms-report-2027-07@fjarmal.island-dagatal
 DTSTAMP:20261226T000000Z
 SEQUENCE:0
@@ -396,6 +396,19 @@ DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  -hms
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-build-2027-07@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270722T090000Z
+SUMMARY:Hagstofan – Vísitala byggingarkostnaðar – júlí 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -483,19 +496,6 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hag-build-2027-09@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
-DTSTART:20270923T090000Z
-SUMMARY:Hagstofan – Vísitala byggingarkostnaðar – september 2027
-DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
-  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
-URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hms-report-2027-09@fjarmal.island-dagatal
 DTSTAMP:20261226T000000Z
 SEQUENCE:0
@@ -508,6 +508,19 @@ DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  -hms
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-build-2027-09@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270923T090000Z
+SUMMARY:Hagstofan – Vísitala byggingarkostnaðar – september 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

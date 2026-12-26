@@ -7,101 +7,118 @@ X-WR-CALNAME:Kauphöll og hlutabréf
 X-WR-TIMEZONE:Atlantic/Reykjavik
 X-APPLE-CALENDAR-COLOR:#249467
 BEGIN:VEVENT
-UID:haga-q3-2026-27@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
+UID:nasdaq-closed-20270101@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
 SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Kauphöllin lokuð – Nýársdagur
+DESCRIPTION:Engin viðskipti á hlutabréfa- og skuldabréfamarkaði Nasdaq
+  Iceland samkvæmt frídagadagatali.\nHeimild: https://www.nasdaq.com/euro
+ pean-market-activity/trading-hours
+URL:https://www.nasdaq.com/european-market-activity/trading-hours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:haga-q3-2026-27@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Hagar – Uppgjör (3. ársfj. 2026/27)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
+ r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.hagar.is/
+ fjarfestar/yfirlit/
+URL:https://www.hagar.is/fjarfestar/yfirlit/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eim-fy2026-management@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Eimskip – Afkomutilkynning (Árið 2026)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
+ r lokun markaða. Dagsetning getur breyst.\nHeimild: https://view.news.eu.
+ nasdaq.com/view?id=b096447869625a5afb0bc478c01778262&lang=en&src=listed
+URL:https://view.news.eu.nasdaq.com/view?id=b096447869625a5afb0bc478c017782
+ 62&lang=en&src=listed
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:festi-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Festi – Uppgjör (4. ársfj. 2026)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
+ r lokun markaða. Dagsetning getur breyst.\nHeimild: https://view.news.eu.
+ nasdaq.com/view?id=bab3ee79bcc40e7be34b732beb30686e3&lang=is&src=listed
+URL:https://view.news.eu.nasdaq.com/view?id=bab3ee79bcc40e7be34b732beb30686
+ e3&lang=is&src=listed
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iceair-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Icelandair – Uppgjör (4. ársfj. 2026)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
+ etur breyst.\nHeimild: https://www.icelandairgroup.com/investors/sharehold
+ ers
+URL:https://www.icelandairgroup.com/investors/shareholders
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kald-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Kaldalón – Uppgjör (4. ársfj. 2026)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
+ r lokun markaða. Dagsetning getur breyst.\nHeimild: https://view.news.eu.
+ nasdaq.com/view?id=be1c7c4df5d6315b519d22a69b4e720f5&lang=en&src=listed
+URL:https://view.news.eu.nasdaq.com/view?id=be1c7c4df5d6315b519d22a69b4e720
+ f5&lang=en&src=listed
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eik-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Eik – Uppgjör (4. ársfj. 2026)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
+ etur breyst.\nHeimild: https://www.eik.is/fjarfestar/
+URL:https://www.eik.is/fjarfestar/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sjova-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Sjóvá – Uppgjör (4. ársfj. 2026)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
+ etur breyst.\nHeimild: https://www.sjova.is/en/sjova/information/investors
+ /financial-calendar-2026-2027
+URL:https://www.sjova.is/en/sjova/information/investors/financial-calendar-
+ 2026-2027
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -120,30 +137,32 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heimar-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Heimar – Uppgjör (4. ársfj. 2026)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
+ r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.heimar.is
+ /fjarfestar/
+URL:https://www.heimar.is/fjarfestar/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:reitir-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Reitir – Uppgjör (4. ársfj. 2026)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
+ r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.reitir.is
+ /fjarfestar/fjarfestafrettir/2026/12/16/3422815/reitir-fj%C3%A1rhagsdagata
+ l-2027
+URL:https://www.reitir.is/fjarfestar/fjarfestafrettir/2026/12/16/3422815/re
+ itir-fj%C3%A1rhagsdagatal-2027
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -176,16 +195,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:syn-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Sýn – Uppgjör (4. ársfj. 2026)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
+ etur breyst.\nHeimild: https://www.globenewswire.com/news-release/2026/12/
+ 23/3426697/0/is/s%C3%BDn-hf-fj%C3%A1rhagsdagatal-2027.html
+URL:https://www.globenewswire.com/news-release/2026/12/23/3426697/0/is/s%C3
+ %BDn-hf-fj%C3%A1rhagsdagatal-2027.html
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -218,30 +238,46 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:brim-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Brim – Uppgjör (4. ársfj. 2026)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
+ r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.brim.is/e
+ n/investors
+URL:https://www.brim.is/en/investors
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eim-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Eimskip – Uppgjör (4. ársfj. 2026)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
+ r lokun markaða. Dagsetning getur breyst.\nHeimild: https://view.news.eu.
+ nasdaq.com/view?id=b096447869625a5afb0bc478c01778262&lang=en&src=listed
+URL:https://view.news.eu.nasdaq.com/view?id=b096447869625a5afb0bc478c017782
+ 62&lang=en&src=listed
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kaldvik-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Kaldvík – Rekstraruppfærsla 4. ársfj. 2026
+DESCRIPTION:Fyrirhuguð birting frá félagi skráðu á First North Icelan
+ d.\nHeimild: https://view.news.eu.nasdaq.com/view?id=b06fef5da8f43277804bd
+ 395cafbbe357&lang=en&src=micro
+URL:https://view.news.eu.nasdaq.com/view?id=b06fef5da8f43277804bd395cafbbe3
+ 57&lang=en&src=micro
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -273,17 +309,34 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hamp-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
+UID:festi-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
+SUMMARY:Festi – Aðalfundur 2027
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://view.news.eu.nasdaq.com/vie
+ w?id=bab3ee79bcc40e7be34b732beb30686e3&lang=is&src=listed
+URL:https://view.news.eu.nasdaq.com/view?id=bab3ee79bcc40e7be34b732beb30686
+ e3&lang=is&src=listed
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hamp-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
 SUMMARY:Hampiðjan – Uppgjör (4. ársfj. 2026)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
+ r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.globenews
+ wire.com/news-release/2026/12/21/3425533/0/is/hampi%C3%B0jan-hf-fj%C3%A1rh
+ agsdagatal-2027.html
+URL:https://www.globenewswire.com/news-release/2026/12/21/3425533/0/is/hamp
+ i%C3%B0jan-hf-fj%C3%A1rhagsdagatal-2027.html
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -301,6 +354,19 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:eik-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Eik – Aðalfundur 2027
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://www.eik.is/fjarfestar/
+URL:https://www.eik.is/fjarfestar/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:alvo-q4-2026@fjarmal.island-dagatal
 DTSTAMP:20261226T000000Z
 SEQUENCE:0
@@ -315,6 +381,135 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:iceair-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Icelandair – Aðalfundur 2027
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://www.icelandairgroup.com/inv
+ estors/shareholders
+URL:https://www.icelandairgroup.com/investors/shareholders
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heimar-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Heimar – Aðalfundur 2027
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://www.heimar.is/fjarfestar/
+URL:https://www.heimar.is/fjarfestar/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:reitir-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Reitir – Aðalfundur 2027
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://www.reitir.is/fjarfestar/fj
+ arfestafrettir/2026/12/16/3422815/reitir-fj%C3%A1rhagsdagatal-2027
+URL:https://www.reitir.is/fjarfestar/fjarfestafrettir/2026/12/16/3422815/re
+ itir-fj%C3%A1rhagsdagatal-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eim-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Eimskip – Aðalfundur 2027
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://view.news.eu.nasdaq.com/vie
+ w?id=b096447869625a5afb0bc478c01778262&lang=en&src=listed
+URL:https://view.news.eu.nasdaq.com/view?id=b096447869625a5afb0bc478c017782
+ 62&lang=en&src=listed
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kald-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Kaldalón – Aðalfundur 2027
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://view.news.eu.nasdaq.com/vie
+ w?id=be1c7c4df5d6315b519d22a69b4e720f5&lang=en&src=listed
+URL:https://view.news.eu.nasdaq.com/view?id=be1c7c4df5d6315b519d22a69b4e720
+ f5&lang=en&src=listed
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:syn-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Sýn – Aðalfundur 2027
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://www.globenewswire.com/news-
+ release/2026/12/23/3426697/0/is/s%C3%BDn-hf-fj%C3%A1rhagsdagatal-2027.html
+URL:https://www.globenewswire.com/news-release/2026/12/23/3426697/0/is/s%C3
+ %BDn-hf-fj%C3%A1rhagsdagatal-2027.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nasdaq-closed-20270325@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Kauphöllin lokuð – Skírdagur
+DESCRIPTION:Engin viðskipti á hlutabréfa- og skuldabréfamarkaði Nasdaq
+  Iceland samkvæmt frídagadagatali.\nHeimild: https://www.nasdaq.com/euro
+ pean-market-activity/trading-hours
+URL:https://www.nasdaq.com/european-market-activity/trading-hours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nasdaq-closed-20270326@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Kauphöllin lokuð – Föstudagurinn langi
+DESCRIPTION:Engin viðskipti á hlutabréfa- og skuldabréfamarkaði Nasdaq
+  Iceland samkvæmt frídagadagatali.\nHeimild: https://www.nasdaq.com/euro
+ pean-market-activity/trading-hours
+URL:https://www.nasdaq.com/european-market-activity/trading-hours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nasdaq-closed-20270329@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Kauphöllin lokuð – Annar í páskum
+DESCRIPTION:Engin viðskipti á hlutabréfa- og skuldabréfamarkaði Nasdaq
+  Iceland samkvæmt frídagadagatali.\nHeimild: https://www.nasdaq.com/euro
+ pean-market-activity/trading-hours
+URL:https://www.nasdaq.com/european-market-activity/trading-hours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:amrq-q4-2026@fjarmal.island-dagatal
 DTSTAMP:20261226T000000Z
 SEQUENCE:0
@@ -326,6 +521,35 @@ DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brim-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Brim – Aðalfundur 2027
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://www.brim.is/en/investors
+URL:https://www.brim.is/en/investors
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hamp-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Hampiðjan – Aðalfundur 2027
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://www.globenewswire.com/news-
+ release/2026/12/21/3425533/0/is/hampi%C3%B0jan-hf-fj%C3%A1rhagsdagatal-202
+ 7.html
+URL:https://www.globenewswire.com/news-release/2026/12/21/3425533/0/is/hamp
+ i%C3%B0jan-hf-fj%C3%A1rhagsdagatal-2027.html
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -344,16 +568,30 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:haga-q4-2026-27-management@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Hagar – Afkomutilkynning (4. ársfj. 2026/27)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
+ r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.hagar.is/
+ fjarfestar/yfirlit/
+URL:https://www.hagar.is/fjarfestar/yfirlit/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nasdaq-closed-20270422@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Kauphöllin lokuð – Sumardagurinn fyrsti
+DESCRIPTION:Engin viðskipti á hlutabréfa- og skuldabréfamarkaði Nasdaq
+  Iceland samkvæmt frídagadagatali.\nHeimild: https://www.nasdaq.com/euro
+ pean-market-activity/trading-hours
+URL:https://www.nasdaq.com/european-market-activity/trading-hours
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -386,44 +624,45 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:festi-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:Festi – Uppgjör (1. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
+ r lokun markaða. Dagsetning getur breyst.\nHeimild: https://view.news.eu.
+ nasdaq.com/view?id=bab3ee79bcc40e7be34b732beb30686e3&lang=is&src=listed
+URL:https://view.news.eu.nasdaq.com/view?id=bab3ee79bcc40e7be34b732beb30686
+ e3&lang=is&src=listed
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:haga-q4-2026-27@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:Hagar – Uppgjör (4. ársfj. 2026/27)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
+ r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.hagar.is/
+ fjarfestar/yfirlit/
+URL:https://www.hagar.is/fjarfestar/yfirlit/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iceair-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:Icelandair – Uppgjör (1. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
+ etur breyst.\nHeimild: https://www.icelandairgroup.com/investors/sharehold
+ ers
+URL:https://www.icelandairgroup.com/investors/shareholders
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -442,44 +681,46 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eik-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
 SUMMARY:Eik – Uppgjör (1. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
+ etur breyst.\nHeimild: https://www.eik.is/fjarfestar/
+URL:https://www.eik.is/fjarfestar/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:reitir-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
 SUMMARY:Reitir – Uppgjör (1. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
+ r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.reitir.is
+ /fjarfestar/fjarfestafrettir/2026/12/16/3422815/reitir-fj%C3%A1rhagsdagata
+ l-2027
+URL:https://www.reitir.is/fjarfestar/fjarfestafrettir/2026/12/16/3422815/re
+ itir-fj%C3%A1rhagsdagatal-2027
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eim-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:Eimskip – Uppgjör (1. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
+ r lokun markaða. Dagsetning getur breyst.\nHeimild: https://view.news.eu.
+ nasdaq.com/view?id=b096447869625a5afb0bc478c01778262&lang=en&src=listed
+URL:https://view.news.eu.nasdaq.com/view?id=b096447869625a5afb0bc478c017782
+ 62&lang=en&src=listed
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -508,6 +749,20 @@ DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nasdaq-closed-20270506@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Kauphöllin lokuð – Uppstigningardagur
+DESCRIPTION:Engin viðskipti á hlutabréfa- og skuldabréfamarkaði Nasdaq
+  Iceland samkvæmt frídagadagatali.\nHeimild: https://www.nasdaq.com/euro
+ pean-market-activity/trading-hours
+URL:https://www.nasdaq.com/european-market-activity/trading-hours
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -540,30 +795,45 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heimar-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Heimar – Uppgjör (1. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
+ r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.heimar.is
+ /fjarfestar/
+URL:https://www.heimar.is/fjarfestar/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:syn-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Sýn – Uppgjör (1. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
+ etur breyst.\nHeimild: https://www.globenewswire.com/news-release/2026/12/
+ 23/3426697/0/is/s%C3%BDn-hf-fj%C3%A1rhagsdagatal-2027.html
+URL:https://www.globenewswire.com/news-release/2026/12/23/3426697/0/is/s%C3
+ %BDn-hf-fj%C3%A1rhagsdagatal-2027.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nasdaq-closed-20270517@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Kauphöllin lokuð – Annar í hvítasunnu
+DESCRIPTION:Engin viðskipti á hlutabréfa- og skuldabréfamarkaði Nasdaq
+  Iceland samkvæmt frídagadagatali.\nHeimild: https://www.nasdaq.com/euro
+ pean-market-activity/trading-hours
+URL:https://www.nasdaq.com/european-market-activity/trading-hours
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -581,31 +851,47 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:brim-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
+UID:haga-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
 SEQUENCE:0
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Hagar – Aðalfundur 2027
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://www.hagar.is/fjarfestar/yfi
+ rlit/
+URL:https://www.hagar.is/fjarfestar/yfirlit/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brim-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:Brim – Uppgjör (1. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
+ r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.brim.is/e
+ n/investors
+URL:https://www.brim.is/en/investors
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hamp-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:Hampiðjan – Uppgjör (1. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
+ r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.globenews
+ wire.com/news-release/2026/12/21/3425533/0/is/hampi%C3%B0jan-hf-fj%C3%A1rh
+ agsdagatal-2027.html
+URL:https://www.globenewswire.com/news-release/2026/12/21/3425533/0/is/hamp
+ i%C3%B0jan-hf-fj%C3%A1rhagsdagatal-2027.html
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -620,6 +906,20 @@ DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nasdaq-closed-20270617@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Kauphöllin lokuð – Þjóðhátíðardagurinn
+DESCRIPTION:Engin viðskipti á hlutabréfa- og skuldabréfamarkaði Nasdaq
+  Iceland samkvæmt frídagadagatali.\nHeimild: https://www.nasdaq.com/euro
+ pean-market-activity/trading-hours
+URL:https://www.nasdaq.com/european-market-activity/trading-hours
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -638,30 +938,31 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iceair-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270723
 SUMMARY:Icelandair – Uppgjör (2. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
+ etur breyst.\nHeimild: https://www.icelandairgroup.com/investors/sharehold
+ ers
+URL:https://www.icelandairgroup.com/investors/shareholders
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:festi-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270727
 DTEND;VALUE=DATE:20270728
 SUMMARY:Festi – Uppgjör (2. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
+ r lokun markaða. Dagsetning getur breyst.\nHeimild: https://view.news.eu.
+ nasdaq.com/view?id=bab3ee79bcc40e7be34b732beb30686e3&lang=is&src=listed
+URL:https://view.news.eu.nasdaq.com/view?id=bab3ee79bcc40e7be34b732beb30686
+ e3&lang=is&src=listed
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -676,6 +977,20 @@ DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nasdaq-closed-20270802@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Kauphöllin lokuð – Frídagur verslunarmanna
+DESCRIPTION:Engin viðskipti á hlutabréfa- og skuldabréfamarkaði Nasdaq
+  Iceland samkvæmt frídagadagatali.\nHeimild: https://www.nasdaq.com/euro
+ pean-market-activity/trading-hours
+URL:https://www.nasdaq.com/european-market-activity/trading-hours
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -708,16 +1023,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eik-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270818
 SUMMARY:Eik – Uppgjör (2. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
+ etur breyst.\nHeimild: https://www.eik.is/fjarfestar/
+URL:https://www.eik.is/fjarfestar/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -750,44 +1064,47 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heimar-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270819
 DTEND;VALUE=DATE:20270820
 SUMMARY:Heimar – Uppgjör (2. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
+ r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.heimar.is
+ /fjarfestar/
+URL:https://www.heimar.is/fjarfestar/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:reitir-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270823
 DTEND;VALUE=DATE:20270824
 SUMMARY:Reitir – Uppgjör (2. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
+ r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.reitir.is
+ /fjarfestar/fjarfestafrettir/2026/12/16/3422815/reitir-fj%C3%A1rhagsdagata
+ l-2027
+URL:https://www.reitir.is/fjarfestar/fjarfestafrettir/2026/12/16/3422815/re
+ itir-fj%C3%A1rhagsdagatal-2027
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eim-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270824
 DTEND;VALUE=DATE:20270825
 SUMMARY:Eimskip – Uppgjör (2. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
+ r lokun markaða. Dagsetning getur breyst.\nHeimild: https://view.news.eu.
+ nasdaq.com/view?id=b096447869625a5afb0bc478c01778262&lang=en&src=listed
+URL:https://view.news.eu.nasdaq.com/view?id=b096447869625a5afb0bc478c017782
+ 62&lang=en&src=listed
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -806,30 +1123,31 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:syn-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270826
 SUMMARY:Sýn – Uppgjör (2. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
+ etur breyst.\nHeimild: https://www.globenewswire.com/news-release/2026/12/
+ 23/3426697/0/is/s%C3%BDn-hf-fj%C3%A1rhagsdagatal-2027.html
+URL:https://www.globenewswire.com/news-release/2026/12/23/3426697/0/is/s%C3
+ %BDn-hf-fj%C3%A1rhagsdagatal-2027.html
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:brim-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270827
 SUMMARY:Brim – Uppgjör (2. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
+ r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.brim.is/e
+ n/investors
+URL:https://www.brim.is/en/investors
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -862,16 +1180,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hamp-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270901
 SUMMARY:Hampiðjan – Uppgjör (2. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
+ r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.globenews
+ wire.com/news-release/2026/12/21/3425533/0/is/hampi%C3%B0jan-hf-fj%C3%A1rh
+ agsdagatal-2027.html
+URL:https://www.globenewswire.com/news-release/2026/12/21/3425533/0/is/hamp
+ i%C3%B0jan-hf-fj%C3%A1rhagsdagatal-2027.html
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -918,58 +1238,60 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:festi-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271027
 DTEND;VALUE=DATE:20271028
 SUMMARY:Festi – Uppgjör (3. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
+ r lokun markaða. Dagsetning getur breyst.\nHeimild: https://view.news.eu.
+ nasdaq.com/view?id=bab3ee79bcc40e7be34b732beb30686e3&lang=is&src=listed
+URL:https://view.news.eu.nasdaq.com/view?id=bab3ee79bcc40e7be34b732beb30686
+ e3&lang=is&src=listed
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iceair-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271028
 DTEND;VALUE=DATE:20271029
 SUMMARY:Icelandair – Uppgjör (3. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
+ etur breyst.\nHeimild: https://www.icelandairgroup.com/investors/sharehold
+ ers
+URL:https://www.icelandairgroup.com/investors/shareholders
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:reitir-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271102
 SUMMARY:Reitir – Uppgjör (3. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
+ r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.reitir.is
+ /fjarfestar/fjarfestafrettir/2026/12/16/3422815/reitir-fj%C3%A1rhagsdagata
+ l-2027
+URL:https://www.reitir.is/fjarfestar/fjarfestafrettir/2026/12/16/3422815/re
+ itir-fj%C3%A1rhagsdagatal-2027
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eik-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271103
 SUMMARY:Eik – Uppgjör (3. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
+ etur breyst.\nHeimild: https://www.eik.is/fjarfestar/
+URL:https://www.eik.is/fjarfestar/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -988,30 +1310,31 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heimar-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271104
 DTEND;VALUE=DATE:20271105
 SUMMARY:Heimar – Uppgjör (3. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
+ r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.heimar.is
+ /fjarfestar/
+URL:https://www.heimar.is/fjarfestar/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:syn-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271104
 DTEND;VALUE=DATE:20271105
 SUMMARY:Sýn – Uppgjör (3. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
+ etur breyst.\nHeimild: https://www.globenewswire.com/news-release/2026/12/
+ 23/3426697/0/is/s%C3%BDn-hf-fj%C3%A1rhagsdagatal-2027.html
+URL:https://www.globenewswire.com/news-release/2026/12/23/3426697/0/is/s%C3
+ %BDn-hf-fj%C3%A1rhagsdagatal-2027.html
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1030,16 +1353,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eim-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271109
 DTEND;VALUE=DATE:20271110
 SUMMARY:Eimskip – Uppgjör (3. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
+ r lokun markaða. Dagsetning getur breyst.\nHeimild: https://view.news.eu.
+ nasdaq.com/view?id=b096447869625a5afb0bc478c01778262&lang=en&src=listed
+URL:https://view.news.eu.nasdaq.com/view?id=b096447869625a5afb0bc478c017782
+ 62&lang=en&src=listed
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1086,30 +1410,306 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:brim-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271118
 DTEND;VALUE=DATE:20271119
 SUMMARY:Brim – Uppgjör (3. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
+ r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.brim.is/e
+ n/investors
+URL:https://www.brim.is/en/investors
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hamp-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T050915Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271118
 DTEND;VALUE=DATE:20271119
 SUMMARY:Hampiðjan – Uppgjör (3. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
+ r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.globenews
+ wire.com/news-release/2026/12/21/3425533/0/is/hampi%C3%B0jan-hf-fj%C3%A1rh
+ agsdagatal-2027.html
+URL:https://www.globenewswire.com/news-release/2026/12/21/3425533/0/is/hamp
+ i%C3%B0jan-hf-fj%C3%A1rhagsdagatal-2027.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nasdaq-closed-20271224@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Kauphöllin lokuð – Aðfangadagur
+DESCRIPTION:Engin viðskipti á hlutabréfa- og skuldabréfamarkaði Nasdaq
+  Iceland samkvæmt frídagadagatali.\nHeimild: https://www.nasdaq.com/euro
+ pean-market-activity/trading-hours
+URL:https://www.nasdaq.com/european-market-activity/trading-hours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nasdaq-closed-20271231@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Kauphöllin lokuð – Gamlársdagur
+DESCRIPTION:Engin viðskipti á hlutabréfa- og skuldabréfamarkaði Nasdaq
+  Iceland samkvæmt frídagadagatali.\nHeimild: https://www.nasdaq.com/euro
+ pean-market-activity/trading-hours
+URL:https://www.nasdaq.com/european-market-activity/trading-hours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:festi-q4-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280202
+DTEND;VALUE=DATE:20280203
+SUMMARY:Festi – Ársuppgjör 2027
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://view.news.eu.nasdaq.com/vie
+ w?id=bab3ee79bcc40e7be34b732beb30686e3&lang=is&src=listed
+URL:https://view.news.eu.nasdaq.com/view?id=bab3ee79bcc40e7be34b732beb30686
+ e3&lang=is&src=listed
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eim-fy2027-management@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280203
+DTEND;VALUE=DATE:20280204
+SUMMARY:Eimskip – Stjórnendauppgjör 2027
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://view.news.eu.nasdaq.com/vie
+ w?id=b096447869625a5afb0bc478c01778262&lang=en&src=listed
+URL:https://view.news.eu.nasdaq.com/view?id=b096447869625a5afb0bc478c017782
+ 62&lang=en&src=listed
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heimar-q4-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280210
+DTEND;VALUE=DATE:20280211
+SUMMARY:Heimar – Ársuppgjör 2027
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://www.heimar.is/fjarfestar/
+URL:https://www.heimar.is/fjarfestar/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iceair-q4-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280210
+DTEND;VALUE=DATE:20280211
+SUMMARY:Icelandair – Ársuppgjör 2027
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://www.icelandairgroup.com/inv
+ estors/shareholders
+URL:https://www.icelandairgroup.com/investors/shareholders
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eik-q4-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280214
+DTEND;VALUE=DATE:20280215
+SUMMARY:Eik – Ársuppgjör 2027
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://www.eik.is/fjarfestar/
+URL:https://www.eik.is/fjarfestar/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:reitir-q4-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280214
+DTEND;VALUE=DATE:20280215
+SUMMARY:Reitir – Ársuppgjör 2027
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://www.reitir.is/fjarfestar/fj
+ arfestafrettir/2026/12/16/3422815/reitir-fj%C3%A1rhagsdagatal-2027
+URL:https://www.reitir.is/fjarfestar/fjarfestafrettir/2026/12/16/3422815/re
+ itir-fj%C3%A1rhagsdagatal-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brim-q4-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280224
+DTEND;VALUE=DATE:20280225
+SUMMARY:Brim – Ársuppgjör 2027
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://www.brim.is/en/investors
+URL:https://www.brim.is/en/investors
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:syn-q4-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280224
+DTEND;VALUE=DATE:20280225
+SUMMARY:Sýn – Ársuppgjör 2027
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://www.globenewswire.com/news-
+ release/2026/12/23/3426697/0/is/s%C3%BDn-hf-fj%C3%A1rhagsdagatal-2027.html
+URL:https://www.globenewswire.com/news-release/2026/12/23/3426697/0/is/s%C3
+ %BDn-hf-fj%C3%A1rhagsdagatal-2027.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eim-q4-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280302
+DTEND;VALUE=DATE:20280303
+SUMMARY:Eimskip – Ársuppgjör 2027
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://view.news.eu.nasdaq.com/vie
+ w?id=b096447869625a5afb0bc478c01778262&lang=en&src=listed
+URL:https://view.news.eu.nasdaq.com/view?id=b096447869625a5afb0bc478c017782
+ 62&lang=en&src=listed
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:festi-agm-2028@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280302
+DTEND;VALUE=DATE:20280303
+SUMMARY:Festi – Aðalfundur 2028
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://view.news.eu.nasdaq.com/vie
+ w?id=bab3ee79bcc40e7be34b732beb30686e3&lang=is&src=listed
+URL:https://view.news.eu.nasdaq.com/view?id=bab3ee79bcc40e7be34b732beb30686
+ e3&lang=is&src=listed
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hamp-q4-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280302
+DTEND;VALUE=DATE:20280303
+SUMMARY:Hampiðjan – Ársuppgjör 2027
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://www.globenewswire.com/news-
+ release/2026/12/21/3425533/0/is/hampi%C3%B0jan-hf-fj%C3%A1rhagsdagatal-202
+ 7.html
+URL:https://www.globenewswire.com/news-release/2026/12/21/3425533/0/is/hamp
+ i%C3%B0jan-hf-fj%C3%A1rhagsdagatal-2027.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eik-agm-2028@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280309
+DTEND;VALUE=DATE:20280310
+SUMMARY:Eik – Aðalfundur 2028
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://www.eik.is/fjarfestar/
+URL:https://www.eik.is/fjarfestar/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heimar-agm-2028@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280309
+DTEND;VALUE=DATE:20280310
+SUMMARY:Heimar – Aðalfundur 2028
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://www.heimar.is/fjarfestar/
+URL:https://www.heimar.is/fjarfestar/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:reitir-agm-2028@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280315
+DTEND;VALUE=DATE:20280316
+SUMMARY:Reitir – Aðalfundur 2028
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://www.reitir.is/fjarfestar/fj
+ arfestafrettir/2026/12/16/3422815/reitir-fj%C3%A1rhagsdagatal-2027
+URL:https://www.reitir.is/fjarfestar/fjarfestafrettir/2026/12/16/3422815/re
+ itir-fj%C3%A1rhagsdagatal-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eim-agm-2028@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280323
+DTEND;VALUE=DATE:20280324
+SUMMARY:Eimskip – Aðalfundur 2028
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://view.news.eu.nasdaq.com/vie
+ w?id=b096447869625a5afb0bc478c01778262&lang=en&src=listed
+URL:https://view.news.eu.nasdaq.com/view?id=b096447869625a5afb0bc478c017782
+ 62&lang=en&src=listed
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hamp-agm-2028@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280324
+DTEND;VALUE=DATE:20280325
+SUMMARY:Hampiðjan – Aðalfundur 2028
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://www.globenewswire.com/news-
+ release/2026/12/21/3425533/0/is/hampi%C3%B0jan-hf-fj%C3%A1rhagsdagatal-202
+ 7.html
+URL:https://www.globenewswire.com/news-release/2026/12/21/3425533/0/is/hamp
+ i%C3%B0jan-hf-fj%C3%A1rhagsdagatal-2027.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:syn-agm-2028@fjarmal.island-dagatal
+DTSTAMP:20261226T050915Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280324
+DTEND;VALUE=DATE:20280325
+SUMMARY:Sýn – Aðalfundur 2028
+DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
+ a\; dagsetning getur breyst.\nHeimild: https://www.globenewswire.com/news-
+ release/2026/12/23/3426697/0/is/s%C3%BDn-hf-fj%C3%A1rhagsdagatal-2027.html
+URL:https://www.globenewswire.com/news-release/2026/12/23/3426697/0/is/s%C3
+ %BDn-hf-fj%C3%A1rhagsdagatal-2027.html
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
