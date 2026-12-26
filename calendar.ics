@@ -621,6 +621,47 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:skattur-inneign-einstaklingar-2027@island-dagatal
+DTSTAMP:20261226T091907Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Skatturinn – Útborgun skattinneigna
+DESCRIPTION:Inneignir vegna álagningar 2027 á tekjur ársins 2026 eru gre
+ iddar 1. júní eftir skuldajöfnuð\, ef inneign stendur eftir. Greiðsla
+  fer inn á skráðan bankareikning. Niðurstaða og greiðslustaða koma 
+ fram á álagningarseðli\; barnabætur fylgja sérreglum.\nHeimildir: htt
+ ps://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningarsedill-
+ og-forsendur/2027/\nhttps://www.skatturinn.is/einstaklingar/framtal-og-ala
+ gning/nidurstodur-alagningar
+URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
+ edill-og-forsendur/2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skattur-gjalddagi-einstaklingar-2027-1@island-dagatal
+DTSTAMP:20261226T091907Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Skatturinn – Gjalddagi skattaskuldar (1/7)
+DESCRIPTION:Gjalddagi 1 af allt að sjö samkvæmt greiðsluskiptingu álag
+ ningar 2027 vegna tekna 2026. Aðeins ef greiðsla er til innheimtu samkv
+ æmt álagningarseðli\; fjöldi greiðslna getur verið færri eða önnu
+ r greiðsluáætlun átt við. Innheimta getur farið fram hjá launagrei
+ ðanda eða með kröfu í heimabanka. Athugið eigin gjalddaga\, eindaga 
+ og greiðslustöðu á þjónustuvef Skattsins eða Ísland.is. Hægt er a
+ ð óska eftir fullu uppgjöri 1. júní við framtalsskil.\nHeimildir: ht
+ tps://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningarsedill
+ -og-forsendur/2027/\nhttps://www.skatturinn.is/innheimta/skattar-og-gjold/
+ allir-skattar-og-gjold/
+URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
+ edill-og-forsendur/2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:sjomannadagurinn-2027@island-dagatal
 DTSTAMP:20261213T035400Z
 DTSTART;VALUE=DATE:20270606
@@ -653,6 +694,27 @@ TRANSP:TRANSPARENT
 URL:https://www.umfi.is/vidburdir/landsmot-umfi-50plus/
 END:VEVENT
 BEGIN:VEVENT
+UID:skattur-gjalddagi-einstaklingar-2027-2@island-dagatal
+DTSTAMP:20261226T091907Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Skatturinn – Gjalddagi skattaskuldar (2/7)
+DESCRIPTION:Gjalddagi 2 af allt að sjö samkvæmt greiðsluskiptingu álag
+ ningar 2027 vegna tekna 2026. Aðeins ef greiðsla er til innheimtu samkv
+ æmt álagningarseðli\; fjöldi greiðslna getur verið færri eða önnu
+ r greiðsluáætlun átt við. Innheimta getur farið fram hjá launagrei
+ ðanda eða með kröfu í heimabanka. Athugið eigin gjalddaga\, eindaga 
+ og greiðslustöðu á þjónustuvef Skattsins eða Ísland.is.\nHeimildir
+ : https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningarse
+ dill-og-forsendur/2027/\nhttps://www.skatturinn.is/innheimta/skattar-og-gj
+ old/allir-skattar-og-gjold/
+URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
+ edill-og-forsendur/2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:kotelettan-2027@island-dagatal
 DTSTAMP:20261213T035400Z
 DTSTART;VALUE=DATE:20270709
@@ -673,6 +735,27 @@ DESCRIPTION:Árleg útihátíð með tónlist og brekkusöng.
 LOCATION:Herjólfsdalur\, Vestmannaeyjar
 TRANSP:TRANSPARENT
 URL:https://www.dalurinn.is/
+END:VEVENT
+BEGIN:VEVENT
+UID:skattur-gjalddagi-einstaklingar-2027-3@island-dagatal
+DTSTAMP:20261226T091907Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Skatturinn – Gjalddagi skattaskuldar (3/7)
+DESCRIPTION:Gjalddagi 3 af allt að sjö samkvæmt greiðsluskiptingu álag
+ ningar 2027 vegna tekna 2026. Aðeins ef greiðsla er til innheimtu samkv
+ æmt álagningarseðli\; fjöldi greiðslna getur verið færri eða önnu
+ r greiðsluáætlun átt við. Innheimta getur farið fram hjá launagrei
+ ðanda eða með kröfu í heimabanka. Athugið eigin gjalddaga\, eindaga 
+ og greiðslustöðu á þjónustuvef Skattsins eða Ísland.is.\nHeimildir
+ : https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningarse
+ dill-og-forsendur/2027/\nhttps://www.skatturinn.is/innheimta/skattar-og-gj
+ old/allir-skattar-og-gjold/
+URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
+ edill-og-forsendur/2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:Frídagur verslunarmanna-2027@island-dagatal
@@ -708,6 +791,27 @@ TRANSP:TRANSPARENT
 URL:https://www.rmi.is/en/registration
 END:VEVENT
 BEGIN:VEVENT
+UID:skattur-gjalddagi-einstaklingar-2027-4@island-dagatal
+DTSTAMP:20261226T091907Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Skatturinn – Gjalddagi skattaskuldar (4/7)
+DESCRIPTION:Gjalddagi 4 af allt að sjö samkvæmt greiðsluskiptingu álag
+ ningar 2027 vegna tekna 2026. Aðeins ef greiðsla er til innheimtu samkv
+ æmt álagningarseðli\; fjöldi greiðslna getur verið færri eða önnu
+ r greiðsluáætlun átt við. Innheimta getur farið fram hjá launagrei
+ ðanda eða með kröfu í heimabanka. Athugið eigin gjalddaga\, eindaga 
+ og greiðslustöðu á þjónustuvef Skattsins eða Ísland.is.\nHeimildir
+ : https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningarse
+ dill-og-forsendur/2027/\nhttps://www.skatturinn.is/innheimta/skattar-og-gj
+ old/allir-skattar-og-gjold/
+URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
+ edill-og-forsendur/2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ljosanott-2027@island-dagatal
 DTSTAMP:20261221T061000Z
 DTSTART;VALUE=DATE:20270902
@@ -736,6 +840,48 @@ TRANSP:TRANSPARENT
 URL:https://riff.is/en/participate/
 END:VEVENT
 BEGIN:VEVENT
+UID:skattur-gjalddagi-einstaklingar-2027-5@island-dagatal
+DTSTAMP:20261226T091907Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Skatturinn – Gjalddagi skattaskuldar (5/7)
+DESCRIPTION:Gjalddagi 5 af allt að sjö samkvæmt greiðsluskiptingu álag
+ ningar 2027 vegna tekna 2026. Aðeins ef greiðsla er til innheimtu samkv
+ æmt álagningarseðli\; fjöldi greiðslna getur verið færri eða önnu
+ r greiðsluáætlun átt við. Innheimta getur farið fram hjá launagrei
+ ðanda eða með kröfu í heimabanka. Athugið eigin gjalddaga\, eindaga 
+ og greiðslustöðu á þjónustuvef Skattsins eða Ísland.is.\nHeimildir
+ : https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningarse
+ dill-og-forsendur/2027/\nhttps://www.skatturinn.is/innheimta/skattar-og-gj
+ old/allir-skattar-og-gjold/
+URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
+ edill-og-forsendur/2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skattur-gjalddagi-einstaklingar-2027-6@island-dagatal
+DTSTAMP:20261226T091907Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Skatturinn – Gjalddagi skattaskuldar (6/7)
+DESCRIPTION:Gjalddagi 6 af allt að sjö samkvæmt greiðsluskiptingu álag
+ ningar 2027 vegna tekna 2026. Aðeins ef greiðsla er til innheimtu samkv
+ æmt álagningarseðli\; fjöldi greiðslna getur verið færri eða önnu
+ r greiðsluáætlun átt við. Innheimta getur farið fram hjá launagrei
+ ðanda eða með kröfu í heimabanka. Athugið eigin gjalddaga\, eindaga 
+ og greiðslustöðu á þjónustuvef Skattsins eða Ísland.is.\nHeimildir
+ : https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningarse
+ dill-og-forsendur/2027/\nhttps://www.skatturinn.is/innheimta/skattar-og-gj
+ old/allir-skattar-og-gjold/
+URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
+ edill-og-forsendur/2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:iceland-airwaves-2027@island-dagatal
 DTSTAMP:20261213T032800Z
 DTSTART;VALUE=DATE:20271111
@@ -745,6 +891,27 @@ DESCRIPTION:Tónlistarhátíð á mörgum tónleikastöðum í Reykjavík.
 LOCATION:Reykjavík
 TRANSP:TRANSPARENT
 URL:https://icelandairwaves.is/
+END:VEVENT
+BEGIN:VEVENT
+UID:skattur-gjalddagi-einstaklingar-2027-7@island-dagatal
+DTSTAMP:20261226T091907Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Skatturinn – Gjalddagi skattaskuldar (7/7)
+DESCRIPTION:Gjalddagi 7 af allt að sjö samkvæmt greiðsluskiptingu álag
+ ningar 2027 vegna tekna 2026. Aðeins ef greiðsla er til innheimtu samkv
+ æmt álagningarseðli\; fjöldi greiðslna getur verið færri eða önnu
+ r greiðsluáætlun átt við. Innheimta getur farið fram hjá launagrei
+ ðanda eða með kröfu í heimabanka. Athugið eigin gjalddaga\, eindaga 
+ og greiðslustöðu á þjónustuvef Skattsins eða Ísland.is.\nHeimildir
+ : https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningarse
+ dill-og-forsendur/2027/\nhttps://www.skatturinn.is/innheimta/skattar-og-gj
+ old/allir-skattar-og-gjold/
+URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
+ edill-og-forsendur/2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:Þorláksmessa-2027@island-dagatal

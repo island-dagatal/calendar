@@ -622,6 +622,45 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:skattur-inneign-einstaklingar-2027-en@island-dagatal
+DTSTAMP:20261226T091907Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Tax refunds paid – individuals
+DESCRIPTION:Tax credits from the 2027 assessment of 2026 income are paid on
+  1 June if a credit remains after offsetting debts. Payment goes to the re
+ gistered bank account. Check the assessment and payment balance\; child be
+ nefits follow separate rules.\nSources: https://www.skatturinn.is/einstakl
+ ingar/framtal-og-alagning/alagningarsedill-og-forsendur/2027/\nhttps://www
+ .skatturinn.is/einstaklingar/framtal-og-alagning/nidurstodur-alagningar
+URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
+ edill-og-forsendur/2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skattur-gjalddagi-einstaklingar-2027-1-en@island-dagatal
+DTSTAMP:20261226T091907Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Income tax balance due (1/7) – individuals
+DESCRIPTION:Scheduled due date 1 of up to seven installments for the 2027 a
+ ssessment of 2026 income. Applies only if an amount is due on the assessme
+ nt\; there may be fewer installments or a separate payment plan. Collectio
+ n may be through payroll or an online banking claim. Check your individual
+  due dates\, final payment deadlines and balance through Iceland Revenue a
+ nd Customs or Ísland.is. You can request full settlement on 1 June when f
+ iling your return.\nSources: https://www.skatturinn.is/einstaklingar/framt
+ al-og-alagning/alagningarsedill-og-forsendur/2027/\nhttps://www.skatturinn
+ .is/innheimta/skattar-og-gjold/allir-skattar-og-gjold/
+URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
+ edill-og-forsendur/2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:sjomannadagurinn-2027-en@island-dagatal
 DTSTAMP:20261213T035400Z
 DTSTART;VALUE=DATE:20270606
@@ -655,6 +694,26 @@ TRANSP:TRANSPARENT
 URL:https://www.umfi.is/vidburdir/landsmot-umfi-50plus/
 END:VEVENT
 BEGIN:VEVENT
+UID:skattur-gjalddagi-einstaklingar-2027-2-en@island-dagatal
+DTSTAMP:20261226T091907Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Income tax balance due (2/7) – individuals
+DESCRIPTION:Scheduled due date 2 of up to seven installments for the 2027 a
+ ssessment of 2026 income. Applies only if an amount is due on the assessme
+ nt\; there may be fewer installments or a separate payment plan. Collectio
+ n may be through payroll or an online banking claim. Check your individual
+  due dates\, final payment deadlines and balance through Iceland Revenue a
+ nd Customs or Ísland.is.\nSources: https://www.skatturinn.is/einstaklinga
+ r/framtal-og-alagning/alagningarsedill-og-forsendur/2027/\nhttps://www.ska
+ tturinn.is/innheimta/skattar-og-gjold/allir-skattar-og-gjold/
+URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
+ edill-og-forsendur/2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:kotelettan-2027-en@island-dagatal
 DTSTAMP:20261213T035400Z
 DTSTART;VALUE=DATE:20270709
@@ -675,6 +734,26 @@ DESCRIPTION:Annual outdoor festival with music and hillside singalongs.
 LOCATION:Herjólfsdalur\, Westman Islands (Vestmannaeyjar)
 TRANSP:TRANSPARENT
 URL:https://www.dalurinn.is/
+END:VEVENT
+BEGIN:VEVENT
+UID:skattur-gjalddagi-einstaklingar-2027-3-en@island-dagatal
+DTSTAMP:20261226T091907Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Income tax balance due (3/7) – individuals
+DESCRIPTION:Scheduled due date 3 of up to seven installments for the 2027 a
+ ssessment of 2026 income. Applies only if an amount is due on the assessme
+ nt\; there may be fewer installments or a separate payment plan. Collectio
+ n may be through payroll or an online banking claim. Check your individual
+  due dates\, final payment deadlines and balance through Iceland Revenue a
+ nd Customs or Ísland.is.\nSources: https://www.skatturinn.is/einstaklinga
+ r/framtal-og-alagning/alagningarsedill-og-forsendur/2027/\nhttps://www.ska
+ tturinn.is/innheimta/skattar-og-gjold/allir-skattar-og-gjold/
+URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
+ edill-og-forsendur/2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:Frídagur verslunarmanna-2027-en@island-dagatal
@@ -710,6 +789,26 @@ TRANSP:TRANSPARENT
 URL:https://www.rmi.is/en/registration
 END:VEVENT
 BEGIN:VEVENT
+UID:skattur-gjalddagi-einstaklingar-2027-4-en@island-dagatal
+DTSTAMP:20261226T091907Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Income tax balance due (4/7) – individuals
+DESCRIPTION:Scheduled due date 4 of up to seven installments for the 2027 a
+ ssessment of 2026 income. Applies only if an amount is due on the assessme
+ nt\; there may be fewer installments or a separate payment plan. Collectio
+ n may be through payroll or an online banking claim. Check your individual
+  due dates\, final payment deadlines and balance through Iceland Revenue a
+ nd Customs or Ísland.is.\nSources: https://www.skatturinn.is/einstaklinga
+ r/framtal-og-alagning/alagningarsedill-og-forsendur/2027/\nhttps://www.ska
+ tturinn.is/innheimta/skattar-og-gjold/allir-skattar-og-gjold/
+URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
+ edill-og-forsendur/2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ljosanott-2027-en@island-dagatal
 DTSTAMP:20261221T061000Z
 DTSTART;VALUE=DATE:20270902
@@ -738,6 +837,46 @@ TRANSP:TRANSPARENT
 URL:https://riff.is/en/participate/
 END:VEVENT
 BEGIN:VEVENT
+UID:skattur-gjalddagi-einstaklingar-2027-5-en@island-dagatal
+DTSTAMP:20261226T091907Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Income tax balance due (5/7) – individuals
+DESCRIPTION:Scheduled due date 5 of up to seven installments for the 2027 a
+ ssessment of 2026 income. Applies only if an amount is due on the assessme
+ nt\; there may be fewer installments or a separate payment plan. Collectio
+ n may be through payroll or an online banking claim. Check your individual
+  due dates\, final payment deadlines and balance through Iceland Revenue a
+ nd Customs or Ísland.is.\nSources: https://www.skatturinn.is/einstaklinga
+ r/framtal-og-alagning/alagningarsedill-og-forsendur/2027/\nhttps://www.ska
+ tturinn.is/innheimta/skattar-og-gjold/allir-skattar-og-gjold/
+URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
+ edill-og-forsendur/2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skattur-gjalddagi-einstaklingar-2027-6-en@island-dagatal
+DTSTAMP:20261226T091907Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Income tax balance due (6/7) – individuals
+DESCRIPTION:Scheduled due date 6 of up to seven installments for the 2027 a
+ ssessment of 2026 income. Applies only if an amount is due on the assessme
+ nt\; there may be fewer installments or a separate payment plan. Collectio
+ n may be through payroll or an online banking claim. Check your individual
+  due dates\, final payment deadlines and balance through Iceland Revenue a
+ nd Customs or Ísland.is.\nSources: https://www.skatturinn.is/einstaklinga
+ r/framtal-og-alagning/alagningarsedill-og-forsendur/2027/\nhttps://www.ska
+ tturinn.is/innheimta/skattar-og-gjold/allir-skattar-og-gjold/
+URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
+ edill-og-forsendur/2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:iceland-airwaves-2027-en@island-dagatal
 DTSTAMP:20261213T032800Z
 DTSTART;VALUE=DATE:20271111
@@ -747,6 +886,26 @@ DESCRIPTION:Music festival at multiple concert venues across Reykjavík.
 LOCATION:Reykjavík
 TRANSP:TRANSPARENT
 URL:https://icelandairwaves.is/
+END:VEVENT
+BEGIN:VEVENT
+UID:skattur-gjalddagi-einstaklingar-2027-7-en@island-dagatal
+DTSTAMP:20261226T091907Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Income tax balance due (7/7) – individuals
+DESCRIPTION:Scheduled due date 7 of up to seven installments for the 2027 a
+ ssessment of 2026 income. Applies only if an amount is due on the assessme
+ nt\; there may be fewer installments or a separate payment plan. Collectio
+ n may be through payroll or an online banking claim. Check your individual
+  due dates\, final payment deadlines and balance through Iceland Revenue a
+ nd Customs or Ísland.is.\nSources: https://www.skatturinn.is/einstaklinga
+ r/framtal-og-alagning/alagningarsedill-og-forsendur/2027/\nhttps://www.ska
+ tturinn.is/innheimta/skattar-og-gjold/allir-skattar-og-gjold/
+URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
+ edill-og-forsendur/2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:Þorláksmessa-2027-en@island-dagatal
