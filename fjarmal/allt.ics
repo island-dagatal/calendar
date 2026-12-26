@@ -3003,6 +3003,54 @@ TRANSP:TRANSPARENT
 LOCATION:Reykjavík
 END:VEVENT
 BEGIN:VEVENT
+UID:skattur-inneign-einstaklingar-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T091907Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Skatturinn – Útborgun skattinneigna
+DESCRIPTION:Inneignir vegna álagningar 2027 á tekjur ársins 2026 eru gre
+ iddar 1. júní eftir skuldajöfnuð\, ef inneign stendur eftir. Greiðsla
+  fer inn á skráðan bankareikning. Niðurstaða og greiðslustaða koma 
+ fram á álagningarseðli\; barnabætur fylgja sérreglum.\nHeimildir: htt
+ ps://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningarsedill-
+ og-forsendur/2027/\nhttps://www.skatturinn.is/einstaklingar/framtal-og-ala
+ gning/nidurstodur-alagningar\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nSkattinneign myndast þega
+ r of mikið hefur verið greitt miðað við endanlega álagningu. Útborg
+ un er ekki sjálfkrafa tryggð ef skuldajöfnuður á við.
+URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
+ edill-og-forsendur/2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skattur-gjalddagi-einstaklingar-2027-1@fjarmal.island-dagatal
+DTSTAMP:20261226T091907Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Skatturinn – Gjalddagi skattaskuldar (1/7)
+DESCRIPTION:Gjalddagi 1 af allt að sjö samkvæmt greiðsluskiptingu álag
+ ningar 2027 vegna tekna 2026. Aðeins ef greiðsla er til innheimtu samkv
+ æmt álagningarseðli\; fjöldi greiðslna getur verið færri eða önnu
+ r greiðsluáætlun átt við. Innheimta getur farið fram hjá launagrei
+ ðanda eða með kröfu í heimabanka. Athugið eigin gjalddaga\, eindaga 
+ og greiðslustöðu á þjónustuvef Skattsins eða Ísland.is. Hægt er a
+ ð óska eftir fullu uppgjöri 1. júní við framtalsskil.\nHeimildir: ht
+ tps://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningarsedill
+ -og-forsendur/2027/\nhttps://www.skatturinn.is/innheimta/skattar-og-gjold/
+ allir-skattar-og-gjold/\n\n───────────────
+ ─\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er dagurinn þegar 
+ tiltekin greiðsla fellur í gjalddaga. Hann er ekki sami dagur og skilafr
+ estur skattframtals og er ekki staðfesting á því að einstaklingur sku
+ ldi skatt.
+URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
+ edill-og-forsendur/2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:nordicsif-2027@fjarmal.island-dagatal
 DTSTAMP:20261226T075528Z
 SEQUENCE:2
@@ -3292,6 +3340,31 @@ DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   innflutnings myndar vöruskiptajöfnuð\; þjónustuviðskipti eru ekki m
  eðtalin í þessum mælikvarða.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skattur-gjalddagi-einstaklingar-2027-2@fjarmal.island-dagatal
+DTSTAMP:20261226T091907Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Skatturinn – Gjalddagi skattaskuldar (2/7)
+DESCRIPTION:Gjalddagi 2 af allt að sjö samkvæmt greiðsluskiptingu álag
+ ningar 2027 vegna tekna 2026. Aðeins ef greiðsla er til innheimtu samkv
+ æmt álagningarseðli\; fjöldi greiðslna getur verið færri eða önnu
+ r greiðsluáætlun átt við. Innheimta getur farið fram hjá launagrei
+ ðanda eða með kröfu í heimabanka. Athugið eigin gjalddaga\, eindaga 
+ og greiðslustöðu á þjónustuvef Skattsins eða Ísland.is.\nHeimildir
+ : https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningarse
+ dill-og-forsendur/2027/\nhttps://www.skatturinn.is/innheimta/skattar-og-gj
+ old/allir-skattar-og-gjold/\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er dagurinn þeg
+ ar tiltekin greiðsla fellur í gjalddaga. Hann er ekki sami dagur og skil
+ afrestur skattframtals og er ekki staðfesting á því að einstaklingur 
+ skuldi skatt.
+URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
+ edill-og-forsendur/2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3633,6 +3706,31 @@ DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  tvikum spurningum. Þar má fá nánara samhengi við birt fjárhagsuppgj
  ör.
 URL:https://www.islandsbanki.is/en/article/financial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skattur-gjalddagi-einstaklingar-2027-3@fjarmal.island-dagatal
+DTSTAMP:20261226T091907Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Skatturinn – Gjalddagi skattaskuldar (3/7)
+DESCRIPTION:Gjalddagi 3 af allt að sjö samkvæmt greiðsluskiptingu álag
+ ningar 2027 vegna tekna 2026. Aðeins ef greiðsla er til innheimtu samkv
+ æmt álagningarseðli\; fjöldi greiðslna getur verið færri eða önnu
+ r greiðsluáætlun átt við. Innheimta getur farið fram hjá launagrei
+ ðanda eða með kröfu í heimabanka. Athugið eigin gjalddaga\, eindaga 
+ og greiðslustöðu á þjónustuvef Skattsins eða Ísland.is.\nHeimildir
+ : https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningarse
+ dill-og-forsendur/2027/\nhttps://www.skatturinn.is/innheimta/skattar-og-gj
+ old/allir-skattar-og-gjold/\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er dagurinn þeg
+ ar tiltekin greiðsla fellur í gjalddaga. Hann er ekki sami dagur og skil
+ afrestur skattframtals og er ekki staðfesting á því að einstaklingur 
+ skuldi skatt.
+URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
+ edill-og-forsendur/2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4163,6 +4261,31 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:skattur-gjalddagi-einstaklingar-2027-4@fjarmal.island-dagatal
+DTSTAMP:20261226T091907Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Skatturinn – Gjalddagi skattaskuldar (4/7)
+DESCRIPTION:Gjalddagi 4 af allt að sjö samkvæmt greiðsluskiptingu álag
+ ningar 2027 vegna tekna 2026. Aðeins ef greiðsla er til innheimtu samkv
+ æmt álagningarseðli\; fjöldi greiðslna getur verið færri eða önnu
+ r greiðsluáætlun átt við. Innheimta getur farið fram hjá launagrei
+ ðanda eða með kröfu í heimabanka. Athugið eigin gjalddaga\, eindaga 
+ og greiðslustöðu á þjónustuvef Skattsins eða Ísland.is.\nHeimildir
+ : https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningarse
+ dill-og-forsendur/2027/\nhttps://www.skatturinn.is/innheimta/skattar-og-gj
+ old/allir-skattar-og-gjold/\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er dagurinn þeg
+ ar tiltekin greiðsla fellur í gjalddaga. Hann er ekki sami dagur og skil
+ afrestur skattframtals og er ekki staðfesting á því að einstaklingur 
+ skuldi skatt.
+URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
+ edill-og-forsendur/2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gdm-bond-1-2027-09@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -4460,6 +4583,31 @@ DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   innflutnings myndar vöruskiptajöfnuð\; þjónustuviðskipti eru ekki m
  eðtalin í þessum mælikvarða.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skattur-gjalddagi-einstaklingar-2027-5@fjarmal.island-dagatal
+DTSTAMP:20261226T091907Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Skatturinn – Gjalddagi skattaskuldar (5/7)
+DESCRIPTION:Gjalddagi 5 af allt að sjö samkvæmt greiðsluskiptingu álag
+ ningar 2027 vegna tekna 2026. Aðeins ef greiðsla er til innheimtu samkv
+ æmt álagningarseðli\; fjöldi greiðslna getur verið færri eða önnu
+ r greiðsluáætlun átt við. Innheimta getur farið fram hjá launagrei
+ ðanda eða með kröfu í heimabanka. Athugið eigin gjalddaga\, eindaga 
+ og greiðslustöðu á þjónustuvef Skattsins eða Ísland.is.\nHeimildir
+ : https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningarse
+ dill-og-forsendur/2027/\nhttps://www.skatturinn.is/innheimta/skattar-og-gj
+ old/allir-skattar-og-gjold/\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er dagurinn þeg
+ ar tiltekin greiðsla fellur í gjalddaga. Hann er ekki sami dagur og skil
+ afrestur skattframtals og er ekki staðfesting á því að einstaklingur 
+ skuldi skatt.
+URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
+ edill-og-forsendur/2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4857,6 +5005,31 @@ DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  agnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.reitir.is/fjarfestar/fjarfestafrettir/2026/12/16/3422815/re
  itir-fj%C3%A1rhagsdagatal-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skattur-gjalddagi-einstaklingar-2027-6@fjarmal.island-dagatal
+DTSTAMP:20261226T091907Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Skatturinn – Gjalddagi skattaskuldar (6/7)
+DESCRIPTION:Gjalddagi 6 af allt að sjö samkvæmt greiðsluskiptingu álag
+ ningar 2027 vegna tekna 2026. Aðeins ef greiðsla er til innheimtu samkv
+ æmt álagningarseðli\; fjöldi greiðslna getur verið færri eða önnu
+ r greiðsluáætlun átt við. Innheimta getur farið fram hjá launagrei
+ ðanda eða með kröfu í heimabanka. Athugið eigin gjalddaga\, eindaga 
+ og greiðslustöðu á þjónustuvef Skattsins eða Ísland.is.\nHeimildir
+ : https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningarse
+ dill-og-forsendur/2027/\nhttps://www.skatturinn.is/innheimta/skattar-og-gj
+ old/allir-skattar-og-gjold/\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er dagurinn þeg
+ ar tiltekin greiðsla fellur í gjalddaga. Hann er ekki sami dagur og skil
+ afrestur skattframtals og er ekki staðfesting á því að einstaklingur 
+ skuldi skatt.
+URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
+ edill-og-forsendur/2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -5310,6 +5483,31 @@ DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   innflutnings myndar vöruskiptajöfnuð\; þjónustuviðskipti eru ekki m
  eðtalin í þessum mælikvarða.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skattur-gjalddagi-einstaklingar-2027-7@fjarmal.island-dagatal
+DTSTAMP:20261226T091907Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Skatturinn – Gjalddagi skattaskuldar (7/7)
+DESCRIPTION:Gjalddagi 7 af allt að sjö samkvæmt greiðsluskiptingu álag
+ ningar 2027 vegna tekna 2026. Aðeins ef greiðsla er til innheimtu samkv
+ æmt álagningarseðli\; fjöldi greiðslna getur verið færri eða önnu
+ r greiðsluáætlun átt við. Innheimta getur farið fram hjá launagrei
+ ðanda eða með kröfu í heimabanka. Athugið eigin gjalddaga\, eindaga 
+ og greiðslustöðu á þjónustuvef Skattsins eða Ísland.is.\nHeimildir
+ : https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningarse
+ dill-og-forsendur/2027/\nhttps://www.skatturinn.is/innheimta/skattar-og-gj
+ old/allir-skattar-og-gjold/\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er dagurinn þeg
+ ar tiltekin greiðsla fellur í gjalddaga. Hann er ekki sami dagur og skil
+ afrestur skattframtals og er ekki staðfesting á því að einstaklingur 
+ skuldi skatt.
+URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
+ edill-og-forsendur/2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
