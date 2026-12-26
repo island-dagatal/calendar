@@ -7,6 +7,206 @@ X-WR-CALNAME:Fjármálaviðburðir
 X-WR-TIMEZONE:Atlantic/Reykjavik
 X-APPLE-CALENDAR-COLOR:#D35B63
 BEGIN:VEVENT
+UID:festa-janradstefna-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T081824Z
+SEQUENCE:0
+DTSTART:20270128T123000Z
+DTEND:20270128T160000Z
+SUMMARY:Janúarráðstefna Festu – Veröld sem verður
+DESCRIPTION:Ráðstefna Festu í Silfurbergi um sjálfbærni\, breytilegt r
+ ekstrarumhverfi og framtíð fyrirtækja. Dagskrá á íslensku og hluti e
+ rinda á ensku. Miðasala hjá skipuleggjanda.\nHeimildir: https://www.sja
+ lfbaer.is/vidburdir/JANFEST2027\nhttps://www.harpa.is/eftirlitsmyndavelar\
+ n\n────────────────\nÚTSKÝRING – Hvað
+  þýðir þetta?\nSjálfbærni í rekstri snýr meðal annars að nýting
+ u auðlinda\, áhættustýringu og langtímaáhrifum fyrirtækja.
+URL:https://www.sjalfbaer.is/vidburdir/JANFEST2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+END:VEVENT
+BEGIN:VEVENT
+UID:utmessan-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T081824Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270207
+SUMMARY:UTmessan 2027
+DESCRIPTION:Ráðstefna og sýning Ský. 5. febrúar kl. 08:30–18:30 fyri
+ r skráða fagaðila\; 6. febrúar kl. 11:00–16:00 opin sýning.\nHeimil
+ dir: https://utmessan.is/english\nhttps://www.harpa.is/eftirlitsmyndavelar
+ \n\n────────────────\nÚTSKÝRING – Hva
+ ð þýðir þetta?\nUTmessan fjallar um upplýsingatækni og áhrif henna
+ r á atvinnulíf\, samfélag og framleiðni.
+URL:https://utmessan.is/english
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+END:VEVENT
+BEGIN:VEVENT
+UID:menntadagur-atvinnulifsins-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T081824Z
+SEQUENCE:0
+DTSTART:20270210T130000Z
+DTEND:20270210T160000Z
+SUMMARY:Menntadagur atvinnulífsins 2027 (óstaðfest dagsetning)
+DESCRIPTION:Samtök iðnaðarins auglýsa 10. febrúar kl. 13–16 á viðb
+ urðasíðu og staðfesta dagsetninguna í frétt. SVÞ tilgreina hins veg
+ ar 11. febrúar. Dagsetning og tími eru því óstaðfest þar til samræ
+ md tilkynning birtist. Menntaverðlaun atvinnulífsins verða afhent á vi
+ ðburðinum.\nHeimildir: https://www.si.is/midlun/menntadagur-atvinnulifsi
+ ns-2027\nhttps://www.si.is/midlun/opnad-fyrir-tilnefningar-fyrir-menntaver
+ dlaun-atvinnulifsins\nhttps://svth.is/menntaverdlaun-atvinnulifsins-2027/\
+ nhttps://www.hilton.com/en/hotels/kefhfhi-hilton-reykjavik/hotel-info/\n\n
+ ────────────────\nÚTSKÝRING – Hvað þ
+ ýðir þetta?\nMenntadagurinn fjallar um hvernig þekking og færni starf
+ sfólks styðja við framleiðni og samkeppnishæfni fyrirtækja.
+URL:https://www.si.is/midlun/menntadagur-atvinnulifsins-2027
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Hilton Reykjavík Nordica\, Suðurlandsbraut 2\, 108 Reykjavík\, 
+ Ísland
+END:VEVENT
+BEGIN:VEVENT
+UID:vidskiptathing-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T081824Z
+SEQUENCE:0
+DTSTART:20270211T130000Z
+DTEND:20270211T170000Z
+SUMMARY:Viðskiptaþing Viðskiptaráðs Íslands 2027
+DESCRIPTION:Viðskiptaráð Íslands hefur auglýst dagsetningu og tíma. S
+ taðsetning og dagskrá verða bætt við þegar staðfestar upplýsingar 
+ liggja fyrir.\nHeimild: https://vi.is/vidburdir/vidskiptathing-2027\n\n─
+ ───────────────\nÚTSKÝRING – Hvað þý
+ ðir þetta?\nViðskiptaþing er vettvangur umræðu um íslenskt viðskip
+ talíf\, efnahag\, samkeppnishæfni og framtíðarhorfur.
+URL:https://vi.is/vidburdir/vidskiptathing-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:idnthing-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T081824Z
+SEQUENCE:0
+DTSTART:20270304T150000Z
+DTEND:20270304T170000Z
+SUMMARY:Iðnþing Samtaka iðnaðarins 2027
+DESCRIPTION:Aðaldagskrá í Silfurbergi kl. 15–17. Móttaka í Norðurlj
+ ósum kl. 17–19. Skráning hjá Samtökum iðnaðarins\; nánari dagskr
+ á síðar.\nHeimildir: https://www.si.is/midlun/idnthing2027\nhttps://www
+ .harpa.is/eftirlitsmyndavelar\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nIðnþing er vettvangur
+  umræðu um stöðu iðnaðar\, fjárfestingu\, framleiðni og starfsskil
+ yrði fyrirtækja.
+URL:https://www.si.is/midlun/idnthing2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+END:VEVENT
+BEGIN:VEVENT
+UID:uppbrot-svth-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T081824Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:UPPBROT SVÞ – Ráðstefna verslunar og þjónustu
+DESCRIPTION:SVÞ hefur auglýst UPPBROT 11. mars í Smárabíói á opinber
+ um LinkedIn-reikningi samtakanna. Áhersla á gervigreind\, starfsfólk\, 
+ færni\, þjónustu og rekstur. Tími og skráning ekki staðfest.\nHeimil
+ dir: https://is.linkedin.com/company/svth\nhttps://svth.is/opid-fyrir-tiln
+ efningar-fyrir-uppbrot-svth-2027/\nhttps://convention.smarabio.is/\n\n─
+ ───────────────\nÚTSKÝRING – Hvað þý
+ ðir þetta?\nRáðstefnan varðar breytingar í verslun og þjónustu\, 
+ þar á meðal rekstrarhagkvæmni\, tækninýjungar og hæfni starfsfólks
+ .
+URL:https://is.linkedin.com/company/svth
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Smárabíó\, Hagasmári 1\, 201 Kópavogur\, Ísland
+END:VEVENT
+BEGIN:VEVENT
+UID:fka-synileikadagur-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T081824Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Sýnileikadagur FKA 2027
+DESCRIPTION:Félag kvenna í atvinnulífinu hefur tilkynnt dagsetningu og s
+ taðsetningu. Fjallað er um sýnileika kvenna í atvinnulífi\, reynslu o
+ g tengslanet. Tími og þátttökuskilyrði óbirt.\nHeimildir: https://ww
+ w.fka.is/news/viltu-sitja-i-synileikanefnd-fka-fyrir-arid-2027\nhttps://ww
+ w.arionbanki.is/bankinn/thjonusta/utibu-og-hradbankar/borgartun-19\n\n─
+ ───────────────\nÚTSKÝRING – Hvað þý
+ ðir þetta?\nViðburður um þátttöku og forystu kvenna í viðskiptal
+ ífi og atvinnulífi.
+URL:https://www.fka.is/news/viltu-sitja-i-synileikanefnd-fka-fyrir-arid-202
+ 7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Arion banki\, Borgartún 19\, 105 Reykjavík\, Ísland
+END:VEVENT
+BEGIN:VEVENT
+UID:bunadarthing-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T081824Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Búnaðarþing Bændasamtaka Íslands 2027
+DESCRIPTION:Þing Bændasamtaka Íslands 16.–18. mars. Þingsetning 16. m
+ ars kl. 11. Frekari fundargögn og upplýsingar birtast hjá skipuleggjand
+ a\; aðgangur almennings ekki staðfestur.\nHeimildir: https://www.bondi.i
+ s/um-bi/bunadarthing/bunadarthing-2027\nhttps://www.islandshotel.is/hotels
+ -in-iceland/hotel-reykjavik-askja\n\n────────────
+ ────\nÚTSKÝRING – Hvað þýðir þetta?\nBúnaðarþing fjall
+ ar um málefni landbúnaðar og getur varðað rekstrarskilyrði\, innlend
+ a matvælaframleiðslu og stefnumótun greinarinnar.
+URL:https://www.bondi.is/um-bi/bunadarthing/bunadarthing-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Hótel Reykjavík Askja\, Nauthólsvegur 52\, 102 Reykjavík\, Ís
+ land
+END:VEVENT
+BEGIN:VEVENT
+UID:iceland-innovation-week-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T081824Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270430
+SUMMARY:Iceland Innovation Week – Nýsköpunarvika
+DESCRIPTION:Hliðarviðburðir 26.–29. apríl\; aðaldagskrá 28.–29. a
+ príl í Austurbæjarbíói\, Snorrabraut 37\, 105 Reykjavík. Miðar og 
+ þátttökuskilyrði hjá skipuleggjanda.\nHeimildir: https://www.innovati
+ onweek.is/faq\nhttps://www.innovationweek.is/venue\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nN
+ ýsköpunarvika tengir frumkvöðla\, fyrirtæki\, fjárfesta og aðra þ
+ átttakendur um tækni\, nýsköpun og fjármögnun.
+URL:https://www.innovationweek.is/faq
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Reykjavík\, Ísland
+END:VEVENT
+BEGIN:VEVENT
+UID:igc-geothermal-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T081824Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:Iceland Geothermal Conference – Jarðhitaráðstefna
+DESCRIPTION:Sjötta IGC-ráðstefnan á vegum Orkuklasans 25.–27. maí. F
+ jallað um jarðvarma\, fjármögnun\, nýsköpun og alþjóðlegar orkuú
+ rlausnir. Skráning og dagskrá hjá skipuleggjanda.\nHeimildir: https://w
+ ww.energycluster.is/islenska/starfsemi/verkefni/igc-iceland-geothermal-con
+ ference/\nhttps://igc.is/\nhttps://www.harpa.is/eftirlitsmyndavelar\n\n─
+ ───────────────\nÚTSKÝRING – Hvað þý
+ ðir þetta?\nJarðhiti er mikilvæg auðlind fyrir íslenskt atvinnulíf\
+ , orkuöflun og fjárfestingu í innviðum.
+URL:https://www.energycluster.is/islenska/starfsemi/verkefni/igc-iceland-ge
+ othermal-conference/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+END:VEVENT
+BEGIN:VEVENT
 UID:nordic-private-markets-2027@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -44,5 +244,65 @@ URL:https://www.icelandsif.is/vidburdir/nordicsif-2027-event-form/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 LOCATION:Gróska\, Bjargargata 1\, 102 Reykjavík\, Ísland
+END:VEVENT
+BEGIN:VEVENT
+UID:idnadarsyningin-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T081824Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270919
+SUMMARY:Iðnaðarsýningin 2027
+DESCRIPTION:Ritsýn hefur auglýst iðnaðarsýningu 16.–18. september um
+  mannvirki\, orku\, innviði\, framleiðslu og grænar lausnir. Opnunartí
+ mar og aðgangsskilyrði þegar birtar upplýsingar liggja fyrir.\nHeimild
+ ir: https://ritsyn.is/opnunarhof/\nhttps://fundur.reykjavik.is/sites/defau
+ lt/files/agenda-items/Svar%20vi%C3%B0%20fyrirspurn%20Sj%C3%A1lfst%C3%A6%C3
+ %B0isflokksins%20fasteignasafn%20Reykjav%C3%ADkurborgar_0.pdf\n\n───
+ ─────────────\nÚTSKÝRING – Hvað þýðir þ
+ etta?\nViðskiptasýning þar sem iðnfyrirtæki og birgjar kynna lausnir 
+ og skapa viðskiptatengsl.
+URL:https://ritsyn.is/opnunarhof/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Laugardalshöll\, Engjavegur 8\, Reykjavík\, Ísland
+END:VEVENT
+BEGIN:VEVENT
+UID:icefish-2028@fjarmal.island-dagatal
+DTSTAMP:20261226T081824Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280912
+DTEND;VALUE=DATE:20280915
+SUMMARY:IceFish – Íslenska sjávarútvegs- og fiskeldissýningin 2028
+DESCRIPTION:Alþjóðleg fagsýning og ráðstefna í sjávarútvegi\, fisk
+ eldi og vinnslu 12.–14. september. Nánari upplýsingar og skráning hj
+ á skipuleggjanda.\nHeimildir: https://icefish.is/marketplace/exhibitors\n
+ https://icefish.is/?openLoginPopup=true\n\n──────────
+ ──────\nÚTSKÝRING – Hvað þýðir þetta?\nSýningin teng
+ ir fyrirtæki og birgja í sjávarútvegi og fiskeldi við nýja tækni\, 
+ fjárfestingar og viðskiptatækifæri.
+URL:https://icefish.is/marketplace/exhibitors
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Smárinn/Fífan\, Dalsmári 5\, 201 Kópavogur\, Ísland
+END:VEVENT
+BEGIN:VEVENT
+UID:sjavarutvegur-expo-2028@fjarmal.island-dagatal
+DTSTAMP:20261226T081824Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280920
+DTEND;VALUE=DATE:20280923
+SUMMARY:Sjávarútvegur 2028 – Iceland Fishing Expo
+DESCRIPTION:Sjávarútvegssýning Ritsýnar 20.–22. september í Laugarda
+ lshöll. Innlend og erlend fyrirtæki koma saman\; opnunartímar og aðgan
+ gur óbirt.\nHeimildir: https://ritsyn.is/opnunarhof/\nhttps://fundur.reyk
+ javik.is/sites/default/files/agenda-items/Svar%20vi%C3%B0%20fyrirspurn%20S
+ j%C3%A1lfst%C3%A6%C3%B0isflokksins%20fasteignasafn%20Reykjav%C3%ADkurborga
+ r_0.pdf\n\n────────────────\nÚTSKÝRING 
+ – Hvað þýðir þetta?\nSýningin kynnir búnað\, tækni og þjónust
+ u fyrir sjávarútveg\, fiskvinnslu og tengdar greinar.
+URL:https://ritsyn.is/opnunarhof/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Laugardalshöll\, Engjavegur 8\, Reykjavík\, Ísland
 END:VEVENT
 END:VCALENDAR
