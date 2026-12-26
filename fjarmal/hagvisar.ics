@@ -211,6 +211,25 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:skattur-framtal-einstaklingar-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T091318Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Skatturinn – Skilafrestur skattframtals einstaklinga
+DESCRIPTION:Almennur skilafrestur skattframtals einstaklinga vegna tekjuár
+ sins 2026 er 15. mars 2027. Skila skal rafrænt á skattur.is. Þetta á e
+ innig við um einstaklinga í eigin atvinnurekstri\, með viðeigandi reks
+ trargögnum.\nHeimild: https://island.is/stjornartidindi/nr/63807f97-f096-
+ 4518-9ed5-17b7aeae6336\n\n────────────────
+ \nÚTSKÝRING – Hvað þýðir þetta?\nSkattframtal er árleg greinarge
+ rð um tekjur\, eignir og skuldir. Skilafrestur er ekki gjalddagi skatts.
+URL:https://island.is/stjornartidindi/nr/63807f97-f096-4518-9ed5-17b7aeae63
+ 36
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hag-government-2026-est@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -394,6 +413,25 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:skattur-alagning-einstaklingar-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T091318Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Skatturinn – Álagning einstaklinga birt
+DESCRIPTION:Niðurstöður álagningar vegna tekjuársins 2026 verða aðge
+ ngilegar á þjónustuvef Skattsins frá 20. maí 2027.\nHeimild: https://
+ www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningarsedill-og-fo
+ rsendur/2027/\n\n────────────────\nÚTSKÝ
+ RING – Hvað þýðir þetta?\nÁlagning er endanlegt uppgjör opinberra
+  gjalda samkvæmt framtali. Þar kemur fram hvort inneign eða skuld mynda
+ st.
+URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
+ edill-og-forsendur/2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hag-wages-2027-04@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -474,6 +512,25 @@ DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   innflutnings myndar vöruskiptajöfnuð\; þjónustuviðskipti eru ekki m
  eðtalin í þessum mælikvarða.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skattur-framtal-logadilar-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T091318Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Skatturinn – Skilafrestur skattframtals lögaðila
+DESCRIPTION:Almennur skilafrestur vegna tekjuársins 2026 fyrir stærri lö
+ gaðila og minni lögaðila sem ekki eru á skilalista fagaðila. Sérregl
+ ur gilda um önnur reikningsár.\nHeimild: https://island.is/stjornartidin
+ di/nr/63807f97-f096-4518-9ed5-17b7aeae6336\n\n─────────
+ ───────\nÚTSKÝRING – Hvað þýðir þetta?\nSkattframta
+ l lögaðila er skýrsla um rekstur\, tekjur\, eignir og skuldir félagsin
+ s. Fresturinn er ekki almennur frestur einstaklinga.
+URL:https://island.is/stjornartidindi/nr/63807f97-f096-4518-9ed5-17b7aeae63
+ 36
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -792,6 +849,27 @@ DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
  álum hins opinbera\, meðal annars tekjum\, útgjöldum og afkomu. Þær 
  nýtast til að meta ríkisfjármál og fjármál sveitarfélaga í heild.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skattur-framtal-logadilar-fagadilar-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T091318Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:Skatturinn – Lokafrestur fagaðila vegna minni lögaðila
+DESCRIPTION:Framlengdur skilafrestur til 20. september 2027 á aðeins við
+  um minni lögaðila á skilalista fagaðila sem uppfylla skilmála Skatts
+ ins. Skráningu á skilalista skal ljúka fyrir 1. apríl 2027.\nHeimild: 
+ https://island.is/stjornartidindi/nr/63807f97-f096-4518-9ed5-17b7aeae6336\
+ nhttps://urlausnir.is/pdf_saekja.php?pdf_skjal=511693&pdf_tegund=vefutg#pa
+ ge=1\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nÞetta er skilyrt heimild fagaðila til síðari f
+ ramtalsskila fyrir tiltekna lögaðila\, ekki almennur skilafrestur einsta
+ klinga eða fyrirtækja.
+URL:https://island.is/stjornartidindi/nr/63807f97-f096-4518-9ed5-17b7aeae63
+ 36
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
