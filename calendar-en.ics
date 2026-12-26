@@ -487,6 +487,23 @@ TRANSP:TRANSPARENT
 URL:https://reykjavik.is/hatidir-og-tyllidagar
 END:VEVENT
 BEGIN:VEVENT
+UID:skattur-framtal-einstaklingar-2027-en@island-dagatal
+DTSTAMP:20261226T091318Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Tax return filing deadline – individuals
+DESCRIPTION:The general filing deadline for individual income tax returns f
+ or the 2026 income year is 15 March 2027. File electronically at skattur.i
+ s. This also applies to self-employed individuals\, with the applicable bu
+ siness records.\nSource: https://island.is/stjornartidindi/nr/63807f97-f09
+ 6-4518-9ed5-17b7aeae6336
+URL:https://island.is/stjornartidindi/nr/63807f97-f096-4518-9ed5-17b7aeae63
+ 36
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:Skírdagur-2027-en@island-dagatal
 DTSTAMP:20260711T013613Z
 DTSTART;VALUE=DATE:20270325
@@ -586,6 +603,22 @@ DTEND;VALUE=DATE:20270518
 SUMMARY:Whit Monday
 DESCRIPTION:Public holiday in Iceland.
 LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skattur-alagning-einstaklingar-2027-en@island-dagatal
+DTSTAMP:20261226T091318Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Individual tax assessment results published
+DESCRIPTION:Individual tax assessment results for the 2026 income year beco
+ me available on the Iceland Revenue and Customs online service from 20 May
+  2027.\nSource: https://www.skatturinn.is/einstaklingar/framtal-og-alagnin
+ g/alagningarsedill-og-forsendur/2027/
+URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
+ edill-og-forsendur/2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

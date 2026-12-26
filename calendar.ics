@@ -486,6 +486,23 @@ TRANSP:TRANSPARENT
 URL:https://reykjavik.is/hatidir-og-tyllidagar
 END:VEVENT
 BEGIN:VEVENT
+UID:skattur-framtal-einstaklingar-2027@island-dagatal
+DTSTAMP:20261226T091318Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Skatturinn – Skilafrestur skattframtals einstaklinga
+DESCRIPTION:Almennur skilafrestur skattframtals einstaklinga vegna tekjuár
+ sins 2026 er 15. mars 2027. Skila skal rafrænt á skattur.is. Þetta á e
+ innig við um einstaklinga í eigin atvinnurekstri\, með viðeigandi reks
+ trargögnum.\nHeimild: https://island.is/stjornartidindi/nr/63807f97-f096-
+ 4518-9ed5-17b7aeae6336
+URL:https://island.is/stjornartidindi/nr/63807f97-f096-4518-9ed5-17b7aeae63
+ 36
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:Skírdagur-2027@island-dagatal
 DTSTAMP:20260711T013613Z
 DTSTART;VALUE=DATE:20270325
@@ -585,6 +602,22 @@ DTEND;VALUE=DATE:20270518
 SUMMARY:Annar í hvítasunnu
 DESCRIPTION:Almennur frídagur á Íslandi.
 LOCATION:Ísland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skattur-alagning-einstaklingar-2027@island-dagatal
+DTSTAMP:20261226T091318Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Skatturinn – Álagning einstaklinga birt
+DESCRIPTION:Niðurstöður álagningar vegna tekjuársins 2026 verða aðge
+ ngilegar á þjónustuvef Skattsins frá 20. maí 2027.\nHeimild: https://
+ www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningarsedill-og-fo
+ rsendur/2027/
+URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
+ edill-og-forsendur/2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
