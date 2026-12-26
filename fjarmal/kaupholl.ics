@@ -1,0 +1,1115 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Island Dagatal//Fjarmaladagatal Islands//IS
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kauphöll og hlutabréf
+X-WR-TIMEZONE:Atlantic/Reykjavik
+X-APPLE-CALENDAR-COLOR:#249467
+BEGIN:VEVENT
+UID:haga-q3-2026-27@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Hagar – Uppgjör (3. ársfj. 2026/27)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eim-fy2026-management@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Eimskip – Afkomutilkynning (Árið 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:festi-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Festi – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iceair-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Icelandair – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kald-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Kaldalón – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eik-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Eik – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sjova-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Sjóvá – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skel-h2-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Skel – Uppgjör (2. árshelmingur 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heimar-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Heimar – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:reitir-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Reitir – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asar-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Ásar – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skagi-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Skagi – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:syn-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Sýn – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blue-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Bláa Lónið – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:icesea-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Iceland Seafood – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brim-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Brim – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eim-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Eimskip – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nova-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Nova – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ocs-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Oculis – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hamp-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Hampiðjan – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:svn-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Síldarvinnslan – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alvo-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Alvotech – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amrq-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Amaroq – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bera-q4-2026-27@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Bera – Uppgjör (4. ársfj. 2026/27)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:haga-q4-2026-27-management@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Hagar – Afkomutilkynning (4. ársfj. 2026/27)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asar-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Ásar – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blue-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Bláa Lónið – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:festi-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Festi – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:haga-q4-2026-27@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Hagar – Uppgjör (4. ársfj. 2026/27)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iceair-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Icelandair – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sjova-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Sjóvá – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eik-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Eik – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:reitir-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Reitir – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eim-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Eimskip – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alvo-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Alvotech – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ocs-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Oculis – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kald-q1-2027-trading@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Kaldalón – Rekstraruppfærsla (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amrq-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Amaroq – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heimar-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Heimar – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:syn-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Sýn – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:icesea-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Iceland Seafood – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brim-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Brim – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hamp-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Hampiðjan – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:svn-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Síldarvinnslan – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sjova-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Sjóvá – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iceair-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Icelandair – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:festi-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:Festi – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blue-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Bláa Lónið – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ocs-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Oculis – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amrq-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Amaroq – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eik-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Eik – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alvo-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:Alvotech – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asar-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:Ásar – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heimar-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:Heimar – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:reitir-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+SUMMARY:Reitir – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eim-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:Eimskip – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kald-h1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:Kaldalón – Uppgjör (1. árshelmingur 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:syn-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Sýn – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brim-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Brim – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:icesea-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Iceland Seafood – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:svn-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Síldarvinnslan – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hamp-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Hampiðjan – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sjova-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:Sjóvá – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asar-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:Ásar – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blue-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Bláa Lónið – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:festi-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Festi – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iceair-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Icelandair – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:reitir-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Reitir – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eik-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:Eik – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ocs-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:Oculis – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heimar-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Heimar – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:syn-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Sýn – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kald-q3-2027-trading@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:Kaldalón – Rekstraruppfærsla (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eim-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:Eimskip – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alvo-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:Alvotech – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amrq-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Amaroq – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:icesea-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:Iceland Seafood – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brim-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:Brim – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hamp-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:Hampiðjan – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

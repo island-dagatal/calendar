@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Island Dagatal//Fjarmaladagatal Islands//IS
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fjármálaviðburðir
+X-WR-TIMEZONE:Atlantic/Reykjavik
+X-APPLE-CALENDAR-COLOR:#D35B63
+BEGIN:VEVENT
+UID:nordic-private-markets-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270603
+SUMMARY:Nordic Private Markets Meeting
+DESCRIPTION:Ráðstefna um fjárfestingar á einkamörkuðum\; skráning og
+  þátttökuskilyrði hjá skipuleggjanda.\nHeimild: https://www.carmocomp
+ anies.com/nordic-private-markets-meeting
+URL:https://www.carmocompanies.com/nordic-private-markets-meeting
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:nordicsif-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270603T093000Z
+DTEND:20270603T163000Z
+SUMMARY:NordicSIF 2027
+DESCRIPTION:Ráðstefna um ábyrgar fjárfestingar. Aðeins opin starfsfól
+ ki aðildarfélaga NordicSIF\; forskráning nauðsynleg.\nHeimild: https:/
+ /www.icelandsif.is/vidburdir/nordicsif-2027-event-form/
+URL:https://www.icelandsif.is/vidburdir/nordicsif-2027-event-form/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Gróska\, Reykjavík
+END:VEVENT
+END:VCALENDAR

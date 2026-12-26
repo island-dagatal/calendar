@@ -1,0 +1,525 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Island Dagatal//Fjarmaladagatal Islands//IS
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Skuldabréf og lífeyrissjóðir
+X-WR-TIMEZONE:Atlantic/Reykjavik
+X-APPLE-CALENDAR-COLOR:#27A1AE
+BEGIN:VEVENT
+UID:cbi-pensions-2026-11@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270108T090000Z
+SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða
+DESCRIPTION:Fyrirhuguð mánaðarleg birting tölfræði lífeyrissjóða.\
+ nHeimild: https://cb.is/statistics/monetary-statistics/
+URL:https://cb.is/statistics/monetary-statistics/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-1-2027-01@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bill-2027-01@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-2-2027-01@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-1-2027-02@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bill-2027-02@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-2-2027-02@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-1-2027-03@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bill-2027-03@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-2-2027-03@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-1-2027-04@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bill-2027-04@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-2-2027-04@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-1-2027-05@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bill-2027-05@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-2-2027-05@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-1-2027-06@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bill-2027-06@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-2-2027-06@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-1-2027-07@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-2-2027-07@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bill-2027-07@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-1-2027-08@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bill-2027-08@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-2-2027-08@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-1-2027-09@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bill-2027-09@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-2-2027-09@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-1-2027-10@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bill-2027-10@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-2-2027-10@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-1-2027-11@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bill-2027-11@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-2-2027-11@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-1-2027-12@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bill-2027-12@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-2-2027-12@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

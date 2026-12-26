@@ -1,0 +1,314 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Island Dagatal//Fjarmaladagatal Islands//IS
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bankar og Seðlabanki
+X-WR-TIMEZONE:Atlantic/Reykjavik
+X-APPLE-CALENDAR-COLOR:#3584DF
+BEGIN:VEVENT
+UID:cbi-mpc-2027-1@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270203T083000Z
+SUMMARY:Seðlabankinn – Stýrivaxtaákvörðun
+DESCRIPTION:Fyrirhuguð birting yfirlýsingar peningastefnunefndar. Dagsetn
+ ing getur breyst.\nHeimild: https://cb.is/news-and-publications/events/eve
+ nt/statement-of-the-monetary-policy-committee-2027-02-03
+URL:https://cb.is/news-and-publications/events/event/statement-of-the-monet
+ ary-policy-committee-2027-02-03
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isb-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Íslandsbanki – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:landsbankinn-fy2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Landsbankinn – Ársuppgjör 2026
+DESCRIPTION:Fyrirhuguð birting\; dagsetning getur breyst.\nHeimild: https:
+ //www.landsbankinn.is/en/the-bank/investor-relations
+URL:https://www.landsbankinn.is/en/the-bank/investor-relations
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arion-fy2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Arion banki – Ársuppgjör 2026
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
+ nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
+ ation/financial-calendar
+URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
+ inancial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kvika-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Kvika banki – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arion-fy2026-investor@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Arion banki – Fjárfestafundur vegna ársuppgjörs
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
+ nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
+ ation/financial-calendar
+URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
+ inancial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arion-annual-report-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Arion banki – Árs- og sjálfbærniskýrsla 2026
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
+ nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
+ ation/financial-calendar
+URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
+ inancial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arion-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Arion banki – Aðalfundur
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
+ nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
+ ation/financial-calendar
+URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
+ inancial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-mpc-2027-2@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270407T083000Z
+SUMMARY:Seðlabankinn – Stýrivaxtaákvörðun
+DESCRIPTION:Fyrirhuguð birting yfirlýsingar peningastefnunefndar. Dagsetn
+ ing getur breyst.\nHeimild: https://cb.is/news-and-publications/events/eve
+ nt/statement-of-the-monetary-policy-committee-2027-02-03
+URL:https://cb.is/news-and-publications/events/event/statement-of-the-monet
+ ary-policy-committee-2027-02-03
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isb-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Íslandsbanki – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arion-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Arion banki – Uppgjör 1. ársfjórðungs 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
+ nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
+ ation/financial-calendar
+URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
+ inancial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arion-q1-2027-investor@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Arion banki – Fjárfestafundur 1. ársfjórðungs
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
+ nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
+ ation/financial-calendar
+URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
+ inancial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-mpc-2027-3@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270520T083000Z
+SUMMARY:Seðlabankinn – Stýrivaxtaákvörðun
+DESCRIPTION:Fyrirhuguð birting yfirlýsingar peningastefnunefndar. Dagsetn
+ ing getur breyst.\nHeimild: https://cb.is/news-and-publications/events/eve
+ nt/statement-of-the-monetary-policy-committee-2027-02-03
+URL:https://cb.is/news-and-publications/events/event/statement-of-the-monet
+ ary-policy-committee-2027-02-03
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arion-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Arion banki – Uppgjör 2. ársfjórðungs 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
+ nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
+ ation/financial-calendar
+URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
+ inancial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isb-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Íslandsbanki – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arion-q2-2027-investor@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Arion banki – Fjárfestafundur 2. ársfjórðungs
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
+ nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
+ ation/financial-calendar
+URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
+ inancial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-mpc-2027-4@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:Seðlabankinn – Stýrivaxtaákvörðun
+DESCRIPTION:Fyrirhuguð birting yfirlýsingar peningastefnunefndar. Dagsetn
+ ing getur breyst.\nHeimild: https://cb.is/news-and-publications/events/eve
+ nt/statement-of-the-monetary-policy-committee-2027-02-03
+URL:https://cb.is/news-and-publications/events/event/statement-of-the-monet
+ ary-policy-committee-2027-02-03
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arion-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Arion banki – Uppgjör 3. ársfjórðungs 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
+ nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
+ ation/financial-calendar
+URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
+ inancial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arion-q3-2027-investor@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Arion banki – Fjárfestafundur 3. ársfjórðungs
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
+ nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
+ ation/financial-calendar
+URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
+ inancial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isb-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Íslandsbanki – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-mpc-2027-5@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:Seðlabankinn – Stýrivaxtaákvörðun
+DESCRIPTION:Fyrirhuguð birting yfirlýsingar peningastefnunefndar. Dagsetn
+ ing getur breyst.\nHeimild: https://cb.is/news-and-publications/events/eve
+ nt/statement-of-the-monetary-policy-committee-2027-02-03
+URL:https://cb.is/news-and-publications/events/event/statement-of-the-monet
+ ary-policy-committee-2027-02-03
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

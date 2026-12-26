@@ -1,0 +1,3453 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Island Dagatal//Fjarmaladagatal Islands//IS
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fjármáladagatal Íslands – Allt
+X-WR-TIMEZONE:Atlantic/Reykjavik
+X-APPLE-CALENDAR-COLOR:#3584DF
+BEGIN:VEVENT
+UID:cbi-pensions-2026-11@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270108T090000Z
+SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða
+DESCRIPTION:Fyrirhuguð mánaðarleg birting tölfræði lífeyrissjóða.\
+ nHeimild: https://cb.is/statistics/monetary-statistics/
+URL:https://cb.is/statistics/monetary-statistics/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-trade-2027-1@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270108T090000Z
+SUMMARY:Hagstofan – Vöruviðskipti – nóvember 2026 og bráðabirgðat
+ ölur desember 2026
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-1-2027-01@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:haga-q3-2026-27@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Hagar – Uppgjör (3. ársfj. 2026/27)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bill-2027-01@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-price-2027-01@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270119T110000Z
+SUMMARY:HMS – Vísitala íbúðaverðs
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-rent-2027-01@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270120T110000Z
+SUMMARY:HMS – Vísitala leiguverðs
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-report-2027-01@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:HMS – Mánaðarskýrsla húsnæðismarkaðar
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-build-2027-01@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270122T090000Z
+SUMMARY:Hagstofan – Vísitala byggingarkostnaðar – janúar 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-wages-2026-12@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270122T090000Z
+SUMMARY:Hagstofan – Launavísitala – desember 2026
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-2-2027-01@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-cpi-2027-01@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270128T090000Z
+SUMMARY:Hagstofan – Vísitala neysluverðs – janúar 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-labor-2026-12@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270129T090000Z
+SUMMARY:Hagstofan – Vinnumarkaður – desember 2026
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-trade-2027-2@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270129T090000Z
+SUMMARY:Hagstofan – Vöruviðskipti – desember 2026
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eim-fy2026-management@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Eimskip – Afkomutilkynning (Árið 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-mpc-2027-1@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270203T083000Z
+SUMMARY:Seðlabankinn – Stýrivaxtaákvörðun
+DESCRIPTION:Fyrirhuguð birting yfirlýsingar peningastefnunefndar. Dagsetn
+ ing getur breyst.\nHeimild: https://cb.is/news-and-publications/events/eve
+ nt/statement-of-the-monetary-policy-committee-2027-02-03
+URL:https://cb.is/news-and-publications/events/event/statement-of-the-monet
+ ary-policy-committee-2027-02-03
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:festi-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Festi – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iceair-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Icelandair – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isb-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Íslandsbanki – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:landsbankinn-fy2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Landsbankinn – Ársuppgjör 2026
+DESCRIPTION:Fyrirhuguð birting\; dagsetning getur breyst.\nHeimild: https:
+ //www.landsbankinn.is/en/the-bank/investor-relations
+URL:https://www.landsbankinn.is/en/the-bank/investor-relations
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-1-2027-02@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-trade-2027-3@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270208T090000Z
+SUMMARY:Hagstofan – Vöruviðskipti – janúar 2027 (bráðabirgðatölu
+ r)
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arion-fy2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Arion banki – Ársuppgjör 2026
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
+ nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
+ ation/financial-calendar
+URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
+ inancial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kald-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Kaldalón – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kvika-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Kvika banki – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arion-fy2026-investor@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Arion banki – Fjárfestafundur vegna ársuppgjörs
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
+ nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
+ ation/financial-calendar
+URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
+ inancial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eik-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Eik – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sjova-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Sjóvá – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skel-h2-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Skel – Uppgjör (2. árshelmingur 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heimar-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Heimar – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bill-2027-02@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:reitir-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Reitir – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-price-2027-02@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270216T110000Z
+SUMMARY:HMS – Vísitala íbúðaverðs
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asar-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Ásar – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-rent-2027-02@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270217T110000Z
+SUMMARY:HMS – Vísitala leiguverðs
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arion-annual-report-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Arion banki – Árs- og sjálfbærniskýrsla 2026
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
+ nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
+ ation/financial-calendar
+URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
+ inancial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skagi-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Skagi – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-report-2027-02@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:HMS – Mánaðarskýrsla húsnæðismarkaðar
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:syn-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Sýn – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-2-2027-02@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-wages-2027-01@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270222T090000Z
+SUMMARY:Hagstofan – Launavísitala – janúar 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-build-2027-02@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270223T090000Z
+SUMMARY:Hagstofan – Vísitala byggingarkostnaðar – febrúar 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-labor-2027-01@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270224T090000Z
+SUMMARY:Hagstofan – Vinnumarkaður – janúar 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blue-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Bláa Lónið – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:icesea-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Iceland Seafood – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-cpi-2027-02@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270225T090000Z
+SUMMARY:Hagstofan – Vísitala neysluverðs – febrúar 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brim-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Brim – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eim-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Eimskip – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nova-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Nova – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-gdp-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270226T090000Z
+SUMMARY:Hagstofan – Þjóðhagsreikningar – 2026
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-trade-2027-4@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270226T090000Z
+SUMMARY:Hagstofan – Vöruviðskipti – janúar 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ocs-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Oculis – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hamp-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Hampiðjan – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:svn-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Síldarvinnslan – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-1-2027-03@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-trade-2027-5@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270308T090000Z
+SUMMARY:Hagstofan – Vöruviðskipti – febrúar 2027 (bráðabirgðatöl
+ ur)
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alvo-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Alvotech – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arion-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Arion banki – Aðalfundur
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
+ nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
+ ation/financial-calendar
+URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
+ inancial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bill-2027-03@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-price-2027-03@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270316T110000Z
+SUMMARY:HMS – Vísitala íbúðaverðs
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-government-2026-est@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270317T090000Z
+SUMMARY:Hagstofan – Fjármál hins opinbera – 2026 (áætlun)
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-rent-2027-03@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270317T110000Z
+SUMMARY:HMS – Vísitala leiguverðs
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-report-2027-03@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:HMS – Mánaðarskýrsla húsnæðismarkaðar
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-wages-2027-02@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270319T090000Z
+SUMMARY:Hagstofan – Launavísitala – febrúar 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-2-2027-03@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-build-2027-03@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270322T090000Z
+SUMMARY:Hagstofan – Vísitala byggingarkostnaðar – mars 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-cpi-2027-03@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270324T090000Z
+SUMMARY:Hagstofan – Vísitala neysluverðs – mars 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-labor-2027-02@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270324T090000Z
+SUMMARY:Hagstofan – Vinnumarkaður – febrúar 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-trade-2027-6@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270331T090000Z
+SUMMARY:Hagstofan – Vöruviðskipti – febrúar 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amrq-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Amaroq – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-mpc-2027-2@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270407T083000Z
+SUMMARY:Seðlabankinn – Stýrivaxtaákvörðun
+DESCRIPTION:Fyrirhuguð birting yfirlýsingar peningastefnunefndar. Dagsetn
+ ing getur breyst.\nHeimild: https://cb.is/news-and-publications/events/eve
+ nt/statement-of-the-monetary-policy-committee-2027-02-03
+URL:https://cb.is/news-and-publications/events/event/statement-of-the-monet
+ ary-policy-committee-2027-02-03
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-trade-2027-7@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270407T090000Z
+SUMMARY:Hagstofan – Vöruviðskipti – mars 2027 (bráðabirgðatölur)
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-1-2027-04@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bill-2027-04@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bera-q4-2026-27@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Bera – Uppgjör (4. ársfj. 2026/27)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:haga-q4-2026-27-management@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Hagar – Afkomutilkynning (4. ársfj. 2026/27)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-2-2027-04@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-price-2027-04@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270420T110000Z
+SUMMARY:HMS – Vísitala íbúðaverðs
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-labor-2027-03@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270421T090000Z
+SUMMARY:Hagstofan – Vinnumarkaður – mars 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-wages-2027-03@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270421T090000Z
+SUMMARY:Hagstofan – Launavísitala – mars 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-rent-2027-04@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270421T110000Z
+SUMMARY:HMS – Vísitala leiguverðs
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-report-2027-04@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:HMS – Mánaðarskýrsla húsnæðismarkaðar
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-build-2027-04@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270423T090000Z
+SUMMARY:Hagstofan – Vísitala byggingarkostnaðar – apríl 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asar-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Ásar – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blue-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Bláa Lónið – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-cpi-2027-04@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270429T090000Z
+SUMMARY:Hagstofan – Vísitala neysluverðs – apríl 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:festi-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Festi – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:haga-q4-2026-27@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Hagar – Uppgjör (4. ársfj. 2026/27)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iceair-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Icelandair – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isb-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Íslandsbanki – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sjova-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Sjóvá – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-trade-2027-8@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270430T090000Z
+SUMMARY:Hagstofan – Vöruviðskipti – mars 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eik-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Eik – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-1-2027-05@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:reitir-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Reitir – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arion-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Arion banki – Uppgjör 1. ársfjórðungs 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
+ nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
+ ation/financial-calendar
+URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
+ inancial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eim-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Eimskip – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alvo-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Alvotech – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arion-q1-2027-investor@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Arion banki – Fjárfestafundur 1. ársfjórðungs
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
+ nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
+ ation/financial-calendar
+URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
+ inancial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ocs-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Oculis – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-trade-2027-9@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270507T090000Z
+SUMMARY:Hagstofan – Vöruviðskipti – apríl 2027 (bráðabirgðatölur
+ )
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kald-q1-2027-trading@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Kaldalón – Rekstraruppfærsla (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amrq-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Amaroq – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heimar-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Heimar – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:syn-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Sýn – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bill-2027-05@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-price-2027-05@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270518T110000Z
+SUMMARY:HMS – Vísitala íbúðaverðs
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:icesea-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Iceland Seafood – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-rent-2027-05@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270519T110000Z
+SUMMARY:HMS – Vísitala leiguverðs
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-mpc-2027-3@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270520T083000Z
+SUMMARY:Seðlabankinn – Stýrivaxtaákvörðun
+DESCRIPTION:Fyrirhuguð birting yfirlýsingar peningastefnunefndar. Dagsetn
+ ing getur breyst.\nHeimild: https://cb.is/news-and-publications/events/eve
+ nt/statement-of-the-monetary-policy-committee-2027-02-03
+URL:https://cb.is/news-and-publications/events/event/statement-of-the-monet
+ ary-policy-committee-2027-02-03
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-report-2027-05@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:HMS – Mánaðarskýrsla húsnæðismarkaðar
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-build-2027-05@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270521T090000Z
+SUMMARY:Hagstofan – Vísitala byggingarkostnaðar – maí 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-wages-2027-04@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270521T090000Z
+SUMMARY:Hagstofan – Launavísitala – apríl 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-2-2027-05@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-labor-2027-04@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270527T090000Z
+SUMMARY:Hagstofan – Vinnumarkaður – apríl 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brim-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Brim – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hamp-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Hampiðjan – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:svn-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Síldarvinnslan – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-cpi-2027-05@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270528T090000Z
+SUMMARY:Hagstofan – Vísitala neysluverðs – maí 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-gdp-2027-q1@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270531T090000Z
+SUMMARY:Hagstofan – Þjóðhagsreikningar – 1. ársfj. 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-trade-2027-10@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270531T090000Z
+SUMMARY:Hagstofan – Vöruviðskipti – apríl 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nordic-private-markets-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270603
+SUMMARY:Nordic Private Markets Meeting
+DESCRIPTION:Ráðstefna um fjárfestingar á einkamörkuðum\; skráning og
+  þátttökuskilyrði hjá skipuleggjanda.\nHeimild: https://www.carmocomp
+ anies.com/nordic-private-markets-meeting
+URL:https://www.carmocompanies.com/nordic-private-markets-meeting
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:nordicsif-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270603T093000Z
+DTEND:20270603T163000Z
+SUMMARY:NordicSIF 2027
+DESCRIPTION:Ráðstefna um ábyrgar fjárfestingar. Aðeins opin starfsfól
+ ki aðildarfélaga NordicSIF\; forskráning nauðsynleg.\nHeimild: https:/
+ /www.icelandsif.is/vidburdir/nordicsif-2027-event-form/
+URL:https://www.icelandsif.is/vidburdir/nordicsif-2027-event-form/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Gróska\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-1-2027-06@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-trade-2027-11@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270607T090000Z
+SUMMARY:Hagstofan – Vöruviðskipti – maí 2027 (bráðabirgðatölur)
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bill-2027-06@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-government-2027-q1@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270615T090000Z
+SUMMARY:Hagstofan – Fjármál hins opinbera – 1. ársfj. 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-price-2027-06@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270615T110000Z
+SUMMARY:HMS – Vísitala íbúðaverðs
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-rent-2027-06@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270616T110000Z
+SUMMARY:HMS – Vísitala leiguverðs
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-report-2027-06@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:HMS – Mánaðarskýrsla húsnæðismarkaðar
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-2-2027-06@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-wages-2027-05@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270623T090000Z
+SUMMARY:Hagstofan – Launavísitala – maí 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-build-2027-06@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270624T090000Z
+SUMMARY:Hagstofan – Vísitala byggingarkostnaðar – júní 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-labor-2027-05@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270628T090000Z
+SUMMARY:Hagstofan – Vinnumarkaður – maí 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-cpi-2027-06@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270629T090000Z
+SUMMARY:Hagstofan – Vísitala neysluverðs – júní 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-trade-2027-12@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270630T090000Z
+SUMMARY:Hagstofan – Vöruviðskipti – maí 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-1-2027-07@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-trade-2027-13@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270707T090000Z
+SUMMARY:Hagstofan – Vöruviðskipti – júní 2027 (bráðabirgðatölur
+ )
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sjova-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Sjóvá – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-2-2027-07@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bill-2027-07@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-price-2027-07@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270720T110000Z
+SUMMARY:HMS – Vísitala íbúðaverðs
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-rent-2027-07@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270721T110000Z
+SUMMARY:HMS – Vísitala leiguverðs
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-build-2027-07@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270722T090000Z
+SUMMARY:Hagstofan – Vísitala byggingarkostnaðar – júlí 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-cpi-2027-07@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270722T090000Z
+SUMMARY:Hagstofan – Vísitala neysluverðs – júlí 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-wages-2027-06@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270722T090000Z
+SUMMARY:Hagstofan – Launavísitala – júní 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-report-2027-07@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:HMS – Mánaðarskýrsla húsnæðismarkaðar
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iceair-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Icelandair – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:festi-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:Festi – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-labor-2027-06@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270728T090000Z
+SUMMARY:Hagstofan – Vinnumarkaður – júní 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arion-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Arion banki – Uppgjör 2. ársfjórðungs 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
+ nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
+ ation/financial-calendar
+URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
+ inancial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blue-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Bláa Lónið – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isb-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Íslandsbanki – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arion-q2-2027-investor@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Arion banki – Fjárfestafundur 2. ársfjórðungs
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
+ nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
+ ation/financial-calendar
+URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
+ inancial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ocs-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Oculis – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-1-2027-08@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amrq-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Amaroq – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bill-2027-08@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-price-2027-08@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270817T110000Z
+SUMMARY:HMS – Vísitala íbúðaverðs
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eik-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Eik – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-rent-2027-08@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270818T110000Z
+SUMMARY:HMS – Vísitala leiguverðs
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alvo-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:Alvotech – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asar-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:Ásar – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-mpc-2027-4@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:Seðlabankinn – Stýrivaxtaákvörðun
+DESCRIPTION:Fyrirhuguð birting yfirlýsingar peningastefnunefndar. Dagsetn
+ ing getur breyst.\nHeimild: https://cb.is/news-and-publications/events/eve
+ nt/statement-of-the-monetary-policy-committee-2027-02-03
+URL:https://cb.is/news-and-publications/events/event/statement-of-the-monet
+ ary-policy-committee-2027-02-03
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heimar-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:Heimar – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-report-2027-08@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:HMS – Mánaðarskýrsla húsnæðismarkaðar
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-2-2027-08@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-build-2027-08@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270823T090000Z
+SUMMARY:Hagstofan – Vísitala byggingarkostnaðar – ágúst 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-wages-2027-07@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270823T090000Z
+SUMMARY:Hagstofan – Launavísitala – júlí 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:reitir-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+SUMMARY:Reitir – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eim-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:Eimskip – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kald-h1-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:Kaldalón – Uppgjör (1. árshelmingur 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-labor-2027-07@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270825T090000Z
+SUMMARY:Hagstofan – Vinnumarkaður – júlí 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:syn-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Sýn – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brim-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Brim – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:icesea-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Iceland Seafood – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:svn-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Síldarvinnslan – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-cpi-2027-08@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270830T090000Z
+SUMMARY:Hagstofan – Vísitala neysluverðs – ágúst 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-gdp-2027-q2@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270831T090000Z
+SUMMARY:Hagstofan – Þjóðhagsreikningar – 2. ársfj. 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-trade-2027-14@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270831T090000Z
+SUMMARY:Hagstofan – Vöruviðskipti – júlí 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hamp-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Hampiðjan – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-1-2027-09@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-trade-2027-15@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270907T090000Z
+SUMMARY:Hagstofan – Vöruviðskipti – ágúst 2027 (bráðabirgðatölu
+ r)
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bill-2027-09@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-government-2026-revised@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270916T090000Z
+SUMMARY:Hagstofan – Fjármál hins opinbera – 2026 (endurskoðun)
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-government-2027-q2@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270916T090000Z
+SUMMARY:Hagstofan – Fjármál hins opinbera – 2. ársfj. 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-2-2027-09@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-price-2027-09@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270921T110000Z
+SUMMARY:HMS – Vísitala íbúðaverðs
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-labor-2027-08@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270922T090000Z
+SUMMARY:Hagstofan – Vinnumarkaður – ágúst 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-rent-2027-09@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270922T110000Z
+SUMMARY:HMS – Vísitala leiguverðs
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-build-2027-09@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270923T090000Z
+SUMMARY:Hagstofan – Vísitala byggingarkostnaðar – september 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-wages-2027-08@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270923T090000Z
+SUMMARY:Hagstofan – Launavísitala – ágúst 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-report-2027-09@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:HMS – Mánaðarskýrsla húsnæðismarkaðar
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-cpi-2027-09@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270929T090000Z
+SUMMARY:Hagstofan – Vísitala neysluverðs – september 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-trade-2027-16@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20270930T090000Z
+SUMMARY:Hagstofan – Vöruviðskipti – ágúst 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-trade-2027-17@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20271007T090000Z
+SUMMARY:Hagstofan – Vöruviðskipti – september 2027 (bráðabirgðatö
+ lur)
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-1-2027-10@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bill-2027-10@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-price-2027-10@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20271019T110000Z
+SUMMARY:HMS – Vísitala íbúðaverðs
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-rent-2027-10@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20271020T110000Z
+SUMMARY:HMS – Vísitala leiguverðs
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-wages-2027-09@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20271021T090000Z
+SUMMARY:Hagstofan – Launavísitala – september 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-report-2027-10@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:HMS – Mánaðarskýrsla húsnæðismarkaðar
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sjova-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:Sjóvá – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-build-2027-10@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20271022T090000Z
+SUMMARY:Hagstofan – Vísitala byggingarkostnaðar – október 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-2-2027-10@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asar-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:Ásar – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arion-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Arion banki – Uppgjör 3. ársfjórðungs 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
+ nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
+ ation/financial-calendar
+URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
+ inancial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blue-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Bláa Lónið – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:festi-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Festi – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arion-q3-2027-investor@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Arion banki – Fjárfestafundur 3. ársfjórðungs
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
+ nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
+ ation/financial-calendar
+URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
+ inancial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iceair-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Icelandair – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isb-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Íslandsbanki – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-trade-2027-18@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20271029T090000Z
+SUMMARY:Hagstofan – Vöruviðskipti – september 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:reitir-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Reitir – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eik-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:Eik – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ocs-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:Oculis – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heimar-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Heimar – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:syn-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Sýn – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-1-2027-11@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kald-q3-2027-trading@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:Kaldalón – Rekstraruppfærsla (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-trade-2027-19@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20271108T090000Z
+SUMMARY:Hagstofan – Vöruviðskipti – október 2027 (bráðabirgðatöl
+ ur)
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eim-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:Eimskip – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alvo-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:Alvotech – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amrq-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Amaroq – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bill-2027-11@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-price-2027-11@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20271116T110000Z
+SUMMARY:HMS – Vísitala íbúðaverðs
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-rent-2027-11@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20271117T110000Z
+SUMMARY:HMS – Vísitala leiguverðs
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-mpc-2027-5@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:Seðlabankinn – Stýrivaxtaákvörðun
+DESCRIPTION:Fyrirhuguð birting yfirlýsingar peningastefnunefndar. Dagsetn
+ ing getur breyst.\nHeimild: https://cb.is/news-and-publications/events/eve
+ nt/statement-of-the-monetary-policy-committee-2027-02-03
+URL:https://cb.is/news-and-publications/events/event/statement-of-the-monet
+ ary-policy-committee-2027-02-03
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:icesea-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:Iceland Seafood – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brim-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:Brim – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hamp-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:Hampiðjan – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
+ r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-report-2027-11@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:HMS – Mánaðarskýrsla húsnæðismarkaðar
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-2-2027-11@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-build-2027-11@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20271123T090000Z
+SUMMARY:Hagstofan – Vísitala byggingarkostnaðar – nóvember 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-wages-2027-10@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20271123T090000Z
+SUMMARY:Hagstofan – Launavísitala – október 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-labor-2027-10@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20271124T090000Z
+SUMMARY:Hagstofan – Vinnumarkaður – október 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-cpi-2027-11@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20271126T090000Z
+SUMMARY:Hagstofan – Vísitala neysluverðs – nóvember 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-1-2027-12@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-trade-2027-20@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20271207T090000Z
+SUMMARY:Hagstofan – Vöruviðskipti – nóvember 2027 (bráðabirgðatö
+ lur)
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bill-2027-12@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-government-2027-q3@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20271214T090000Z
+SUMMARY:Hagstofan – Fjármál hins opinbera – 3. ársfj. 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-bond-2-2027-12@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
+DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
+ r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
+ ndar/auction-calendar
+URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-wages-2027-11@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20271220T090000Z
+SUMMARY:Hagstofan – Launavísitala – nóvember 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-price-2027-12@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20271221T110000Z
+SUMMARY:HMS – Vísitala íbúðaverðs
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-build-2027-12@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20271222T090000Z
+SUMMARY:Hagstofan – Vísitala byggingarkostnaðar – desember 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-cpi-2027-12@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20271222T090000Z
+SUMMARY:Hagstofan – Vísitala neysluverðs – desember 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-labor-2027-11@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20271222T090000Z
+SUMMARY:Hagstofan – Vinnumarkaður – nóvember 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-rent-2027-12@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART:20271222T110000Z
+SUMMARY:HMS – Vísitala leiguverðs
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-report-2027-12@fjarmal.island-dagatal
+DTSTAMP:20261226T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:HMS – Mánaðarskýrsla húsnæðismarkaðar
+DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
+ iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
+ ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
+ -hms
+URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
