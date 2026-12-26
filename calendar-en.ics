@@ -375,6 +375,20 @@ TRANSP:TRANSPARENT
 URL:https://ir.is/ir/salan-a-thorrablotid-ad-hefjast/
 END:VEVENT
 BEGIN:VEVENT
+UID:thorrablot-grafarvogs-2027-en@island-dagatal
+DTSTAMP:20261226T114540Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Grafarvogur Þorrablót (Midwinter Feast) – Fjölnir
+DESCRIPTION:Midwinter feast organized by Fjölnir sports club. Doors open a
+ t 18:00\; entry closes at 19:30. Table reservation required.\nAdditional s
+ ource: https://grafarvogur.city/vidburdur/thorrablot-grafarvogs-2027-2027-
+ 01-16/
+LOCATION:Egilshöll\, Fossaleyni 1\, Reykjavík\, Iceland
+TRANSP:TRANSPARENT
+URL:https://fjolnir.is/thorrablot-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:bondadagur-2027-en@island-dagatal
 DTSTAMP:20261221T050600Z
 DTSTART;VALUE=DATE:20270122
@@ -386,6 +400,20 @@ DESCRIPTION:The first day of Þorri according to the old Icelandic calendar
 LOCATION:Iceland
 TRANSP:TRANSPARENT
 URL:https://reykjavik.is/hatidir-og-tyllidagar
+END:VEVENT
+BEGIN:VEVENT
+UID:thorrablot-stjornunnar-2027-en@island-dagatal
+DTSTAMP:20261226T114540Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Stjarnan Þorrablót (Midwinter Feast)
+DESCRIPTION:Stjarnan midwinter feast on Husband's Day. Advertised ticket pr
+ ice ISK 17\,900. Exact time not confirmed in the sources.\nAdditional sour
+ ce: https://postar.is/wp-content/uploads/2026/01/Gp-29.januar2026low.pdf#p
+ age=14
+LOCATION:Mýrin\, Garðabær\, Iceland
+TRANSP:TRANSPARENT
+URL:https://www.stjarnan.is/
 END:VEVENT
 BEGIN:VEVENT
 UID:thorrablot-breidablik-2027-en@island-dagatal
@@ -401,6 +429,21 @@ DESCRIPTION:Midwinter feast of Breiðablik Sports Club. According to the cl
 LOCATION:Smárinn\, Dalsmári 5\, 201 Kópavogur\, Iceland
 TRANSP:TRANSPARENT
 URL:https://breidablik.is/vidburdur/thorrablot-breidabliks/
+END:VEVENT
+BEGIN:VEVENT
+UID:thorrablot-aftureldingar-2027-en@island-dagatal
+DTSTAMP:20261226T114540Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Afturelding and Mosfellsbær Þorrablót (Midwinter Feast)
+DESCRIPTION:Doors open at 18:30\, entry closes at 19:30\, dance-only guests
+  admitted from 23:00. Advertised finish at 02:00 the next day. Tickets ISK
+  16\,900 per person\; minimum age 20.
+LOCATION:Myntkauphöllin Varmá\, Skólabraut 2–4\, 270 Mosfellsbær\, Ic
+ eland
+TRANSP:TRANSPARENT
+URL:https://www.midix.is/index.php/is/thorrablot-aftureldingar-23-jan-2027/
+ eid/1291
 END:VEVENT
 BEGIN:VEVENT
 UID:thorrablot-hk-2027-en@island-dagatal
@@ -449,6 +492,33 @@ URL:https://www.midix.is/is/thorrablot-midbaejar-og-hlida-30-jan-2027/eid/1
  295
 END:VEVENT
 BEGIN:VEVENT
+UID:thorrablot-sorla-2027-en@island-dagatal
+DTSTAMP:20261226T114540Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Sörli Þorrablót (Midwinter Feast)
+DESCRIPTION:Midwinter feast of Sörli Equestrian Club\, organized by its en
+ tertainment committee. Exact time and ticket details not yet available.\nA
+ dditional source: https://sorli.is/frettir/jolastemning-og-mikidj-fjor-fra
+ mundan-i-sorla
+LOCATION:Sörlastöðum\, Sörlaskeiði 13a\, 221 Hafnarfjörður\, Iceland
+TRANSP:TRANSPARENT
+URL:https://sorli.is/dagskra/orrablot
+END:VEVENT
+BEGIN:VEVENT
+UID:thorrablot-thorshafnar-2027-en@island-dagatal
+DTSTAMP:20261226T114540Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Þórshöfn Þorrablót (Midwinter Feast)
+DESCRIPTION:According to the Langanesbyggð events calendar\, the feast sta
+ rts at 20:00. Exact venue not confirmed in that source.
+LOCATION:Þórshöfn\, Iceland
+TRANSP:TRANSPARENT
+URL:https://www.langanesbyggd.is/is/vidburdadagatal/thorrablot-a-thorshofn-
+ 2027
+END:VEVENT
+BEGIN:VEVENT
 UID:vetrarhatid-2027-en@island-dagatal
 DTSTAMP:20261213T032800Z
 DTSTART;VALUE=DATE:20270204
@@ -459,6 +529,35 @@ DESCRIPTION:Festival of lights featuring Museum Night\, Pool Night and a li
 LOCATION:Capital Region
 TRANSP:TRANSPARENT
 URL:https://www.reykjavik.is/vetrarhatid
+END:VEVENT
+BEGIN:VEVENT
+UID:thorrablot-hafnarfjardar-2027-en@island-dagatal
+DTSTAMP:20261226T114540Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Hafnarfjörður Þorrablót (Midwinter Feast)
+DESCRIPTION:Fifth-anniversary Hafnarfjörður midwinter feast. Advertised s
+ tart at 18:00. Tickets available via the event website.\nAdditional source
+ : https://leit.is/vidburdur/4bcc5d52-8ff8-46f2-a720-a95a0f69521f?lang=is
+LOCATION:Ásvellir\, Hafnarfjörður\, Iceland
+TRANSP:TRANSPARENT
+URL:https://blot.is/
+END:VEVENT
+BEGIN:VEVENT
+UID:thorrablot-svalbardsstrandar-2027-en@island-dagatal
+DTSTAMP:20261226T114540Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Svalbarðsstrandarhreppur Þorrablót (Midwinter Feast)
+DESCRIPTION:Doors open at 19:30. Cowboy theme\; guests bring their own food
+  trough. Færibandið performs. Advertised ticket sale opens 10 January. M
+ unicipal minutes corroborate the planned date and venue in a permit consul
+ tation.\nAdditional source: https://leit.is/vidburdur/e82a14e7-5a6b-4bb8-8
+ eeb-624c9982ab9f?lang=is
+LOCATION:Valsárskóli\, Svalbarðseyri\, 606 Akureyri\, Iceland
+TRANSP:TRANSPARENT
+URL:https://www.svalbardsstrond.is/is/stjornsysla/fundargerdir/sveitarstjor
+ n/623
 END:VEVENT
 BEGIN:VEVENT
 UID:thorrathraell-2027-en@island-dagatal

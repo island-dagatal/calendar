@@ -374,6 +374,20 @@ TRANSP:TRANSPARENT
 URL:https://ir.is/ir/salan-a-thorrablotid-ad-hefjast/
 END:VEVENT
 BEGIN:VEVENT
+UID:thorrablot-grafarvogs-2027@island-dagatal
+DTSTAMP:20261226T114540Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Þorrablót Grafarvogs – Fjölnir
+DESCRIPTION:Þorrablót á vegum Ungmennafélagsins Fjölnis. Húsið opnar
+  kl. 18:00\; aðgangi lokað kl. 19:30. Borðpöntun nauðsynleg.\nViðbó
+ tarheimild: https://grafarvogur.city/vidburdur/thorrablot-grafarvogs-2027-
+ 2027-01-16/
+LOCATION:Egilshöll\, Fossaleyni 1\, Reykjavík\, Ísland
+TRANSP:TRANSPARENT
+URL:https://fjolnir.is/thorrablot-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:bondadagur-2027@island-dagatal
 DTSTAMP:20261221T050600Z
 DTSTART;VALUE=DATE:20270122
@@ -385,6 +399,19 @@ DESCRIPTION:Fyrsti dagur þorra samkvæmt gamla íslenska tímatalinu. Dagu
 LOCATION:Ísland
 TRANSP:TRANSPARENT
 URL:https://reykjavik.is/hatidir-og-tyllidagar
+END:VEVENT
+BEGIN:VEVENT
+UID:thorrablot-stjornunnar-2027@island-dagatal
+DTSTAMP:20261226T114540Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Þorrablót Stjörnunnar
+DESCRIPTION:Þorrablót Stjörnunnar á bóndadaginn. Auglýst miðaverð 1
+ 7.900 kr. Tímasetning ekki staðfest í heimildum.\nViðbótarheimild: ht
+ tps://postar.is/wp-content/uploads/2026/01/Gp-29.januar2026low.pdf#page=14
+LOCATION:Mýrin\, Garðabær\, Ísland
+TRANSP:TRANSPARENT
+URL:https://www.stjarnan.is/
 END:VEVENT
 BEGIN:VEVENT
 UID:thorrablot-breidablik-2027@island-dagatal
@@ -400,6 +427,21 @@ DESCRIPTION:Þorrablót íþróttafélagsins Breiðabliks. Samkvæmt viðbu
 LOCATION:Smárinn\, Dalsmári 5\, 201 Kópavogur\, Ísland
 TRANSP:TRANSPARENT
 URL:https://breidablik.is/vidburdur/thorrablot-breidabliks/
+END:VEVENT
+BEGIN:VEVENT
+UID:thorrablot-aftureldingar-2027@island-dagatal
+DTSTAMP:20261226T114540Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Þorrablót Aftureldingar og Mosfellinga
+DESCRIPTION:Húsið opnar kl. 18:30\, aðgangi lokað kl. 19:30\, ballgesti
+ r frá kl. 23:00. Auglýst lok kl. 02:00 daginn eftir. Miðaverð 16.900 k
+ r. á mann\; aldurstakmark 20 ár.
+LOCATION:Myntkauphöllin Varmá\, Skólabraut 2–4\, 270 Mosfellsbær\, Í
+ sland
+TRANSP:TRANSPARENT
+URL:https://www.midix.is/index.php/is/thorrablot-aftureldingar-23-jan-2027/
+ eid/1291
 END:VEVENT
 BEGIN:VEVENT
 UID:thorrablot-hk-2027@island-dagatal
@@ -448,6 +490,34 @@ URL:https://www.midix.is/is/thorrablot-midbaejar-og-hlida-30-jan-2027/eid/1
  295
 END:VEVENT
 BEGIN:VEVENT
+UID:thorrablot-sorla-2027@island-dagatal
+DTSTAMP:20261226T114540Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Þorrablót Sörla
+DESCRIPTION:Þorrablót Hestamannafélagsins Sörla. Skemmtinefnd sér um v
+ iðburðinn. Nákvæmur tími og miðaupplýsingar liggja ekki fyrir.\nVi
+ ðbótarheimild: https://sorli.is/frettir/jolastemning-og-mikidj-fjor-fram
+ undan-i-sorla
+LOCATION:Sörlastöðum\, Sörlaskeiði 13a\, 221 Hafnarfjörður\, Ísland
+TRANSP:TRANSPARENT
+URL:https://sorli.is/dagskra/orrablot
+END:VEVENT
+BEGIN:VEVENT
+UID:thorrablot-thorshafnar-2027@island-dagatal
+DTSTAMP:20261226T114540Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Þorrablót Þórshafnar
+DESCRIPTION:Samkvæmt viðburðadagatali Langanesbyggðar hefst þorrablót
+ ið kl. 20:00. Nákvæmur viðburðarstaður ekki staðfestur í þeirri h
+ eimild.
+LOCATION:Þórshöfn\, Ísland
+TRANSP:TRANSPARENT
+URL:https://www.langanesbyggd.is/is/vidburdadagatal/thorrablot-a-thorshofn-
+ 2027
+END:VEVENT
+BEGIN:VEVENT
 UID:vetrarhatid-2027@island-dagatal
 DTSTAMP:20261213T032800Z
 DTSTART;VALUE=DATE:20270204
@@ -458,6 +528,35 @@ DESCRIPTION:Ljósahátíð með Safnanótt\, Sundlauganótt og ljósaslóð
 LOCATION:Höfuðborgarsvæðið
 TRANSP:TRANSPARENT
 URL:https://www.reykjavik.is/vetrarhatid
+END:VEVENT
+BEGIN:VEVENT
+UID:thorrablot-hafnarfjardar-2027@island-dagatal
+DTSTAMP:20261226T114540Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Þorrablót Hafnarfjarðar
+DESCRIPTION:Fimm ára afmælisþorrablót Hafnarfjarðar. Auglýstur upphaf
+ stími kl. 18:00. Miðasala á vef viðburðarins.\nViðbótarheimild: htt
+ ps://leit.is/vidburdur/4bcc5d52-8ff8-46f2-a720-a95a0f69521f?lang=is
+LOCATION:Ásvellir\, Hafnarfjörður\, Ísland
+TRANSP:TRANSPARENT
+URL:https://blot.is/
+END:VEVENT
+BEGIN:VEVENT
+UID:thorrablot-svalbardsstrandar-2027@island-dagatal
+DTSTAMP:20261226T114540Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Þorrablót Svalbarðsstrandarhrepps
+DESCRIPTION:Húsið opnar kl. 19:30. Kúrekaþema\; gestir koma með eigið
+  trog. Færibandið leikur. Auglýst upphaf miðasölu 10. janúar. Sveita
+ rstjórn staðfestir fyrirhugaða dagsetningu og stað í umsögn um tæki
+ færisleyfi.\nViðbótarheimild: https://leit.is/vidburdur/e82a14e7-5a6b-4
+ bb8-8eeb-624c9982ab9f?lang=is
+LOCATION:Valsárskóli\, Svalbarðseyri\, 606 Akureyri\, Ísland
+TRANSP:TRANSPARENT
+URL:https://www.svalbardsstrond.is/is/stjornsysla/fundargerdir/sveitarstjor
+ n/623
 END:VEVENT
 BEGIN:VEVENT
 UID:thorrathraell-2027@island-dagatal
