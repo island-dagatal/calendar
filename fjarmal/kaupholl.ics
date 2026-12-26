@@ -22,28 +22,37 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:haga-q3-2026-27@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Hagar – Uppgjör (3. ársfj. 2026/27)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.hagar.is/
- fjarfestar/yfirlit/
+ fjarfestar/yfirlit/\n\n────────────────\n
+ ÚTSKÝRING – Hvað þýðir þetta?\nÁrshlutauppgjör veitir upplýsin
+ gar um afkomu og fjárhagsstöðu félagsins á tilteknu tímabili. Það 
+ hjálpar til við að bera rekstur saman við fyrri tímabil og meta þró
+ un tekna\, hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.hagar.is/fjarfestar/yfirlit/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eim-fy2026-management@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Eimskip – Afkomutilkynning (Árið 2026)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  r lokun markaða. Dagsetning getur breyst.\nHeimild: https://view.news.eu.
- nasdaq.com/view?id=b096447869625a5afb0bc478c01778262&lang=en&src=listed
+ nasdaq.com/view?id=b096447869625a5afb0bc478c01778262&lang=en&src=listed\n\
+ n────────────────\nÚTSKÝRING – Hvað 
+ þýðir þetta?\nStjórnendauppgjör gefur upplýsingar um afkomu tímabi
+ lsins á grundvelli stjórnendaupplýsinga. Það er aðgreint frá birtin
+ gu formlegs árs- eða árshlutareiknings\; nánari fjárhagsupplýsingar 
+ geta komið fram síðar.
 URL:https://view.news.eu.nasdaq.com/view?id=b096447869625a5afb0bc478c017782
  62&lang=en&src=listed
 STATUS:CONFIRMED
@@ -51,14 +60,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:festi-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Festi – Uppgjör (4. ársfj. 2026)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  r lokun markaða. Dagsetning getur breyst.\nHeimild: https://view.news.eu.
- nasdaq.com/view?id=bab3ee79bcc40e7be34b732beb30686e3&lang=is&src=listed
+ nasdaq.com/view?id=bab3ee79bcc40e7be34b732beb30686e3&lang=is&src=listed\n\
+ n────────────────\nÚTSKÝRING – Hvað 
+ þýðir þetta?\nÍ ársuppgjöri eru birtar fjárhagsupplýsingar um li
+ ðið reikningsár\, eftir atvikum ásamt niðurstöðu fjórða ársfjór
+ ðungs. Þar má meðal annars meta tekjur\, afkomu\, eignir\, skuldir og 
+ eigið fé. Arðgreiðslutillaga kann að fylgja en er ekki sjálfkrafa sa
+ mþykkt.
 URL:https://view.news.eu.nasdaq.com/view?id=bab3ee79bcc40e7be34b732beb30686
  e3&lang=is&src=listed
 STATUS:CONFIRMED
@@ -66,28 +81,39 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iceair-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Icelandair – Uppgjör (4. ársfj. 2026)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
  etur breyst.\nHeimild: https://www.icelandairgroup.com/investors/sharehold
- ers
+ ers\n\n────────────────\nÚTSKÝRING – H
+ vað þýðir þetta?\nÍ ársuppgjöri eru birtar fjárhagsupplýsingar u
+ m liðið reikningsár\, eftir atvikum ásamt niðurstöðu fjórða ársf
+ jórðungs. Þar má meðal annars meta tekjur\, afkomu\, eignir\, skuldir
+  og eigið fé. Arðgreiðslutillaga kann að fylgja en er ekki sjálfkraf
+ a samþykkt.
 URL:https://www.icelandairgroup.com/investors/shareholders
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kald-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Kaldalón – Uppgjör (4. ársfj. 2026)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  r lokun markaða. Dagsetning getur breyst.\nHeimild: https://view.news.eu.
- nasdaq.com/view?id=be1c7c4df5d6315b519d22a69b4e720f5&lang=en&src=listed
+ nasdaq.com/view?id=be1c7c4df5d6315b519d22a69b4e720f5&lang=en&src=listed\n\
+ n────────────────\nÚTSKÝRING – Hvað 
+ þýðir þetta?\nÍ ársuppgjöri eru birtar fjárhagsupplýsingar um li
+ ðið reikningsár\, eftir atvikum ásamt niðurstöðu fjórða ársfjór
+ ðungs. Þar má meðal annars meta tekjur\, afkomu\, eignir\, skuldir og 
+ eigið fé. Arðgreiðslutillaga kann að fylgja en er ekki sjálfkrafa sa
+ mþykkt.
 URL:https://view.news.eu.nasdaq.com/view?id=be1c7c4df5d6315b519d22a69b4e720
  f5&lang=en&src=listed
 STATUS:CONFIRMED
@@ -95,27 +121,37 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eik-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Eik – Uppgjör (4. ársfj. 2026)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
- etur breyst.\nHeimild: https://www.eik.is/fjarfestar/
+ etur breyst.\nHeimild: https://www.eik.is/fjarfestar/\n\n─────
+ ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
+ nÍ ársuppgjöri eru birtar fjárhagsupplýsingar um liðið reikningsár
+ \, eftir atvikum ásamt niðurstöðu fjórða ársfjórðungs. Þar má m
+ eðal annars meta tekjur\, afkomu\, eignir\, skuldir og eigið fé. Arðgr
+ eiðslutillaga kann að fylgja en er ekki sjálfkrafa samþykkt.
 URL:https://www.eik.is/fjarfestar/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sjova-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Sjóvá – Uppgjör (4. ársfj. 2026)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
  etur breyst.\nHeimild: https://www.sjova.is/en/sjova/information/investors
- /financial-calendar-2026-2027
+ /financial-calendar-2026-2027\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nÍ ársuppgjöri eru bi
+ rtar fjárhagsupplýsingar um liðið reikningsár\, eftir atvikum ásamt 
+ niðurstöðu fjórða ársfjórðungs. Þar má meðal annars meta tekjur
+ \, afkomu\, eignir\, skuldir og eigið fé. Arðgreiðslutillaga kann að 
+ fylgja en er ekki sjálfkrafa samþykkt.
 URL:https://www.sjova.is/en/sjova/information/investors/financial-calendar-
  2026-2027
 STATUS:CONFIRMED
@@ -123,43 +159,58 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:skel-h2-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Skel – Uppgjör (2. árshelmingur 2026)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
+ rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
+ ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
+ ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
+ eymis eftir því sem birt er.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heimar-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Heimar – Uppgjör (4. ársfj. 2026)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.heimar.is
- /fjarfestar/
+ /fjarfestar/\n\n────────────────\nÚTSKÝR
+ ING – Hvað þýðir þetta?\nÍ ársuppgjöri eru birtar fjárhagsuppl
+ ýsingar um liðið reikningsár\, eftir atvikum ásamt niðurstöðu fjó
+ rða ársfjórðungs. Þar má meðal annars meta tekjur\, afkomu\, eignir
+ \, skuldir og eigið fé. Arðgreiðslutillaga kann að fylgja en er ekki 
+ sjálfkrafa samþykkt.
 URL:https://www.heimar.is/fjarfestar/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:reitir-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Reitir – Uppgjör (4. ársfj. 2026)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.reitir.is
  /fjarfestar/fjarfestafrettir/2026/12/16/3422815/reitir-fj%C3%A1rhagsdagata
- l-2027
+ l-2027\n\n────────────────\nÚTSKÝRING 
+ – Hvað þýðir þetta?\nÍ ársuppgjöri eru birtar fjárhagsupplýsin
+ gar um liðið reikningsár\, eftir atvikum ásamt niðurstöðu fjórða 
+ ársfjórðungs. Þar má meðal annars meta tekjur\, afkomu\, eignir\, sk
+ uldir og eigið fé. Arðgreiðslutillaga kann að fylgja en er ekki sjál
+ fkrafa samþykkt.
 URL:https://www.reitir.is/fjarfestar/fjarfestafrettir/2026/12/16/3422815/re
  itir-fj%C3%A1rhagsdagatal-2027
 STATUS:CONFIRMED
@@ -167,42 +218,57 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:asar-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Ásar – Uppgjör (4. ársfj. 2026)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÍ
+  ársuppgjöri eru birtar fjárhagsupplýsingar um liðið reikningsár\, 
+ eftir atvikum ásamt niðurstöðu fjórða ársfjórðungs. Þar má með
+ al annars meta tekjur\, afkomu\, eignir\, skuldir og eigið fé. Arðgrei
+ ðslutillaga kann að fylgja en er ekki sjálfkrafa samþykkt.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:skagi-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Skagi – Uppgjör (4. ársfj. 2026)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÍ
+  ársuppgjöri eru birtar fjárhagsupplýsingar um liðið reikningsár\, 
+ eftir atvikum ásamt niðurstöðu fjórða ársfjórðungs. Þar má með
+ al annars meta tekjur\, afkomu\, eignir\, skuldir og eigið fé. Arðgrei
+ ðslutillaga kann að fylgja en er ekki sjálfkrafa samþykkt.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:syn-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Sýn – Uppgjör (4. ársfj. 2026)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
  etur breyst.\nHeimild: https://www.globenewswire.com/news-release/2026/12/
- 23/3426697/0/is/s%C3%BDn-hf-fj%C3%A1rhagsdagatal-2027.html
+ 23/3426697/0/is/s%C3%BDn-hf-fj%C3%A1rhagsdagatal-2027.html\n\n────
+ ────────────\nÚTSKÝRING – Hvað þýðir þett
+ a?\nÍ ársuppgjöri eru birtar fjárhagsupplýsingar um liðið reiknings
+ ár\, eftir atvikum ásamt niðurstöðu fjórða ársfjórðungs. Þar m
+ á meðal annars meta tekjur\, afkomu\, eignir\, skuldir og eigið fé. Ar
+ ðgreiðslutillaga kann að fylgja en er ekki sjálfkrafa samþykkt.
 URL:https://www.globenewswire.com/news-release/2026/12/23/3426697/0/is/s%C3
  %BDn-hf-fj%C3%A1rhagsdagatal-2027.html
 STATUS:CONFIRMED
@@ -210,56 +276,77 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blue-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Bláa Lónið – Uppgjör (4. ársfj. 2026)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÍ
+  ársuppgjöri eru birtar fjárhagsupplýsingar um liðið reikningsár\, 
+ eftir atvikum ásamt niðurstöðu fjórða ársfjórðungs. Þar má með
+ al annars meta tekjur\, afkomu\, eignir\, skuldir og eigið fé. Arðgrei
+ ðslutillaga kann að fylgja en er ekki sjálfkrafa samþykkt.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:icesea-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Iceland Seafood – Uppgjör (4. ársfj. 2026)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÍ
+  ársuppgjöri eru birtar fjárhagsupplýsingar um liðið reikningsár\, 
+ eftir atvikum ásamt niðurstöðu fjórða ársfjórðungs. Þar má með
+ al annars meta tekjur\, afkomu\, eignir\, skuldir og eigið fé. Arðgrei
+ ðslutillaga kann að fylgja en er ekki sjálfkrafa samþykkt.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:brim-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Brim – Uppgjör (4. ársfj. 2026)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.brim.is/e
- n/investors
+ n/investors\n\n────────────────\nÚTSKÝRI
+ NG – Hvað þýðir þetta?\nÍ ársuppgjöri eru birtar fjárhagsupplý
+ singar um liðið reikningsár\, eftir atvikum ásamt niðurstöðu fjór
+ ða ársfjórðungs. Þar má meðal annars meta tekjur\, afkomu\, eignir\
+ , skuldir og eigið fé. Arðgreiðslutillaga kann að fylgja en er ekki s
+ jálfkrafa samþykkt.
 URL:https://www.brim.is/en/investors
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eim-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Eimskip – Uppgjör (4. ársfj. 2026)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  r lokun markaða. Dagsetning getur breyst.\nHeimild: https://view.news.eu.
- nasdaq.com/view?id=b096447869625a5afb0bc478c01778262&lang=en&src=listed
+ nasdaq.com/view?id=b096447869625a5afb0bc478c01778262&lang=en&src=listed\n\
+ n────────────────\nÚTSKÝRING – Hvað 
+ þýðir þetta?\nÍ ársuppgjöri eru birtar fjárhagsupplýsingar um li
+ ðið reikningsár\, eftir atvikum ásamt niðurstöðu fjórða ársfjór
+ ðungs. Þar má meðal annars meta tekjur\, afkomu\, eignir\, skuldir og 
+ eigið fé. Arðgreiðslutillaga kann að fylgja en er ekki sjálfkrafa sa
+ mþykkt.
 URL:https://view.news.eu.nasdaq.com/view?id=b096447869625a5afb0bc478c017782
  62&lang=en&src=listed
 STATUS:CONFIRMED
@@ -267,14 +354,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kaldvik-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Kaldvík – Rekstraruppfærsla 4. ársfj. 2026
 DESCRIPTION:Fyrirhuguð birting frá félagi skráðu á First North Icelan
  d.\nHeimild: https://view.news.eu.nasdaq.com/view?id=b06fef5da8f43277804bd
- 395cafbbe357&lang=en&src=micro
+ 395cafbbe357&lang=en&src=micro\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nRekstraruppfærsla veit
+ ir upplýsingar um framvindu rekstrar og valda rekstrarvísa. Hún er ekki
+  endilega fullbúinn árshlutareikningur og getur haft takmarkaðra umfang
+  en hefðbundið fjárhagsuppgjör.
 URL:https://view.news.eu.nasdaq.com/view?id=b06fef5da8f43277804bd395cafbbe3
  57&lang=en&src=micro
 STATUS:CONFIRMED
@@ -282,42 +373,57 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nova-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Nova – Uppgjör (4. ársfj. 2026)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÍ
+  ársuppgjöri eru birtar fjárhagsupplýsingar um liðið reikningsár\, 
+ eftir atvikum ásamt niðurstöðu fjórða ársfjórðungs. Þar má með
+ al annars meta tekjur\, afkomu\, eignir\, skuldir og eigið fé. Arðgrei
+ ðslutillaga kann að fylgja en er ekki sjálfkrafa samþykkt.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ocs-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Oculis – Uppgjör (4. ársfj. 2026)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÍ
+  ársuppgjöri eru birtar fjárhagsupplýsingar um liðið reikningsár\, 
+ eftir atvikum ásamt niðurstöðu fjórða ársfjórðungs. Þar má með
+ al annars meta tekjur\, afkomu\, eignir\, skuldir og eigið fé. Arðgrei
+ ðslutillaga kann að fylgja en er ekki sjálfkrafa samþykkt.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:festi-agm-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Festi – Aðalfundur 2027
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  a\; dagsetning getur breyst.\nHeimild: https://view.news.eu.nasdaq.com/vie
- w?id=bab3ee79bcc40e7be34b732beb30686e3&lang=is&src=listed
+ w?id=bab3ee79bcc40e7be34b732beb30686e3&lang=is&src=listed\n\n────
+ ────────────\nÚTSKÝRING – Hvað þýðir þett
+ a?\nAðalfundur er formlegur fundur hluthafa þar sem meðal annars er fja
+ llað um ársreikning\, stjórnarkjör og ráðstöfun hagnaðar. Ef lagt 
+ er til að greiða arð er hann afgreiddur samkvæmt dagskrá fundarins\; 
+ fundardagurinn einn staðfestir ekki arðgreiðslu.
 URL:https://view.news.eu.nasdaq.com/view?id=bab3ee79bcc40e7be34b732beb30686
  e3&lang=is&src=listed
 STATUS:CONFIRMED
@@ -325,15 +431,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hamp-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Hampiðjan – Uppgjör (4. ársfj. 2026)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.globenews
  wire.com/news-release/2026/12/21/3425533/0/is/hampi%C3%B0jan-hf-fj%C3%A1rh
- agsdagatal-2027.html
+ agsdagatal-2027.html\n\n────────────────\n
+ ÚTSKÝRING – Hvað þýðir þetta?\nÍ ársuppgjöri eru birtar fjárh
+ agsupplýsingar um liðið reikningsár\, eftir atvikum ásamt niðurstö
+ ðu fjórða ársfjórðungs. Þar má meðal annars meta tekjur\, afkomu\
+ , eignir\, skuldir og eigið fé. Arðgreiðslutillaga kann að fylgja en 
+ er ekki sjálfkrafa samþykkt.
 URL:https://www.globenewswire.com/news-release/2026/12/21/3425533/0/is/hamp
  i%C3%B0jan-hf-fj%C3%A1rhagsdagatal-2027.html
 STATUS:CONFIRMED
@@ -341,82 +452,112 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:svn-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Síldarvinnslan – Uppgjör (4. ársfj. 2026)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÍ
+  ársuppgjöri eru birtar fjárhagsupplýsingar um liðið reikningsár\, 
+ eftir atvikum ásamt niðurstöðu fjórða ársfjórðungs. Þar má með
+ al annars meta tekjur\, afkomu\, eignir\, skuldir og eigið fé. Arðgrei
+ ðslutillaga kann að fylgja en er ekki sjálfkrafa samþykkt.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eik-agm-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 SUMMARY:Eik – Aðalfundur 2027
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
- a\; dagsetning getur breyst.\nHeimild: https://www.eik.is/fjarfestar/
+ a\; dagsetning getur breyst.\nHeimild: https://www.eik.is/fjarfestar/\n\n
+ ────────────────\nÚTSKÝRING – Hvað þ
+ ýðir þetta?\nAðalfundur er formlegur fundur hluthafa þar sem meðal a
+ nnars er fjallað um ársreikning\, stjórnarkjör og ráðstöfun hagnað
+ ar. Ef lagt er til að greiða arð er hann afgreiddur samkvæmt dagskrá 
+ fundarins\; fundardagurinn einn staðfestir ekki arðgreiðslu.
 URL:https://www.eik.is/fjarfestar/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:alvo-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Alvotech – Uppgjör (4. ársfj. 2026)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÍ
+  ársuppgjöri eru birtar fjárhagsupplýsingar um liðið reikningsár\, 
+ eftir atvikum ásamt niðurstöðu fjórða ársfjórðungs. Þar má með
+ al annars meta tekjur\, afkomu\, eignir\, skuldir og eigið fé. Arðgrei
+ ðslutillaga kann að fylgja en er ekki sjálfkrafa samþykkt.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iceair-agm-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Icelandair – Aðalfundur 2027
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  a\; dagsetning getur breyst.\nHeimild: https://www.icelandairgroup.com/inv
- estors/shareholders
+ estors/shareholders\n\n────────────────\n
+ ÚTSKÝRING – Hvað þýðir þetta?\nAðalfundur er formlegur fundur hl
+ uthafa þar sem meðal annars er fjallað um ársreikning\, stjórnarkjör
+  og ráðstöfun hagnaðar. Ef lagt er til að greiða arð er hann afgrei
+ ddur samkvæmt dagskrá fundarins\; fundardagurinn einn staðfestir ekki a
+ rðgreiðslu.
 URL:https://www.icelandairgroup.com/investors/shareholders
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heimar-agm-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Heimar – Aðalfundur 2027
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
- a\; dagsetning getur breyst.\nHeimild: https://www.heimar.is/fjarfestar/
+ a\; dagsetning getur breyst.\nHeimild: https://www.heimar.is/fjarfestar/\n
+ \n────────────────\nÚTSKÝRING – Hvað 
+ þýðir þetta?\nAðalfundur er formlegur fundur hluthafa þar sem meðal
+  annars er fjallað um ársreikning\, stjórnarkjör og ráðstöfun hagna
+ ðar. Ef lagt er til að greiða arð er hann afgreiddur samkvæmt dagskr
+ á fundarins\; fundardagurinn einn staðfestir ekki arðgreiðslu.
 URL:https://www.heimar.is/fjarfestar/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:reitir-agm-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Reitir – Aðalfundur 2027
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  a\; dagsetning getur breyst.\nHeimild: https://www.reitir.is/fjarfestar/fj
- arfestafrettir/2026/12/16/3422815/reitir-fj%C3%A1rhagsdagatal-2027
+ arfestafrettir/2026/12/16/3422815/reitir-fj%C3%A1rhagsdagatal-2027\n\n─
+ ───────────────\nÚTSKÝRING – Hvað þý
+ ðir þetta?\nAðalfundur er formlegur fundur hluthafa þar sem meðal ann
+ ars er fjallað um ársreikning\, stjórnarkjör og ráðstöfun hagnaðar
+ . Ef lagt er til að greiða arð er hann afgreiddur samkvæmt dagskrá fu
+ ndarins\; fundardagurinn einn staðfestir ekki arðgreiðslu.
 URL:https://www.reitir.is/fjarfestar/fjarfestafrettir/2026/12/16/3422815/re
  itir-fj%C3%A1rhagsdagatal-2027
 STATUS:CONFIRMED
@@ -424,14 +565,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eim-agm-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Eimskip – Aðalfundur 2027
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  a\; dagsetning getur breyst.\nHeimild: https://view.news.eu.nasdaq.com/vie
- w?id=b096447869625a5afb0bc478c01778262&lang=en&src=listed
+ w?id=b096447869625a5afb0bc478c01778262&lang=en&src=listed\n\n────
+ ────────────\nÚTSKÝRING – Hvað þýðir þett
+ a?\nAðalfundur er formlegur fundur hluthafa þar sem meðal annars er fja
+ llað um ársreikning\, stjórnarkjör og ráðstöfun hagnaðar. Ef lagt 
+ er til að greiða arð er hann afgreiddur samkvæmt dagskrá fundarins\; 
+ fundardagurinn einn staðfestir ekki arðgreiðslu.
 URL:https://view.news.eu.nasdaq.com/view?id=b096447869625a5afb0bc478c017782
  62&lang=en&src=listed
 STATUS:CONFIRMED
@@ -439,14 +585,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kald-agm-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Kaldalón – Aðalfundur 2027
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  a\; dagsetning getur breyst.\nHeimild: https://view.news.eu.nasdaq.com/vie
- w?id=be1c7c4df5d6315b519d22a69b4e720f5&lang=en&src=listed
+ w?id=be1c7c4df5d6315b519d22a69b4e720f5&lang=en&src=listed\n\n────
+ ────────────\nÚTSKÝRING – Hvað þýðir þett
+ a?\nAðalfundur er formlegur fundur hluthafa þar sem meðal annars er fja
+ llað um ársreikning\, stjórnarkjör og ráðstöfun hagnaðar. Ef lagt 
+ er til að greiða arð er hann afgreiddur samkvæmt dagskrá fundarins\; 
+ fundardagurinn einn staðfestir ekki arðgreiðslu.
 URL:https://view.news.eu.nasdaq.com/view?id=be1c7c4df5d6315b519d22a69b4e720
  f5&lang=en&src=listed
 STATUS:CONFIRMED
@@ -454,14 +605,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:syn-agm-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Sýn – Aðalfundur 2027
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  a\; dagsetning getur breyst.\nHeimild: https://www.globenewswire.com/news-
  release/2026/12/23/3426697/0/is/s%C3%BDn-hf-fj%C3%A1rhagsdagatal-2027.html
+ \n\n────────────────\nÚTSKÝRING – Hva
+ ð þýðir þetta?\nAðalfundur er formlegur fundur hluthafa þar sem me
+ ðal annars er fjallað um ársreikning\, stjórnarkjör og ráðstöfun h
+ agnaðar. Ef lagt er til að greiða arð er hann afgreiddur samkvæmt dag
+ skrá fundarins\; fundardagurinn einn staðfestir ekki arðgreiðslu.
 URL:https://www.globenewswire.com/news-release/2026/12/23/3426697/0/is/s%C3
  %BDn-hf-fj%C3%A1rhagsdagatal-2027.html
 STATUS:CONFIRMED
@@ -511,42 +667,57 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:amrq-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Amaroq – Uppgjör (4. ársfj. 2026)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÍ
+  ársuppgjöri eru birtar fjárhagsupplýsingar um liðið reikningsár\, 
+ eftir atvikum ásamt niðurstöðu fjórða ársfjórðungs. Þar má með
+ al annars meta tekjur\, afkomu\, eignir\, skuldir og eigið fé. Arðgrei
+ ðslutillaga kann að fylgja en er ekki sjálfkrafa samþykkt.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:brim-agm-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Brim – Aðalfundur 2027
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
- a\; dagsetning getur breyst.\nHeimild: https://www.brim.is/en/investors
+ a\; dagsetning getur breyst.\nHeimild: https://www.brim.is/en/investors\n\
+ n────────────────\nÚTSKÝRING – Hvað 
+ þýðir þetta?\nAðalfundur er formlegur fundur hluthafa þar sem meðal
+  annars er fjallað um ársreikning\, stjórnarkjör og ráðstöfun hagna
+ ðar. Ef lagt er til að greiða arð er hann afgreiddur samkvæmt dagskr
+ á fundarins\; fundardagurinn einn staðfestir ekki arðgreiðslu.
 URL:https://www.brim.is/en/investors
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hamp-agm-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Hampiðjan – Aðalfundur 2027
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  a\; dagsetning getur breyst.\nHeimild: https://www.globenewswire.com/news-
  release/2026/12/21/3425533/0/is/hampi%C3%B0jan-hf-fj%C3%A1rhagsdagatal-202
- 7.html
+ 7.html\n\n────────────────\nÚTSKÝRING 
+ – Hvað þýðir þetta?\nAðalfundur er formlegur fundur hluthafa þar 
+ sem meðal annars er fjallað um ársreikning\, stjórnarkjör og ráðst
+ öfun hagnaðar. Ef lagt er til að greiða arð er hann afgreiddur samkv
+ æmt dagskrá fundarins\; fundardagurinn einn staðfestir ekki arðgreiðs
+ lu.
 URL:https://www.globenewswire.com/news-release/2026/12/21/3425533/0/is/hamp
  i%C3%B0jan-hf-fj%C3%A1rhagsdagatal-2027.html
 STATUS:CONFIRMED
@@ -554,28 +725,37 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bera-q4-2026-27@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Bera – Uppgjör (4. ársfj. 2026/27)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÍ
+  ársuppgjöri eru birtar fjárhagsupplýsingar um liðið reikningsár\, 
+ eftir atvikum ásamt niðurstöðu fjórða ársfjórðungs. Þar má með
+ al annars meta tekjur\, afkomu\, eignir\, skuldir og eigið fé. Arðgrei
+ ðslutillaga kann að fylgja en er ekki sjálfkrafa samþykkt.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:haga-q4-2026-27-management@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Hagar – Afkomutilkynning (4. ársfj. 2026/27)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.hagar.is/
- fjarfestar/yfirlit/
+ fjarfestar/yfirlit/\n\n────────────────\n
+ ÚTSKÝRING – Hvað þýðir þetta?\nStjórnendauppgjör gefur upplýsi
+ ngar um afkomu tímabilsins á grundvelli stjórnendaupplýsinga. Það er
+  aðgreint frá birtingu formlegs árs- eða árshlutareiknings\; nánari 
+ fjárhagsupplýsingar geta komið fram síðar.
 URL:https://www.hagar.is/fjarfestar/yfirlit/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -596,42 +776,57 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:asar-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:Ásar – Uppgjör (1. ársfj. 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
+ rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
+ ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
+ ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
+ eymis eftir því sem birt er.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blue-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:Bláa Lónið – Uppgjör (1. ársfj. 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
+ rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
+ ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
+ ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
+ eymis eftir því sem birt er.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:festi-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:Festi – Uppgjör (1. ársfj. 2027)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  r lokun markaða. Dagsetning getur breyst.\nHeimild: https://view.news.eu.
- nasdaq.com/view?id=bab3ee79bcc40e7be34b732beb30686e3&lang=is&src=listed
+ nasdaq.com/view?id=bab3ee79bcc40e7be34b732beb30686e3&lang=is&src=listed\n\
+ n────────────────\nÚTSKÝRING – Hvað 
+ þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar um afkomu og fjár
+ hagsstöðu félagsins á tilteknu tímabili. Það hjálpar til við að 
+ bera rekstur saman við fyrri tímabil og meta þróun tekna\, hagnaðar\,
+  skulda og sjóðstreymis eftir því sem birt er.
 URL:https://view.news.eu.nasdaq.com/view?id=bab3ee79bcc40e7be34b732beb30686
  e3&lang=is&src=listed
 STATUS:CONFIRMED
@@ -639,70 +834,93 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:haga-q4-2026-27@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:Hagar – Uppgjör (4. ársfj. 2026/27)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.hagar.is/
- fjarfestar/yfirlit/
+ fjarfestar/yfirlit/\n\n────────────────\n
+ ÚTSKÝRING – Hvað þýðir þetta?\nÍ ársuppgjöri eru birtar fjárh
+ agsupplýsingar um liðið reikningsár\, eftir atvikum ásamt niðurstö
+ ðu fjórða ársfjórðungs. Þar má meðal annars meta tekjur\, afkomu\
+ , eignir\, skuldir og eigið fé. Arðgreiðslutillaga kann að fylgja en 
+ er ekki sjálfkrafa samþykkt.
 URL:https://www.hagar.is/fjarfestar/yfirlit/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iceair-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:Icelandair – Uppgjör (1. ársfj. 2027)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
  etur breyst.\nHeimild: https://www.icelandairgroup.com/investors/sharehold
- ers
+ ers\n\n────────────────\nÚTSKÝRING – H
+ vað þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar um afkomu og 
+ fjárhagsstöðu félagsins á tilteknu tímabili. Það hjálpar til við
+  að bera rekstur saman við fyrri tímabil og meta þróun tekna\, hagna
+ ðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.icelandairgroup.com/investors/shareholders
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sjova-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:Sjóvá – Uppgjör (1. ársfj. 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
+ rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
+ ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
+ ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
+ eymis eftir því sem birt er.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eik-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
 SUMMARY:Eik – Uppgjör (1. ársfj. 2027)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
- etur breyst.\nHeimild: https://www.eik.is/fjarfestar/
+ etur breyst.\nHeimild: https://www.eik.is/fjarfestar/\n\n─────
+ ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
+ nÁrshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu féla
+ gsins á tilteknu tímabili. Það hjálpar til við að bera rekstur sama
+ n við fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóð
+ streymis eftir því sem birt er.
 URL:https://www.eik.is/fjarfestar/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:reitir-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
 SUMMARY:Reitir – Uppgjör (1. ársfj. 2027)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.reitir.is
  /fjarfestar/fjarfestafrettir/2026/12/16/3422815/reitir-fj%C3%A1rhagsdagata
- l-2027
+ l-2027\n\n────────────────\nÚTSKÝRING 
+ – Hvað þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar um afkom
+ u og fjárhagsstöðu félagsins á tilteknu tímabili. Það hjálpar til
+  við að bera rekstur saman við fyrri tímabil og meta þróun tekna\, h
+ agnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.reitir.is/fjarfestar/fjarfestafrettir/2026/12/16/3422815/re
  itir-fj%C3%A1rhagsdagatal-2027
 STATUS:CONFIRMED
@@ -710,14 +928,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eim-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:Eimskip – Uppgjör (1. ársfj. 2027)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  r lokun markaða. Dagsetning getur breyst.\nHeimild: https://view.news.eu.
- nasdaq.com/view?id=b096447869625a5afb0bc478c01778262&lang=en&src=listed
+ nasdaq.com/view?id=b096447869625a5afb0bc478c01778262&lang=en&src=listed\n\
+ n────────────────\nÚTSKÝRING – Hvað 
+ þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar um afkomu og fjár
+ hagsstöðu félagsins á tilteknu tímabili. Það hjálpar til við að 
+ bera rekstur saman við fyrri tímabil og meta þróun tekna\, hagnaðar\,
+  skulda og sjóðstreymis eftir því sem birt er.
 URL:https://view.news.eu.nasdaq.com/view?id=b096447869625a5afb0bc478c017782
  62&lang=en&src=listed
 STATUS:CONFIRMED
@@ -725,28 +948,38 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:alvo-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:Alvotech – Uppgjör (1. ársfj. 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
+ rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
+ ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
+ ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
+ eymis eftir því sem birt er.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ocs-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:Oculis – Uppgjör (1. ársfj. 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
+ rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
+ ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
+ ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
+ eymis eftir því sem birt er.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -767,56 +1000,74 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kald-q1-2027-trading@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:Kaldalón – Rekstraruppfærsla (1. ársfj. 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nRe
+ kstraruppfærsla veitir upplýsingar um framvindu rekstrar og valda rekstr
+ arvísa. Hún er ekki endilega fullbúinn árshlutareikningur og getur haf
+ t takmarkaðra umfang en hefðbundið fjárhagsuppgjör.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:amrq-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Amaroq – Uppgjör (1. ársfj. 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
+ rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
+ ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
+ ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
+ eymis eftir því sem birt er.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heimar-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Heimar – Uppgjör (1. ársfj. 2027)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.heimar.is
- /fjarfestar/
+ /fjarfestar/\n\n────────────────\nÚTSKÝR
+ ING – Hvað þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar um a
+ fkomu og fjárhagsstöðu félagsins á tilteknu tímabili. Það hjálpar
+  til við að bera rekstur saman við fyrri tímabil og meta þróun tekna
+ \, hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.heimar.is/fjarfestar/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:syn-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Sýn – Uppgjör (1. ársfj. 2027)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
  etur breyst.\nHeimild: https://www.globenewswire.com/news-release/2026/12/
- 23/3426697/0/is/s%C3%BDn-hf-fj%C3%A1rhagsdagatal-2027.html
+ 23/3426697/0/is/s%C3%BDn-hf-fj%C3%A1rhagsdagatal-2027.html\n\n────
+ ────────────\nÚTSKÝRING – Hvað þýðir þett
+ a?\nÁrshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu f
+ élagsins á tilteknu tímabili. Það hjálpar til við að bera rekstur 
+ saman við fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sj
+ óðstreymis eftir því sem birt er.
 URL:https://www.globenewswire.com/news-release/2026/12/23/3426697/0/is/s%C3
  %BDn-hf-fj%C3%A1rhagsdagatal-2027.html
 STATUS:CONFIRMED
@@ -838,57 +1089,74 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:icesea-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:Iceland Seafood – Uppgjör (1. ársfj. 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
+ rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
+ ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
+ ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
+ eymis eftir því sem birt er.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:haga-agm-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:Hagar – Aðalfundur 2027
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  a\; dagsetning getur breyst.\nHeimild: https://www.hagar.is/fjarfestar/yfi
- rlit/
+ rlit/\n\n────────────────\nÚTSKÝRING –
+  Hvað þýðir þetta?\nAðalfundur er formlegur fundur hluthafa þar sem
+  meðal annars er fjallað um ársreikning\, stjórnarkjör og ráðstöfu
+ n hagnaðar. Ef lagt er til að greiða arð er hann afgreiddur samkvæmt 
+ dagskrá fundarins\; fundardagurinn einn staðfestir ekki arðgreiðslu.
 URL:https://www.hagar.is/fjarfestar/yfirlit/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:brim-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:Brim – Uppgjör (1. ársfj. 2027)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.brim.is/e
- n/investors
+ n/investors\n\n────────────────\nÚTSKÝRI
+ NG – Hvað þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar um af
+ komu og fjárhagsstöðu félagsins á tilteknu tímabili. Það hjálpar 
+ til við að bera rekstur saman við fyrri tímabil og meta þróun tekna\
+ , hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.brim.is/en/investors
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hamp-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:Hampiðjan – Uppgjör (1. ársfj. 2027)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.globenews
  wire.com/news-release/2026/12/21/3425533/0/is/hampi%C3%B0jan-hf-fj%C3%A1rh
- agsdagatal-2027.html
+ agsdagatal-2027.html\n\n────────────────\n
+ ÚTSKÝRING – Hvað þýðir þetta?\nÁrshlutauppgjör veitir upplýsin
+ gar um afkomu og fjárhagsstöðu félagsins á tilteknu tímabili. Það 
+ hjálpar til við að bera rekstur saman við fyrri tímabil og meta þró
+ un tekna\, hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.globenewswire.com/news-release/2026/12/21/3425533/0/is/hamp
  i%C3%B0jan-hf-fj%C3%A1rhagsdagatal-2027.html
 STATUS:CONFIRMED
@@ -896,14 +1164,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:svn-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:Síldarvinnslan – Uppgjör (1. ársfj. 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
+ rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
+ ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
+ ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
+ eymis eftir því sem birt er.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -924,42 +1197,56 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sjova-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
 SUMMARY:Sjóvá – Uppgjör (2. ársfj. 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
+ rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
+ ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
+ ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
+ eymis eftir því sem birt er.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iceair-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270723
 SUMMARY:Icelandair – Uppgjör (2. ársfj. 2027)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
  etur breyst.\nHeimild: https://www.icelandairgroup.com/investors/sharehold
- ers
+ ers\n\n────────────────\nÚTSKÝRING – H
+ vað þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar um afkomu og 
+ fjárhagsstöðu félagsins á tilteknu tímabili. Það hjálpar til við
+  að bera rekstur saman við fyrri tímabil og meta þróun tekna\, hagna
+ ðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.icelandairgroup.com/investors/shareholders
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:festi-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270727
 DTEND;VALUE=DATE:20270728
 SUMMARY:Festi – Uppgjör (2. ársfj. 2027)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  r lokun markaða. Dagsetning getur breyst.\nHeimild: https://view.news.eu.
- nasdaq.com/view?id=bab3ee79bcc40e7be34b732beb30686e3&lang=is&src=listed
+ nasdaq.com/view?id=bab3ee79bcc40e7be34b732beb30686e3&lang=is&src=listed\n\
+ n────────────────\nÚTSKÝRING – Hvað 
+ þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar um afkomu og fjár
+ hagsstöðu félagsins á tilteknu tímabili. Það hjálpar til við að 
+ bera rekstur saman við fyrri tímabil og meta þróun tekna\, hagnaðar\,
+  skulda og sjóðstreymis eftir því sem birt er.
 URL:https://view.news.eu.nasdaq.com/view?id=bab3ee79bcc40e7be34b732beb30686
  e3&lang=is&src=listed
 STATUS:CONFIRMED
@@ -967,14 +1254,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blue-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270729
 SUMMARY:Bláa Lónið – Uppgjör (2. ársfj. 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
+ rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
+ ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
+ ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
+ eymis eftir því sem birt er.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -995,98 +1287,131 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ocs-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270804
 DTEND;VALUE=DATE:20270805
 SUMMARY:Oculis – Uppgjör (2. ársfj. 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
+ rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
+ ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
+ ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
+ eymis eftir því sem birt er.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:amrq-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270812
 DTEND;VALUE=DATE:20270813
 SUMMARY:Amaroq – Uppgjör (2. ársfj. 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
+ rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
+ ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
+ ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
+ eymis eftir því sem birt er.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eik-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270818
 SUMMARY:Eik – Uppgjör (2. ársfj. 2027)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
- etur breyst.\nHeimild: https://www.eik.is/fjarfestar/
+ etur breyst.\nHeimild: https://www.eik.is/fjarfestar/\n\n─────
+ ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
+ nÁrshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu féla
+ gsins á tilteknu tímabili. Það hjálpar til við að bera rekstur sama
+ n við fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóð
+ streymis eftir því sem birt er.
 URL:https://www.eik.is/fjarfestar/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:alvo-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270818
 DTEND;VALUE=DATE:20270819
 SUMMARY:Alvotech – Uppgjör (2. ársfj. 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
+ rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
+ ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
+ ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
+ eymis eftir því sem birt er.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:asar-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270818
 DTEND;VALUE=DATE:20270819
 SUMMARY:Ásar – Uppgjör (2. ársfj. 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
+ rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
+ ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
+ ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
+ eymis eftir því sem birt er.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heimar-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270819
 DTEND;VALUE=DATE:20270820
 SUMMARY:Heimar – Uppgjör (2. ársfj. 2027)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.heimar.is
- /fjarfestar/
+ /fjarfestar/\n\n────────────────\nÚTSKÝR
+ ING – Hvað þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar um a
+ fkomu og fjárhagsstöðu félagsins á tilteknu tímabili. Það hjálpar
+  til við að bera rekstur saman við fyrri tímabil og meta þróun tekna
+ \, hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.heimar.is/fjarfestar/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:reitir-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270823
 DTEND;VALUE=DATE:20270824
 SUMMARY:Reitir – Uppgjör (2. ársfj. 2027)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.reitir.is
  /fjarfestar/fjarfestafrettir/2026/12/16/3422815/reitir-fj%C3%A1rhagsdagata
- l-2027
+ l-2027\n\n────────────────\nÚTSKÝRING 
+ – Hvað þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar um afkom
+ u og fjárhagsstöðu félagsins á tilteknu tímabili. Það hjálpar til
+  við að bera rekstur saman við fyrri tímabil og meta þróun tekna\, h
+ agnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.reitir.is/fjarfestar/fjarfestafrettir/2026/12/16/3422815/re
  itir-fj%C3%A1rhagsdagatal-2027
 STATUS:CONFIRMED
@@ -1094,14 +1419,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eim-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270824
 DTEND;VALUE=DATE:20270825
 SUMMARY:Eimskip – Uppgjör (2. ársfj. 2027)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  r lokun markaða. Dagsetning getur breyst.\nHeimild: https://view.news.eu.
- nasdaq.com/view?id=b096447869625a5afb0bc478c01778262&lang=en&src=listed
+ nasdaq.com/view?id=b096447869625a5afb0bc478c01778262&lang=en&src=listed\n\
+ n────────────────\nÚTSKÝRING – Hvað 
+ þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar um afkomu og fjár
+ hagsstöðu félagsins á tilteknu tímabili. Það hjálpar til við að 
+ bera rekstur saman við fyrri tímabil og meta þróun tekna\, hagnaðar\,
+  skulda og sjóðstreymis eftir því sem birt er.
 URL:https://view.news.eu.nasdaq.com/view?id=b096447869625a5afb0bc478c017782
  62&lang=en&src=listed
 STATUS:CONFIRMED
@@ -1109,28 +1439,38 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kald-h1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270824
 DTEND;VALUE=DATE:20270825
 SUMMARY:Kaldalón – Uppgjör (1. árshelmingur 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
+ rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
+ ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
+ ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
+ eymis eftir því sem birt er.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:syn-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270826
 SUMMARY:Sýn – Uppgjör (2. ársfj. 2027)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
  etur breyst.\nHeimild: https://www.globenewswire.com/news-release/2026/12/
- 23/3426697/0/is/s%C3%BDn-hf-fj%C3%A1rhagsdagatal-2027.html
+ 23/3426697/0/is/s%C3%BDn-hf-fj%C3%A1rhagsdagatal-2027.html\n\n────
+ ────────────\nÚTSKÝRING – Hvað þýðir þett
+ a?\nÁrshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu f
+ élagsins á tilteknu tímabili. Það hjálpar til við að bera rekstur 
+ saman við fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sj
+ óðstreymis eftir því sem birt er.
 URL:https://www.globenewswire.com/news-release/2026/12/23/3426697/0/is/s%C3
  %BDn-hf-fj%C3%A1rhagsdagatal-2027.html
 STATUS:CONFIRMED
@@ -1138,57 +1478,75 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:brim-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270827
 SUMMARY:Brim – Uppgjör (2. ársfj. 2027)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.brim.is/e
- n/investors
+ n/investors\n\n────────────────\nÚTSKÝRI
+ NG – Hvað þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar um af
+ komu og fjárhagsstöðu félagsins á tilteknu tímabili. Það hjálpar 
+ til við að bera rekstur saman við fyrri tímabil og meta þróun tekna\
+ , hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.brim.is/en/investors
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:icesea-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270827
 SUMMARY:Iceland Seafood – Uppgjör (2. ársfj. 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
+ rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
+ ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
+ ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
+ eymis eftir því sem birt er.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:svn-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270827
 SUMMARY:Síldarvinnslan – Uppgjör (2. ársfj. 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
+ rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
+ ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
+ ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
+ eymis eftir því sem birt er.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hamp-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270901
 SUMMARY:Hampiðjan – Uppgjör (2. ársfj. 2027)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.globenews
  wire.com/news-release/2026/12/21/3425533/0/is/hampi%C3%B0jan-hf-fj%C3%A1rh
- agsdagatal-2027.html
+ agsdagatal-2027.html\n\n────────────────\n
+ ÚTSKÝRING – Hvað þýðir þetta?\nÁrshlutauppgjör veitir upplýsin
+ gar um afkomu og fjárhagsstöðu félagsins á tilteknu tímabili. Það 
+ hjálpar til við að bera rekstur saman við fyrri tímabil og meta þró
+ un tekna\, hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.globenewswire.com/news-release/2026/12/21/3425533/0/is/hamp
  i%C3%B0jan-hf-fj%C3%A1rhagsdagatal-2027.html
 STATUS:CONFIRMED
@@ -1196,56 +1554,76 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sjova-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271021
 DTEND;VALUE=DATE:20271022
 SUMMARY:Sjóvá – Uppgjör (3. ársfj. 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
+ rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
+ ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
+ ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
+ eymis eftir því sem birt er.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:asar-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271027
 SUMMARY:Ásar – Uppgjör (3. ársfj. 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
+ rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
+ ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
+ ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
+ eymis eftir því sem birt er.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blue-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271027
 DTEND;VALUE=DATE:20271028
 SUMMARY:Bláa Lónið – Uppgjör (3. ársfj. 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
+ rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
+ ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
+ ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
+ eymis eftir því sem birt er.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:festi-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20271027
 DTEND;VALUE=DATE:20271028
 SUMMARY:Festi – Uppgjör (3. ársfj. 2027)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  r lokun markaða. Dagsetning getur breyst.\nHeimild: https://view.news.eu.
- nasdaq.com/view?id=bab3ee79bcc40e7be34b732beb30686e3&lang=is&src=listed
+ nasdaq.com/view?id=bab3ee79bcc40e7be34b732beb30686e3&lang=is&src=listed\n\
+ n────────────────\nÚTSKÝRING – Hvað 
+ þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar um afkomu og fjár
+ hagsstöðu félagsins á tilteknu tímabili. Það hjálpar til við að 
+ bera rekstur saman við fyrri tímabil og meta þróun tekna\, hagnaðar\,
+  skulda og sjóðstreymis eftir því sem birt er.
 URL:https://view.news.eu.nasdaq.com/view?id=bab3ee79bcc40e7be34b732beb30686
  e3&lang=is&src=listed
 STATUS:CONFIRMED
@@ -1253,29 +1631,37 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iceair-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20271028
 DTEND;VALUE=DATE:20271029
 SUMMARY:Icelandair – Uppgjör (3. ársfj. 2027)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
  etur breyst.\nHeimild: https://www.icelandairgroup.com/investors/sharehold
- ers
+ ers\n\n────────────────\nÚTSKÝRING – H
+ vað þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar um afkomu og 
+ fjárhagsstöðu félagsins á tilteknu tímabili. Það hjálpar til við
+  að bera rekstur saman við fyrri tímabil og meta þróun tekna\, hagna
+ ðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.icelandairgroup.com/investors/shareholders
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:reitir-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271102
 SUMMARY:Reitir – Uppgjör (3. ársfj. 2027)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.reitir.is
  /fjarfestar/fjarfestafrettir/2026/12/16/3422815/reitir-fj%C3%A1rhagsdagata
- l-2027
+ l-2027\n\n────────────────\nÚTSKÝRING 
+ – Hvað þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar um afkom
+ u og fjárhagsstöðu félagsins á tilteknu tímabili. Það hjálpar til
+  við að bera rekstur saman við fyrri tímabil og meta þróun tekna\, h
+ agnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.reitir.is/fjarfestar/fjarfestafrettir/2026/12/16/3422815/re
  itir-fj%C3%A1rhagsdagatal-2027
 STATUS:CONFIRMED
@@ -1283,55 +1669,74 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eik-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271103
 SUMMARY:Eik – Uppgjör (3. ársfj. 2027)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
- etur breyst.\nHeimild: https://www.eik.is/fjarfestar/
+ etur breyst.\nHeimild: https://www.eik.is/fjarfestar/\n\n─────
+ ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
+ nÁrshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu féla
+ gsins á tilteknu tímabili. Það hjálpar til við að bera rekstur sama
+ n við fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóð
+ streymis eftir því sem birt er.
 URL:https://www.eik.is/fjarfestar/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ocs-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271103
 DTEND;VALUE=DATE:20271104
 SUMMARY:Oculis – Uppgjör (3. ársfj. 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
+ rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
+ ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
+ ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
+ eymis eftir því sem birt er.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heimar-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20271104
 DTEND;VALUE=DATE:20271105
 SUMMARY:Heimar – Uppgjör (3. ársfj. 2027)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.heimar.is
- /fjarfestar/
+ /fjarfestar/\n\n────────────────\nÚTSKÝR
+ ING – Hvað þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar um a
+ fkomu og fjárhagsstöðu félagsins á tilteknu tímabili. Það hjálpar
+  til við að bera rekstur saman við fyrri tímabil og meta þróun tekna
+ \, hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.heimar.is/fjarfestar/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:syn-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20271104
 DTEND;VALUE=DATE:20271105
 SUMMARY:Sýn – Uppgjör (3. ársfj. 2027)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
  etur breyst.\nHeimild: https://www.globenewswire.com/news-release/2026/12/
- 23/3426697/0/is/s%C3%BDn-hf-fj%C3%A1rhagsdagatal-2027.html
+ 23/3426697/0/is/s%C3%BDn-hf-fj%C3%A1rhagsdagatal-2027.html\n\n────
+ ────────────\nÚTSKÝRING – Hvað þýðir þett
+ a?\nÁrshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu f
+ élagsins á tilteknu tímabili. Það hjálpar til við að bera rekstur 
+ saman við fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sj
+ óðstreymis eftir því sem birt er.
 URL:https://www.globenewswire.com/news-release/2026/12/23/3426697/0/is/s%C3
  %BDn-hf-fj%C3%A1rhagsdagatal-2027.html
 STATUS:CONFIRMED
@@ -1339,28 +1744,37 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kald-q3-2027-trading@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271105
 DTEND;VALUE=DATE:20271106
 SUMMARY:Kaldalón – Rekstraruppfærsla (3. ársfj. 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nRe
+ kstraruppfærsla veitir upplýsingar um framvindu rekstrar og valda rekstr
+ arvísa. Hún er ekki endilega fullbúinn árshlutareikningur og getur haf
+ t takmarkaðra umfang en hefðbundið fjárhagsuppgjör.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eim-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20271109
 DTEND;VALUE=DATE:20271110
 SUMMARY:Eimskip – Uppgjör (3. ársfj. 2027)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  r lokun markaða. Dagsetning getur breyst.\nHeimild: https://view.news.eu.
- nasdaq.com/view?id=b096447869625a5afb0bc478c01778262&lang=en&src=listed
+ nasdaq.com/view?id=b096447869625a5afb0bc478c01778262&lang=en&src=listed\n\
+ n────────────────\nÚTSKÝRING – Hvað 
+ þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar um afkomu og fjár
+ hagsstöðu félagsins á tilteknu tímabili. Það hjálpar til við að 
+ bera rekstur saman við fyrri tímabil og meta þróun tekna\, hagnaðar\,
+  skulda og sjóðstreymis eftir því sem birt er.
 URL:https://view.news.eu.nasdaq.com/view?id=b096447869625a5afb0bc478c017782
  62&lang=en&src=listed
 STATUS:CONFIRMED
@@ -1368,71 +1782,94 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:alvo-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271110
 DTEND;VALUE=DATE:20271111
 SUMMARY:Alvotech – Uppgjör (3. ársfj. 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
+ rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
+ ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
+ ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
+ eymis eftir því sem birt er.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:amrq-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271111
 DTEND;VALUE=DATE:20271112
 SUMMARY:Amaroq – Uppgjör (3. ársfj. 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
+ rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
+ ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
+ ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
+ eymis eftir því sem birt er.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:icesea-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271118
 SUMMARY:Iceland Seafood – Uppgjör (3. ársfj. 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal
+ tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
+ rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
+ ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
+ ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
+ eymis eftir því sem birt er.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:brim-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20271118
 DTEND;VALUE=DATE:20271119
 SUMMARY:Brim – Uppgjör (3. ársfj. 2027)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.brim.is/e
- n/investors
+ n/investors\n\n────────────────\nÚTSKÝRI
+ NG – Hvað þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar um af
+ komu og fjárhagsstöðu félagsins á tilteknu tímabili. Það hjálpar 
+ til við að bera rekstur saman við fyrri tímabil og meta þróun tekna\
+ , hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.brim.is/en/investors
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hamp-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20271118
 DTEND;VALUE=DATE:20271119
 SUMMARY:Hampiðjan – Uppgjör (3. ársfj. 2027)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  r lokun markaða. Dagsetning getur breyst.\nHeimild: https://www.globenews
  wire.com/news-release/2026/12/21/3425533/0/is/hampi%C3%B0jan-hf-fj%C3%A1rh
- agsdagatal-2027.html
+ agsdagatal-2027.html\n\n────────────────\n
+ ÚTSKÝRING – Hvað þýðir þetta?\nÁrshlutauppgjör veitir upplýsin
+ gar um afkomu og fjárhagsstöðu félagsins á tilteknu tímabili. Það 
+ hjálpar til við að bera rekstur saman við fyrri tímabil og meta þró
+ un tekna\, hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.globenewswire.com/news-release/2026/12/21/3425533/0/is/hamp
  i%C3%B0jan-hf-fj%C3%A1rhagsdagatal-2027.html
 STATUS:CONFIRMED
@@ -1468,14 +1905,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:festi-q4-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20280202
 DTEND;VALUE=DATE:20280203
 SUMMARY:Festi – Ársuppgjör 2027
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  a\; dagsetning getur breyst.\nHeimild: https://view.news.eu.nasdaq.com/vie
- w?id=bab3ee79bcc40e7be34b732beb30686e3&lang=is&src=listed
+ w?id=bab3ee79bcc40e7be34b732beb30686e3&lang=is&src=listed\n\n────
+ ────────────\nÚTSKÝRING – Hvað þýðir þett
+ a?\nÍ ársuppgjöri eru birtar fjárhagsupplýsingar um liðið reiknings
+ ár\, eftir atvikum ásamt niðurstöðu fjórða ársfjórðungs. Þar m
+ á meðal annars meta tekjur\, afkomu\, eignir\, skuldir og eigið fé. Ar
+ ðgreiðslutillaga kann að fylgja en er ekki sjálfkrafa samþykkt.
 URL:https://view.news.eu.nasdaq.com/view?id=bab3ee79bcc40e7be34b732beb30686
  e3&lang=is&src=listed
 STATUS:CONFIRMED
@@ -1483,14 +1925,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eim-fy2027-management@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20280203
 DTEND;VALUE=DATE:20280204
 SUMMARY:Eimskip – Stjórnendauppgjör 2027
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  a\; dagsetning getur breyst.\nHeimild: https://view.news.eu.nasdaq.com/vie
- w?id=b096447869625a5afb0bc478c01778262&lang=en&src=listed
+ w?id=b096447869625a5afb0bc478c01778262&lang=en&src=listed\n\n────
+ ────────────\nÚTSKÝRING – Hvað þýðir þett
+ a?\nStjórnendauppgjör gefur upplýsingar um afkomu tímabilsins á grund
+ velli stjórnendaupplýsinga. Það er aðgreint frá birtingu formlegs á
+ rs- eða árshlutareiknings\; nánari fjárhagsupplýsingar geta komið fr
+ am síðar.
 URL:https://view.news.eu.nasdaq.com/view?id=b096447869625a5afb0bc478c017782
  62&lang=en&src=listed
 STATUS:CONFIRMED
@@ -1498,54 +1945,77 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heimar-q4-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20280210
 DTEND;VALUE=DATE:20280211
 SUMMARY:Heimar – Ársuppgjör 2027
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
- a\; dagsetning getur breyst.\nHeimild: https://www.heimar.is/fjarfestar/
+ a\; dagsetning getur breyst.\nHeimild: https://www.heimar.is/fjarfestar/\n
+ \n────────────────\nÚTSKÝRING – Hvað 
+ þýðir þetta?\nÍ ársuppgjöri eru birtar fjárhagsupplýsingar um li
+ ðið reikningsár\, eftir atvikum ásamt niðurstöðu fjórða ársfjór
+ ðungs. Þar má meðal annars meta tekjur\, afkomu\, eignir\, skuldir og 
+ eigið fé. Arðgreiðslutillaga kann að fylgja en er ekki sjálfkrafa sa
+ mþykkt.
 URL:https://www.heimar.is/fjarfestar/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iceair-q4-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20280210
 DTEND;VALUE=DATE:20280211
 SUMMARY:Icelandair – Ársuppgjör 2027
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  a\; dagsetning getur breyst.\nHeimild: https://www.icelandairgroup.com/inv
- estors/shareholders
+ estors/shareholders\n\n────────────────\n
+ ÚTSKÝRING – Hvað þýðir þetta?\nÍ ársuppgjöri eru birtar fjárh
+ agsupplýsingar um liðið reikningsár\, eftir atvikum ásamt niðurstö
+ ðu fjórða ársfjórðungs. Þar má meðal annars meta tekjur\, afkomu\
+ , eignir\, skuldir og eigið fé. Arðgreiðslutillaga kann að fylgja en 
+ er ekki sjálfkrafa samþykkt.
 URL:https://www.icelandairgroup.com/investors/shareholders
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eik-q4-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20280214
 DTEND;VALUE=DATE:20280215
 SUMMARY:Eik – Ársuppgjör 2027
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
- a\; dagsetning getur breyst.\nHeimild: https://www.eik.is/fjarfestar/
+ a\; dagsetning getur breyst.\nHeimild: https://www.eik.is/fjarfestar/\n\n
+ ────────────────\nÚTSKÝRING – Hvað þ
+ ýðir þetta?\nÍ ársuppgjöri eru birtar fjárhagsupplýsingar um liði
+ ð reikningsár\, eftir atvikum ásamt niðurstöðu fjórða ársfjórðu
+ ngs. Þar má meðal annars meta tekjur\, afkomu\, eignir\, skuldir og eig
+ ið fé. Arðgreiðslutillaga kann að fylgja en er ekki sjálfkrafa samþ
+ ykkt.
 URL:https://www.eik.is/fjarfestar/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:reitir-q4-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20280214
 DTEND;VALUE=DATE:20280215
 SUMMARY:Reitir – Ársuppgjör 2027
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  a\; dagsetning getur breyst.\nHeimild: https://www.reitir.is/fjarfestar/fj
- arfestafrettir/2026/12/16/3422815/reitir-fj%C3%A1rhagsdagatal-2027
+ arfestafrettir/2026/12/16/3422815/reitir-fj%C3%A1rhagsdagatal-2027\n\n─
+ ───────────────\nÚTSKÝRING – Hvað þý
+ ðir þetta?\nÍ ársuppgjöri eru birtar fjárhagsupplýsingar um liðið
+  reikningsár\, eftir atvikum ásamt niðurstöðu fjórða ársfjórðung
+ s. Þar má meðal annars meta tekjur\, afkomu\, eignir\, skuldir og eigi
+ ð fé. Arðgreiðslutillaga kann að fylgja en er ekki sjálfkrafa samþy
+ kkt.
 URL:https://www.reitir.is/fjarfestar/fjarfestafrettir/2026/12/16/3422815/re
  itir-fj%C3%A1rhagsdagatal-2027
 STATUS:CONFIRMED
@@ -1553,27 +2023,39 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:brim-q4-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20280224
 DTEND;VALUE=DATE:20280225
 SUMMARY:Brim – Ársuppgjör 2027
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
- a\; dagsetning getur breyst.\nHeimild: https://www.brim.is/en/investors
+ a\; dagsetning getur breyst.\nHeimild: https://www.brim.is/en/investors\n\
+ n────────────────\nÚTSKÝRING – Hvað 
+ þýðir þetta?\nÍ ársuppgjöri eru birtar fjárhagsupplýsingar um li
+ ðið reikningsár\, eftir atvikum ásamt niðurstöðu fjórða ársfjór
+ ðungs. Þar má meðal annars meta tekjur\, afkomu\, eignir\, skuldir og 
+ eigið fé. Arðgreiðslutillaga kann að fylgja en er ekki sjálfkrafa sa
+ mþykkt.
 URL:https://www.brim.is/en/investors
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:syn-q4-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20280224
 DTEND;VALUE=DATE:20280225
 SUMMARY:Sýn – Ársuppgjör 2027
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  a\; dagsetning getur breyst.\nHeimild: https://www.globenewswire.com/news-
  release/2026/12/23/3426697/0/is/s%C3%BDn-hf-fj%C3%A1rhagsdagatal-2027.html
+ \n\n────────────────\nÚTSKÝRING – Hva
+ ð þýðir þetta?\nÍ ársuppgjöri eru birtar fjárhagsupplýsingar um 
+ liðið reikningsár\, eftir atvikum ásamt niðurstöðu fjórða ársfj
+ órðungs. Þar má meðal annars meta tekjur\, afkomu\, eignir\, skuldir 
+ og eigið fé. Arðgreiðslutillaga kann að fylgja en er ekki sjálfkrafa
+  samþykkt.
 URL:https://www.globenewswire.com/news-release/2026/12/23/3426697/0/is/s%C3
  %BDn-hf-fj%C3%A1rhagsdagatal-2027.html
 STATUS:CONFIRMED
@@ -1581,14 +2063,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eim-q4-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20280302
 DTEND;VALUE=DATE:20280303
 SUMMARY:Eimskip – Ársuppgjör 2027
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  a\; dagsetning getur breyst.\nHeimild: https://view.news.eu.nasdaq.com/vie
- w?id=b096447869625a5afb0bc478c01778262&lang=en&src=listed
+ w?id=b096447869625a5afb0bc478c01778262&lang=en&src=listed\n\n────
+ ────────────\nÚTSKÝRING – Hvað þýðir þett
+ a?\nÍ ársuppgjöri eru birtar fjárhagsupplýsingar um liðið reiknings
+ ár\, eftir atvikum ásamt niðurstöðu fjórða ársfjórðungs. Þar m
+ á meðal annars meta tekjur\, afkomu\, eignir\, skuldir og eigið fé. Ar
+ ðgreiðslutillaga kann að fylgja en er ekki sjálfkrafa samþykkt.
 URL:https://view.news.eu.nasdaq.com/view?id=b096447869625a5afb0bc478c017782
  62&lang=en&src=listed
 STATUS:CONFIRMED
@@ -1596,14 +2083,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:festi-agm-2028@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20280302
 DTEND;VALUE=DATE:20280303
 SUMMARY:Festi – Aðalfundur 2028
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  a\; dagsetning getur breyst.\nHeimild: https://view.news.eu.nasdaq.com/vie
- w?id=bab3ee79bcc40e7be34b732beb30686e3&lang=is&src=listed
+ w?id=bab3ee79bcc40e7be34b732beb30686e3&lang=is&src=listed\n\n────
+ ────────────\nÚTSKÝRING – Hvað þýðir þett
+ a?\nAðalfundur er formlegur fundur hluthafa þar sem meðal annars er fja
+ llað um ársreikning\, stjórnarkjör og ráðstöfun hagnaðar. Ef lagt 
+ er til að greiða arð er hann afgreiddur samkvæmt dagskrá fundarins\; 
+ fundardagurinn einn staðfestir ekki arðgreiðslu.
 URL:https://view.news.eu.nasdaq.com/view?id=bab3ee79bcc40e7be34b732beb30686
  e3&lang=is&src=listed
 STATUS:CONFIRMED
@@ -1611,15 +2103,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hamp-q4-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20280302
 DTEND;VALUE=DATE:20280303
 SUMMARY:Hampiðjan – Ársuppgjör 2027
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  a\; dagsetning getur breyst.\nHeimild: https://www.globenewswire.com/news-
  release/2026/12/21/3425533/0/is/hampi%C3%B0jan-hf-fj%C3%A1rhagsdagatal-202
- 7.html
+ 7.html\n\n────────────────\nÚTSKÝRING 
+ – Hvað þýðir þetta?\nÍ ársuppgjöri eru birtar fjárhagsupplýsin
+ gar um liðið reikningsár\, eftir atvikum ásamt niðurstöðu fjórða 
+ ársfjórðungs. Þar má meðal annars meta tekjur\, afkomu\, eignir\, sk
+ uldir og eigið fé. Arðgreiðslutillaga kann að fylgja en er ekki sjál
+ fkrafa samþykkt.
 URL:https://www.globenewswire.com/news-release/2026/12/21/3425533/0/is/hamp
  i%C3%B0jan-hf-fj%C3%A1rhagsdagatal-2027.html
 STATUS:CONFIRMED
@@ -1627,40 +2124,55 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eik-agm-2028@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20280309
 DTEND;VALUE=DATE:20280310
 SUMMARY:Eik – Aðalfundur 2028
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
- a\; dagsetning getur breyst.\nHeimild: https://www.eik.is/fjarfestar/
+ a\; dagsetning getur breyst.\nHeimild: https://www.eik.is/fjarfestar/\n\n
+ ────────────────\nÚTSKÝRING – Hvað þ
+ ýðir þetta?\nAðalfundur er formlegur fundur hluthafa þar sem meðal a
+ nnars er fjallað um ársreikning\, stjórnarkjör og ráðstöfun hagnað
+ ar. Ef lagt er til að greiða arð er hann afgreiddur samkvæmt dagskrá 
+ fundarins\; fundardagurinn einn staðfestir ekki arðgreiðslu.
 URL:https://www.eik.is/fjarfestar/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heimar-agm-2028@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20280309
 DTEND;VALUE=DATE:20280310
 SUMMARY:Heimar – Aðalfundur 2028
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
- a\; dagsetning getur breyst.\nHeimild: https://www.heimar.is/fjarfestar/
+ a\; dagsetning getur breyst.\nHeimild: https://www.heimar.is/fjarfestar/\n
+ \n────────────────\nÚTSKÝRING – Hvað 
+ þýðir þetta?\nAðalfundur er formlegur fundur hluthafa þar sem meðal
+  annars er fjallað um ársreikning\, stjórnarkjör og ráðstöfun hagna
+ ðar. Ef lagt er til að greiða arð er hann afgreiddur samkvæmt dagskr
+ á fundarins\; fundardagurinn einn staðfestir ekki arðgreiðslu.
 URL:https://www.heimar.is/fjarfestar/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:reitir-agm-2028@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20280315
 DTEND;VALUE=DATE:20280316
 SUMMARY:Reitir – Aðalfundur 2028
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  a\; dagsetning getur breyst.\nHeimild: https://www.reitir.is/fjarfestar/fj
- arfestafrettir/2026/12/16/3422815/reitir-fj%C3%A1rhagsdagatal-2027
+ arfestafrettir/2026/12/16/3422815/reitir-fj%C3%A1rhagsdagatal-2027\n\n─
+ ───────────────\nÚTSKÝRING – Hvað þý
+ ðir þetta?\nAðalfundur er formlegur fundur hluthafa þar sem meðal ann
+ ars er fjallað um ársreikning\, stjórnarkjör og ráðstöfun hagnaðar
+ . Ef lagt er til að greiða arð er hann afgreiddur samkvæmt dagskrá fu
+ ndarins\; fundardagurinn einn staðfestir ekki arðgreiðslu.
 URL:https://www.reitir.is/fjarfestar/fjarfestafrettir/2026/12/16/3422815/re
  itir-fj%C3%A1rhagsdagatal-2027
 STATUS:CONFIRMED
@@ -1668,14 +2180,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eim-agm-2028@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20280323
 DTEND;VALUE=DATE:20280324
 SUMMARY:Eimskip – Aðalfundur 2028
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  a\; dagsetning getur breyst.\nHeimild: https://view.news.eu.nasdaq.com/vie
- w?id=b096447869625a5afb0bc478c01778262&lang=en&src=listed
+ w?id=b096447869625a5afb0bc478c01778262&lang=en&src=listed\n\n────
+ ────────────\nÚTSKÝRING – Hvað þýðir þett
+ a?\nAðalfundur er formlegur fundur hluthafa þar sem meðal annars er fja
+ llað um ársreikning\, stjórnarkjör og ráðstöfun hagnaðar. Ef lagt 
+ er til að greiða arð er hann afgreiddur samkvæmt dagskrá fundarins\; 
+ fundardagurinn einn staðfestir ekki arðgreiðslu.
 URL:https://view.news.eu.nasdaq.com/view?id=b096447869625a5afb0bc478c017782
  62&lang=en&src=listed
 STATUS:CONFIRMED
@@ -1683,15 +2200,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hamp-agm-2028@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20280324
 DTEND;VALUE=DATE:20280325
 SUMMARY:Hampiðjan – Aðalfundur 2028
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  a\; dagsetning getur breyst.\nHeimild: https://www.globenewswire.com/news-
  release/2026/12/21/3425533/0/is/hampi%C3%B0jan-hf-fj%C3%A1rhagsdagatal-202
- 7.html
+ 7.html\n\n────────────────\nÚTSKÝRING 
+ – Hvað þýðir þetta?\nAðalfundur er formlegur fundur hluthafa þar 
+ sem meðal annars er fjallað um ársreikning\, stjórnarkjör og ráðst
+ öfun hagnaðar. Ef lagt er til að greiða arð er hann afgreiddur samkv
+ æmt dagskrá fundarins\; fundardagurinn einn staðfestir ekki arðgreiðs
+ lu.
 URL:https://www.globenewswire.com/news-release/2026/12/21/3425533/0/is/hamp
  i%C3%B0jan-hf-fj%C3%A1rhagsdagatal-2027.html
 STATUS:CONFIRMED
@@ -1699,14 +2221,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:syn-agm-2028@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20280324
 DTEND;VALUE=DATE:20280325
 SUMMARY:Sýn – Aðalfundur 2028
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  a\; dagsetning getur breyst.\nHeimild: https://www.globenewswire.com/news-
  release/2026/12/23/3426697/0/is/s%C3%BDn-hf-fj%C3%A1rhagsdagatal-2027.html
+ \n\n────────────────\nÚTSKÝRING – Hva
+ ð þýðir þetta?\nAðalfundur er formlegur fundur hluthafa þar sem me
+ ðal annars er fjallað um ársreikning\, stjórnarkjör og ráðstöfun h
+ agnaðar. Ef lagt er til að greiða arð er hann afgreiddur samkvæmt dag
+ skrá fundarins\; fundardagurinn einn staðfestir ekki arðgreiðslu.
 URL:https://www.globenewswire.com/news-release/2026/12/23/3426697/0/is/s%C3
  %BDn-hf-fj%C3%A1rhagsdagatal-2027.html
 STATUS:CONFIRMED

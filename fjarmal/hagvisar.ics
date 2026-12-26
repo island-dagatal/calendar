@@ -8,881 +8,1124 @@ X-WR-TIMEZONE:Atlantic/Reykjavik
 X-APPLE-CALENDAR-COLOR:#9360CC
 BEGIN:VEVENT
 UID:hag-trade-2027-1@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270108T090000Z
 SUMMARY:Hagstofan – Vöruviðskipti – nóvember 2026 og bráðabirgðat
  ölur desember 2026
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVöruviðskipti mæla v
+ erðmæti innflutnings og útflutnings á vörum. Mismunur útflutnings og
+  innflutnings myndar vöruskiptajöfnuð\; þjónustuviðskipti eru ekki m
+ eðtalin í þessum mælikvarða.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-wages-2026-12@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270122T090000Z
 SUMMARY:Hagstofan – Launavísitala – desember 2026
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nLaunavísitala mælir b
+ reytingar á launum fyrir sambærilega vinnu yfir tíma. Samanburður við
+  verðbólgu gefur vísbendingu um þróun kaupmáttar.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-cpi-2027-01@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270128T090000Z
 SUMMARY:Hagstofan – Vísitala neysluverðs – janúar 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala neysluverðs 
+ mælir breytingar á verði vöru og þjónustu sem heimili kaupa. Tólf m
+ ánaða breyting vísitölunnar er algengur mælikvarði á verðbólgu\; 
+ vísitalan hefur einnig áhrif á verðtryggðar fjárhæðir.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-labor-2026-12@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270129T090000Z
 SUMMARY:Hagstofan – Vinnumarkaður – desember 2026
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVinnumarkaðstölur lý
+ sa meðal annars atvinnuþátttöku\, fjölda starfandi og atvinnuleysi. 
+ Þær gefa vísbendingar um stöðu og þróun vinnumarkaðarins.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-trade-2027-2@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270129T090000Z
 SUMMARY:Hagstofan – Vöruviðskipti – desember 2026
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVöruviðskipti mæla v
+ erðmæti innflutnings og útflutnings á vörum. Mismunur útflutnings og
+  innflutnings myndar vöruskiptajöfnuð\; þjónustuviðskipti eru ekki m
+ eðtalin í þessum mælikvarða.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-trade-2027-3@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270208T090000Z
 SUMMARY:Hagstofan – Vöruviðskipti – janúar 2027 (bráðabirgðatölu
  r)
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVöruviðskipti mæla v
+ erðmæti innflutnings og útflutnings á vörum. Mismunur útflutnings og
+  innflutnings myndar vöruskiptajöfnuð\; þjónustuviðskipti eru ekki m
+ eðtalin í þessum mælikvarða.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-wages-2027-01@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270222T090000Z
 SUMMARY:Hagstofan – Launavísitala – janúar 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nLaunavísitala mælir b
+ reytingar á launum fyrir sambærilega vinnu yfir tíma. Samanburður við
+  verðbólgu gefur vísbendingu um þróun kaupmáttar.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-labor-2027-01@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270224T090000Z
 SUMMARY:Hagstofan – Vinnumarkaður – janúar 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVinnumarkaðstölur lý
+ sa meðal annars atvinnuþátttöku\, fjölda starfandi og atvinnuleysi. 
+ Þær gefa vísbendingar um stöðu og þróun vinnumarkaðarins.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-cpi-2027-02@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270225T090000Z
 SUMMARY:Hagstofan – Vísitala neysluverðs – febrúar 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala neysluverðs 
+ mælir breytingar á verði vöru og þjónustu sem heimili kaupa. Tólf m
+ ánaða breyting vísitölunnar er algengur mælikvarði á verðbólgu\; 
+ vísitalan hefur einnig áhrif á verðtryggðar fjárhæðir.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-gdp-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270226T090000Z
 SUMMARY:Hagstofan – Þjóðhagsreikningar – 2026
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nÞjóðhagsreikningar l
+ ýsa umfangi og þróun hagkerfisins. Landsframleiðsla\, einkaneysla\, fj
+ árfesting og utanríkisviðskipti eru meðal þeirra stærða sem þar ko
+ ma fram. Breyting landsframleiðslu að raunvirði er mælikvarði á hagv
+ öxt.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-trade-2027-4@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270226T090000Z
 SUMMARY:Hagstofan – Vöruviðskipti – janúar 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVöruviðskipti mæla v
+ erðmæti innflutnings og útflutnings á vörum. Mismunur útflutnings og
+  innflutnings myndar vöruskiptajöfnuð\; þjónustuviðskipti eru ekki m
+ eðtalin í þessum mælikvarða.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-trade-2027-5@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270308T090000Z
 SUMMARY:Hagstofan – Vöruviðskipti – febrúar 2027 (bráðabirgðatöl
  ur)
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVöruviðskipti mæla v
+ erðmæti innflutnings og útflutnings á vörum. Mismunur útflutnings og
+  innflutnings myndar vöruskiptajöfnuð\; þjónustuviðskipti eru ekki m
+ eðtalin í þessum mælikvarða.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-government-2026-est@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270317T090000Z
 SUMMARY:Hagstofan – Fjármál hins opinbera – 2026 (áætlun)
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nTölurnar lýsa fjárm
+ álum hins opinbera\, meðal annars tekjum\, útgjöldum og afkomu. Þær 
+ nýtast til að meta ríkisfjármál og fjármál sveitarfélaga í heild.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-wages-2027-02@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270319T090000Z
 SUMMARY:Hagstofan – Launavísitala – febrúar 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nLaunavísitala mælir b
+ reytingar á launum fyrir sambærilega vinnu yfir tíma. Samanburður við
+  verðbólgu gefur vísbendingu um þróun kaupmáttar.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-cpi-2027-03@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270324T090000Z
 SUMMARY:Hagstofan – Vísitala neysluverðs – mars 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala neysluverðs 
+ mælir breytingar á verði vöru og þjónustu sem heimili kaupa. Tólf m
+ ánaða breyting vísitölunnar er algengur mælikvarði á verðbólgu\; 
+ vísitalan hefur einnig áhrif á verðtryggðar fjárhæðir.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-labor-2027-02@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270324T090000Z
 SUMMARY:Hagstofan – Vinnumarkaður – febrúar 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVinnumarkaðstölur lý
+ sa meðal annars atvinnuþátttöku\, fjölda starfandi og atvinnuleysi. 
+ Þær gefa vísbendingar um stöðu og þróun vinnumarkaðarins.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-trade-2027-6@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270331T090000Z
 SUMMARY:Hagstofan – Vöruviðskipti – febrúar 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVöruviðskipti mæla v
+ erðmæti innflutnings og útflutnings á vörum. Mismunur útflutnings og
+  innflutnings myndar vöruskiptajöfnuð\; þjónustuviðskipti eru ekki m
+ eðtalin í þessum mælikvarða.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-trade-2027-7@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270407T090000Z
 SUMMARY:Hagstofan – Vöruviðskipti – mars 2027 (bráðabirgðatölur)
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVöruviðskipti mæla v
+ erðmæti innflutnings og útflutnings á vörum. Mismunur útflutnings og
+  innflutnings myndar vöruskiptajöfnuð\; þjónustuviðskipti eru ekki m
+ eðtalin í þessum mælikvarða.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-labor-2027-03@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270421T090000Z
 SUMMARY:Hagstofan – Vinnumarkaður – mars 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVinnumarkaðstölur lý
+ sa meðal annars atvinnuþátttöku\, fjölda starfandi og atvinnuleysi. 
+ Þær gefa vísbendingar um stöðu og þróun vinnumarkaðarins.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-wages-2027-03@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270421T090000Z
 SUMMARY:Hagstofan – Launavísitala – mars 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nLaunavísitala mælir b
+ reytingar á launum fyrir sambærilega vinnu yfir tíma. Samanburður við
+  verðbólgu gefur vísbendingu um þróun kaupmáttar.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-cpi-2027-04@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270429T090000Z
 SUMMARY:Hagstofan – Vísitala neysluverðs – apríl 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala neysluverðs 
+ mælir breytingar á verði vöru og þjónustu sem heimili kaupa. Tólf m
+ ánaða breyting vísitölunnar er algengur mælikvarði á verðbólgu\; 
+ vísitalan hefur einnig áhrif á verðtryggðar fjárhæðir.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-trade-2027-8@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270430T090000Z
 SUMMARY:Hagstofan – Vöruviðskipti – mars 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVöruviðskipti mæla v
+ erðmæti innflutnings og útflutnings á vörum. Mismunur útflutnings og
+  innflutnings myndar vöruskiptajöfnuð\; þjónustuviðskipti eru ekki m
+ eðtalin í þessum mælikvarða.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-trade-2027-9@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270507T090000Z
 SUMMARY:Hagstofan – Vöruviðskipti – apríl 2027 (bráðabirgðatölur
  )
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVöruviðskipti mæla v
+ erðmæti innflutnings og útflutnings á vörum. Mismunur útflutnings og
+  innflutnings myndar vöruskiptajöfnuð\; þjónustuviðskipti eru ekki m
+ eðtalin í þessum mælikvarða.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-wages-2027-04@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270521T090000Z
 SUMMARY:Hagstofan – Launavísitala – apríl 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nLaunavísitala mælir b
+ reytingar á launum fyrir sambærilega vinnu yfir tíma. Samanburður við
+  verðbólgu gefur vísbendingu um þróun kaupmáttar.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-labor-2027-04@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270527T090000Z
 SUMMARY:Hagstofan – Vinnumarkaður – apríl 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVinnumarkaðstölur lý
+ sa meðal annars atvinnuþátttöku\, fjölda starfandi og atvinnuleysi. 
+ Þær gefa vísbendingar um stöðu og þróun vinnumarkaðarins.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-cpi-2027-05@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270528T090000Z
 SUMMARY:Hagstofan – Vísitala neysluverðs – maí 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala neysluverðs 
+ mælir breytingar á verði vöru og þjónustu sem heimili kaupa. Tólf m
+ ánaða breyting vísitölunnar er algengur mælikvarði á verðbólgu\; 
+ vísitalan hefur einnig áhrif á verðtryggðar fjárhæðir.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-gdp-2027-q1@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270531T090000Z
 SUMMARY:Hagstofan – Þjóðhagsreikningar – 1. ársfj. 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nÞjóðhagsreikningar l
+ ýsa umfangi og þróun hagkerfisins. Landsframleiðsla\, einkaneysla\, fj
+ árfesting og utanríkisviðskipti eru meðal þeirra stærða sem þar ko
+ ma fram. Breyting landsframleiðslu að raunvirði er mælikvarði á hagv
+ öxt.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-trade-2027-10@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270531T090000Z
 SUMMARY:Hagstofan – Vöruviðskipti – apríl 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVöruviðskipti mæla v
+ erðmæti innflutnings og útflutnings á vörum. Mismunur útflutnings og
+  innflutnings myndar vöruskiptajöfnuð\; þjónustuviðskipti eru ekki m
+ eðtalin í þessum mælikvarða.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-trade-2027-11@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270607T090000Z
 SUMMARY:Hagstofan – Vöruviðskipti – maí 2027 (bráðabirgðatölur)
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVöruviðskipti mæla v
+ erðmæti innflutnings og útflutnings á vörum. Mismunur útflutnings og
+  innflutnings myndar vöruskiptajöfnuð\; þjónustuviðskipti eru ekki m
+ eðtalin í þessum mælikvarða.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-government-2027-q1@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270615T090000Z
 SUMMARY:Hagstofan – Fjármál hins opinbera – 1. ársfj. 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nTölurnar lýsa fjárm
+ álum hins opinbera\, meðal annars tekjum\, útgjöldum og afkomu. Þær 
+ nýtast til að meta ríkisfjármál og fjármál sveitarfélaga í heild.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-wages-2027-05@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270623T090000Z
 SUMMARY:Hagstofan – Launavísitala – maí 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nLaunavísitala mælir b
+ reytingar á launum fyrir sambærilega vinnu yfir tíma. Samanburður við
+  verðbólgu gefur vísbendingu um þróun kaupmáttar.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-labor-2027-05@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270628T090000Z
 SUMMARY:Hagstofan – Vinnumarkaður – maí 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVinnumarkaðstölur lý
+ sa meðal annars atvinnuþátttöku\, fjölda starfandi og atvinnuleysi. 
+ Þær gefa vísbendingar um stöðu og þróun vinnumarkaðarins.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-cpi-2027-06@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270629T090000Z
 SUMMARY:Hagstofan – Vísitala neysluverðs – júní 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala neysluverðs 
+ mælir breytingar á verði vöru og þjónustu sem heimili kaupa. Tólf m
+ ánaða breyting vísitölunnar er algengur mælikvarði á verðbólgu\; 
+ vísitalan hefur einnig áhrif á verðtryggðar fjárhæðir.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-trade-2027-12@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270630T090000Z
 SUMMARY:Hagstofan – Vöruviðskipti – maí 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVöruviðskipti mæla v
+ erðmæti innflutnings og útflutnings á vörum. Mismunur útflutnings og
+  innflutnings myndar vöruskiptajöfnuð\; þjónustuviðskipti eru ekki m
+ eðtalin í þessum mælikvarða.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-trade-2027-13@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270707T090000Z
 SUMMARY:Hagstofan – Vöruviðskipti – júní 2027 (bráðabirgðatölur
  )
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVöruviðskipti mæla v
+ erðmæti innflutnings og útflutnings á vörum. Mismunur útflutnings og
+  innflutnings myndar vöruskiptajöfnuð\; þjónustuviðskipti eru ekki m
+ eðtalin í þessum mælikvarða.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-cpi-2027-07@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270722T090000Z
 SUMMARY:Hagstofan – Vísitala neysluverðs – júlí 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala neysluverðs 
+ mælir breytingar á verði vöru og þjónustu sem heimili kaupa. Tólf m
+ ánaða breyting vísitölunnar er algengur mælikvarði á verðbólgu\; 
+ vísitalan hefur einnig áhrif á verðtryggðar fjárhæðir.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-wages-2027-06@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270722T090000Z
 SUMMARY:Hagstofan – Launavísitala – júní 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nLaunavísitala mælir b
+ reytingar á launum fyrir sambærilega vinnu yfir tíma. Samanburður við
+  verðbólgu gefur vísbendingu um þróun kaupmáttar.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-labor-2027-06@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270728T090000Z
 SUMMARY:Hagstofan – Vinnumarkaður – júní 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVinnumarkaðstölur lý
+ sa meðal annars atvinnuþátttöku\, fjölda starfandi og atvinnuleysi. 
+ Þær gefa vísbendingar um stöðu og þróun vinnumarkaðarins.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-trade-2027-jun-jul@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270809T090000Z
 SUMMARY:Hagstofan – Vöruviðskipti – júní 2027 og bráðabirgðatöl
  ur júlí 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVöruviðskipti mæla v
+ erðmæti innflutnings og útflutnings á vörum. Mismunur útflutnings og
+  innflutnings myndar vöruskiptajöfnuð\; þjónustuviðskipti eru ekki m
+ eðtalin í þessum mælikvarða.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-wages-2027-07@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270823T090000Z
 SUMMARY:Hagstofan – Launavísitala – júlí 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nLaunavísitala mælir b
+ reytingar á launum fyrir sambærilega vinnu yfir tíma. Samanburður við
+  verðbólgu gefur vísbendingu um þróun kaupmáttar.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-labor-2027-07@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270825T090000Z
 SUMMARY:Hagstofan – Vinnumarkaður – júlí 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVinnumarkaðstölur lý
+ sa meðal annars atvinnuþátttöku\, fjölda starfandi og atvinnuleysi. 
+ Þær gefa vísbendingar um stöðu og þróun vinnumarkaðarins.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-cpi-2027-08@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270830T090000Z
 SUMMARY:Hagstofan – Vísitala neysluverðs – ágúst 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala neysluverðs 
+ mælir breytingar á verði vöru og þjónustu sem heimili kaupa. Tólf m
+ ánaða breyting vísitölunnar er algengur mælikvarði á verðbólgu\; 
+ vísitalan hefur einnig áhrif á verðtryggðar fjárhæðir.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-gdp-2027-q2@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270831T090000Z
 SUMMARY:Hagstofan – Þjóðhagsreikningar – 2. ársfj. 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nÞjóðhagsreikningar l
+ ýsa umfangi og þróun hagkerfisins. Landsframleiðsla\, einkaneysla\, fj
+ árfesting og utanríkisviðskipti eru meðal þeirra stærða sem þar ko
+ ma fram. Breyting landsframleiðslu að raunvirði er mælikvarði á hagv
+ öxt.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-trade-2027-14@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270831T090000Z
 SUMMARY:Hagstofan – Vöruviðskipti – júlí 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVöruviðskipti mæla v
+ erðmæti innflutnings og útflutnings á vörum. Mismunur útflutnings og
+  innflutnings myndar vöruskiptajöfnuð\; þjónustuviðskipti eru ekki m
+ eðtalin í þessum mælikvarða.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-trade-2027-15@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270907T090000Z
 SUMMARY:Hagstofan – Vöruviðskipti – ágúst 2027 (bráðabirgðatölu
  r)
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVöruviðskipti mæla v
+ erðmæti innflutnings og útflutnings á vörum. Mismunur útflutnings og
+  innflutnings myndar vöruskiptajöfnuð\; þjónustuviðskipti eru ekki m
+ eðtalin í þessum mælikvarða.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-government-2026-revised@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270916T090000Z
 SUMMARY:Hagstofan – Fjármál hins opinbera – 2026 (endurskoðun)
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nTölurnar lýsa fjárm
+ álum hins opinbera\, meðal annars tekjum\, útgjöldum og afkomu. Þær 
+ nýtast til að meta ríkisfjármál og fjármál sveitarfélaga í heild.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-government-2027-q2@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270916T090000Z
 SUMMARY:Hagstofan – Fjármál hins opinbera – 2. ársfj. 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nTölurnar lýsa fjárm
+ álum hins opinbera\, meðal annars tekjum\, útgjöldum og afkomu. Þær 
+ nýtast til að meta ríkisfjármál og fjármál sveitarfélaga í heild.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-labor-2027-08@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270922T090000Z
 SUMMARY:Hagstofan – Vinnumarkaður – ágúst 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVinnumarkaðstölur lý
+ sa meðal annars atvinnuþátttöku\, fjölda starfandi og atvinnuleysi. 
+ Þær gefa vísbendingar um stöðu og þróun vinnumarkaðarins.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-wages-2027-08@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270923T090000Z
 SUMMARY:Hagstofan – Launavísitala – ágúst 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nLaunavísitala mælir b
+ reytingar á launum fyrir sambærilega vinnu yfir tíma. Samanburður við
+  verðbólgu gefur vísbendingu um þróun kaupmáttar.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-cpi-2027-09@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270929T090000Z
 SUMMARY:Hagstofan – Vísitala neysluverðs – september 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala neysluverðs 
+ mælir breytingar á verði vöru og þjónustu sem heimili kaupa. Tólf m
+ ánaða breyting vísitölunnar er algengur mælikvarði á verðbólgu\; 
+ vísitalan hefur einnig áhrif á verðtryggðar fjárhæðir.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-trade-2027-16@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270930T090000Z
 SUMMARY:Hagstofan – Vöruviðskipti – ágúst 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVöruviðskipti mæla v
+ erðmæti innflutnings og útflutnings á vörum. Mismunur útflutnings og
+  innflutnings myndar vöruskiptajöfnuð\; þjónustuviðskipti eru ekki m
+ eðtalin í þessum mælikvarða.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-trade-2027-17@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20271007T090000Z
 SUMMARY:Hagstofan – Vöruviðskipti – september 2027 (bráðabirgðatö
  lur)
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVöruviðskipti mæla v
+ erðmæti innflutnings og útflutnings á vörum. Mismunur útflutnings og
+  innflutnings myndar vöruskiptajöfnuð\; þjónustuviðskipti eru ekki m
+ eðtalin í þessum mælikvarða.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-wages-2027-09@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20271021T090000Z
 SUMMARY:Hagstofan – Launavísitala – september 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nLaunavísitala mælir b
+ reytingar á launum fyrir sambærilega vinnu yfir tíma. Samanburður við
+  verðbólgu gefur vísbendingu um þróun kaupmáttar.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-labor-2027-09@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20271027T090000Z
 SUMMARY:Hagstofan – Vinnumarkaður – september 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVinnumarkaðstölur lý
+ sa meðal annars atvinnuþátttöku\, fjölda starfandi og atvinnuleysi. 
+ Þær gefa vísbendingar um stöðu og þróun vinnumarkaðarins.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-cpi-2027-10@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20271028T090000Z
 SUMMARY:Hagstofan – Vísitala neysluverðs – október 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala neysluverðs 
+ mælir breytingar á verði vöru og þjónustu sem heimili kaupa. Tólf m
+ ánaða breyting vísitölunnar er algengur mælikvarði á verðbólgu\; 
+ vísitalan hefur einnig áhrif á verðtryggðar fjárhæðir.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-trade-2027-18@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20271029T090000Z
 SUMMARY:Hagstofan – Vöruviðskipti – september 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVöruviðskipti mæla v
+ erðmæti innflutnings og útflutnings á vörum. Mismunur útflutnings og
+  innflutnings myndar vöruskiptajöfnuð\; þjónustuviðskipti eru ekki m
+ eðtalin í þessum mælikvarða.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-trade-2027-19@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20271108T090000Z
 SUMMARY:Hagstofan – Vöruviðskipti – október 2027 (bráðabirgðatöl
  ur)
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVöruviðskipti mæla v
+ erðmæti innflutnings og útflutnings á vörum. Mismunur útflutnings og
+  innflutnings myndar vöruskiptajöfnuð\; þjónustuviðskipti eru ekki m
+ eðtalin í þessum mælikvarða.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-wages-2027-10@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20271123T090000Z
 SUMMARY:Hagstofan – Launavísitala – október 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nLaunavísitala mælir b
+ reytingar á launum fyrir sambærilega vinnu yfir tíma. Samanburður við
+  verðbólgu gefur vísbendingu um þróun kaupmáttar.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-labor-2027-10@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20271124T090000Z
 SUMMARY:Hagstofan – Vinnumarkaður – október 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVinnumarkaðstölur lý
+ sa meðal annars atvinnuþátttöku\, fjölda starfandi og atvinnuleysi. 
+ Þær gefa vísbendingar um stöðu og þróun vinnumarkaðarins.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-cpi-2027-11@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20271126T090000Z
 SUMMARY:Hagstofan – Vísitala neysluverðs – nóvember 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala neysluverðs 
+ mælir breytingar á verði vöru og þjónustu sem heimili kaupa. Tólf m
+ ánaða breyting vísitölunnar er algengur mælikvarði á verðbólgu\; 
+ vísitalan hefur einnig áhrif á verðtryggðar fjárhæðir.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-gdp-2027-q3@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20271130T090000Z
 SUMMARY:Hagstofan – Þjóðhagsreikningar – 3. ársfj. 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nÞjóðhagsreikningar l
+ ýsa umfangi og þróun hagkerfisins. Landsframleiðsla\, einkaneysla\, fj
+ árfesting og utanríkisviðskipti eru meðal þeirra stærða sem þar ko
+ ma fram. Breyting landsframleiðslu að raunvirði er mælikvarði á hagv
+ öxt.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-trade-2027-oct-final@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20271130T090000Z
 SUMMARY:Hagstofan – Vöruviðskipti – október 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVöruviðskipti mæla v
+ erðmæti innflutnings og útflutnings á vörum. Mismunur útflutnings og
+  innflutnings myndar vöruskiptajöfnuð\; þjónustuviðskipti eru ekki m
+ eðtalin í þessum mælikvarða.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-trade-2027-20@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20271207T090000Z
 SUMMARY:Hagstofan – Vöruviðskipti – nóvember 2027 (bráðabirgðatö
  lur)
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVöruviðskipti mæla v
+ erðmæti innflutnings og útflutnings á vörum. Mismunur útflutnings og
+  innflutnings myndar vöruskiptajöfnuð\; þjónustuviðskipti eru ekki m
+ eðtalin í þessum mælikvarða.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-government-2027-q3@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20271214T090000Z
 SUMMARY:Hagstofan – Fjármál hins opinbera – 3. ársfj. 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nTölurnar lýsa fjárm
+ álum hins opinbera\, meðal annars tekjum\, útgjöldum og afkomu. Þær 
+ nýtast til að meta ríkisfjármál og fjármál sveitarfélaga í heild.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-wages-2027-11@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20271220T090000Z
 SUMMARY:Hagstofan – Launavísitala – nóvember 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nLaunavísitala mælir b
+ reytingar á launum fyrir sambærilega vinnu yfir tíma. Samanburður við
+  verðbólgu gefur vísbendingu um þróun kaupmáttar.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-cpi-2027-12@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20271222T090000Z
 SUMMARY:Hagstofan – Vísitala neysluverðs – desember 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala neysluverðs 
+ mælir breytingar á verði vöru og þjónustu sem heimili kaupa. Tólf m
+ ánaða breyting vísitölunnar er algengur mælikvarði á verðbólgu\; 
+ vísitalan hefur einnig áhrif á verðtryggðar fjárhæðir.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-labor-2027-11@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20271222T090000Z
 SUMMARY:Hagstofan – Vinnumarkaður – nóvember 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVinnumarkaðstölur lý
+ sa meðal annars atvinnuþátttöku\, fjölda starfandi og atvinnuleysi. 
+ Þær gefa vísbendingar um stöðu og þróun vinnumarkaðarins.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

@@ -8,232 +8,301 @@ X-WR-TIMEZONE:Atlantic/Reykjavik
 X-APPLE-CALENDAR-COLOR:#27A1AE
 BEGIN:VEVENT
 UID:gdm-bond-1-2027-01@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
+ fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
+ lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
+ tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cbi-pensions-2026-11@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270108T090000Z
 SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða
 DESCRIPTION:Fyrirhuguð mánaðarleg birting tölfræði lífeyrissjóða.\
- nHeimild: https://cb.is/statistics/monetary-statistics/
+ nHeimild: https://cb.is/statistics/monetary-statistics/\n\n─────
+ ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
+ nTölfræði lífeyrissjóða veitir yfirlit yfir stöðu og þróun sjó
+ ðanna\, svo sem eignir og samsetningu fjárfestinga eftir því sem birt 
+ er. Hún er ekki yfirlit yfir réttindi einstakra sjóðfélaga.
 URL:https://cb.is/statistics/monetary-statistics/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-market-information-2027-01@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Lánamál ríkisins – Markaðsupplýsingar
 DESCRIPTION:Fyrirhuguð birting markaðsupplýsinga samkvæmt viðburðadag
- atali Lánamála ríkisins.\nHeimild: https://www.lanamal.is/EN
+ atali Lánamála ríkisins.\nHeimild: https://www.lanamal.is/EN\n\n──
+ ──────────────\nÚTSKÝRING – Hvað þýðir
+  þetta?\nMarkaðsupplýsingar Lánamála ríkisins veita samhengi við r
+ íkisskuldabréfamarkaðinn\, meðal annars um útistandandi bréf\, viðs
+ kipti eða útgáfu eftir því sem fram kemur í birtingunni.
 URL:https://www.lanamal.is/EN
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bill-2027-01@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisvíxlar eru skammtímaskuld
+ abréf ríkissjóðs\, almennt seld með afföllum og greidd á nafnverði
+  á gjalddaga. Munurinn á kaupverði og innlausnarverði myndar ávöxtun
+  fyrir skatta og kostnað.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-2-2027-01@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
+ fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
+ lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
+ tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-1-2027-02@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
+ fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
+ lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
+ tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cbi-pensions-2026-12@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270208T090000Z
 SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða
 DESCRIPTION:Fyrirhuguð birting tölfræði lífeyrissjóða fyrir desember
   2026.\nHeimild: https://cb.is/statistics/statistics-release-calendar/?ind
- ex=12
+ ex=12\n\n────────────────\nÚTSKÝRING –
+  Hvað þýðir þetta?\nTölfræði lífeyrissjóða veitir yfirlit yfir 
+ stöðu og þróun sjóðanna\, svo sem eignir og samsetningu fjárfesting
+ a eftir því sem birt er. Hún er ekki yfirlit yfir réttindi einstakra s
+ jóðfélaga.
 URL:https://cb.is/statistics/statistics-release-calendar/?index=12
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bill-2027-02@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisvíxlar eru skammtímaskuld
+ abréf ríkissjóðs\, almennt seld með afföllum og greidd á nafnverði
+  á gjalddaga. Munurinn á kaupverði og innlausnarverði myndar ávöxtun
+  fyrir skatta og kostnað.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rikv-27-0217-maturity@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:RIKV 27 0217 – Gjalddagi ríkisvíxils
 DESCRIPTION:Gjalddagi samkvæmt upplýsingum Lánamála ríkisins.\nHeimild
- : https://lanamal.is/asset/14011/market-information-november-2026.pdf
+ : https://lanamal.is/asset/14011/market-information-november-2026.pdf\n\n
+ ────────────────\nÚTSKÝRING – Hvað þ
+ ýðir þetta?\nÁ gjalddaga ríkisvíxils kemur nafnverð víxilsins til 
+ greiðslu samkvæmt skilmálum hans. Eftir þann dag er viðkomandi víxil
+ l ekki lengur útistandandi\, að því gefnu að greiðsla fari fram samk
+ væmt skilmálum.
 URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-2-2027-02@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
+ fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
+ lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
+ tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-1-2027-03@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
+ fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
+ lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
+ tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bill-2027-03@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisvíxlar eru skammtímaskuld
+ abréf ríkissjóðs\, almennt seld með afföllum og greidd á nafnverði
+  á gjalddaga. Munurinn á kaupverði og innlausnarverði myndar ávöxtun
+  fyrir skatta og kostnað.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rikv-27-0317-maturity@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:RIKV 27 0317 – Gjalddagi ríkisvíxils
 DESCRIPTION:Gjalddagi samkvæmt upplýsingum Lánamála ríkisins.\nHeimild
- : https://lanamal.is/asset/14011/market-information-november-2026.pdf
+ : https://lanamal.is/asset/14011/market-information-november-2026.pdf\n\n
+ ────────────────\nÚTSKÝRING – Hvað þ
+ ýðir þetta?\nÁ gjalddaga ríkisvíxils kemur nafnverð víxilsins til 
+ greiðslu samkvæmt skilmálum hans. Eftir þann dag er viðkomandi víxil
+ l ekki lengur útistandandi\, að því gefnu að greiðsla fari fram samk
+ væmt skilmálum.
 URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-2-2027-03@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
+ fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
+ lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
+ tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-1-2027-04@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
+ fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
+ lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
+ tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bill-2027-04@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisvíxlar eru skammtímaskuld
+ abréf ríkissjóðs\, almennt seld með afföllum og greidd á nafnverði
+  á gjalddaga. Munurinn á kaupverði og innlausnarverði myndar ávöxtun
+  fyrir skatta og kostnað.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-rikb-27-0415-maturity@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:RIKB 27 0415 – Gjalddagi ríkisbréfs
 DESCRIPTION:Gjalddagi og lokagreiðsla samkvæmt útgáfulýsingu.\nHeimild
  : https://www.lanamal.is/asset/13558/description-of-treasury-bond-rikb-27-
- 0415.pdf
+ 0415.pdf\n\n────────────────\nÚTSKÝRING 
+ – Hvað þýðir þetta?\nGjalddagi er sá dagur þegar höfuðstóll sk
+ uldabréfsins kemur til greiðslu samkvæmt skilmálum þess\, ásamt öð
+ rum greiðslum ef við á.
 URL:https://www.lanamal.is/asset/13558/description-of-treasury-bond-rikb-27
  -0415.pdf
 STATUS:CONFIRMED
@@ -241,376 +310,486 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-2-2027-04@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
+ fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
+ lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
+ tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-1-2027-05@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
+ fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
+ lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
+ tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bill-2027-05@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisvíxlar eru skammtímaskuld
+ abréf ríkissjóðs\, almennt seld með afföllum og greidd á nafnverði
+  á gjalddaga. Munurinn á kaupverði og innlausnarverði myndar ávöxtun
+  fyrir skatta og kostnað.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rikv-27-0519-maturity@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
 SUMMARY:RIKV 27 0519 – Gjalddagi ríkisvíxils
 DESCRIPTION:Gjalddagi samkvæmt upplýsingum Lánamála ríkisins.\nHeimild
- : https://www.lanamal.is/EN/treasury-securities/treasury-bills
+ : https://www.lanamal.is/EN/treasury-securities/treasury-bills\n\n──
+ ──────────────\nÚTSKÝRING – Hvað þýðir
+  þetta?\nÁ gjalddaga ríkisvíxils kemur nafnverð víxilsins til greið
+ slu samkvæmt skilmálum hans. Eftir þann dag er viðkomandi víxill ekki
+  lengur útistandandi\, að því gefnu að greiðsla fari fram samkvæmt 
+ skilmálum.
 URL:https://www.lanamal.is/EN/treasury-securities/treasury-bills
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-2-2027-05@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
+ fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
+ lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
+ tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-1-2027-06@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
+ fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
+ lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
+ tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bill-2027-06@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
 SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisvíxlar eru skammtímaskuld
+ abréf ríkissjóðs\, almennt seld með afföllum og greidd á nafnverði
+  á gjalddaga. Munurinn á kaupverði og innlausnarverði myndar ávöxtun
+  fyrir skatta og kostnað.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rikv-27-0616-maturity@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:RIKV 27 0616 – Gjalddagi ríkisvíxils
 DESCRIPTION:Gjalddagi samkvæmt upplýsingum Lánamála ríkisins.\nHeimild
- : https://www.lanamal.is/EN/treasury-securities/treasury-bills
+ : https://www.lanamal.is/EN/treasury-securities/treasury-bills\n\n──
+ ──────────────\nÚTSKÝRING – Hvað þýðir
+  þetta?\nÁ gjalddaga ríkisvíxils kemur nafnverð víxilsins til greið
+ slu samkvæmt skilmálum hans. Eftir þann dag er viðkomandi víxill ekki
+  lengur útistandandi\, að því gefnu að greiðsla fari fram samkvæmt 
+ skilmálum.
 URL:https://www.lanamal.is/EN/treasury-securities/treasury-bills
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-2-2027-06@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270621
 DTEND;VALUE=DATE:20270622
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
+ fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
+ lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
+ tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-1-2027-07@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270703
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
+ fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
+ lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
+ tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-2-2027-07@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270717
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
+ fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
+ lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
+ tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bill-2027-07@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270719
 DTEND;VALUE=DATE:20270720
 SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisvíxlar eru skammtímaskuld
+ abréf ríkissjóðs\, almennt seld með afföllum og greidd á nafnverði
+  á gjalddaga. Munurinn á kaupverði og innlausnarverði myndar ávöxtun
+  fyrir skatta og kostnað.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-1-2027-08@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270806
 DTEND;VALUE=DATE:20270807
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
+ fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
+ lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
+ tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bill-2027-08@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270816
 DTEND;VALUE=DATE:20270817
 SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisvíxlar eru skammtímaskuld
+ abréf ríkissjóðs\, almennt seld með afföllum og greidd á nafnverði
+  á gjalddaga. Munurinn á kaupverði og innlausnarverði myndar ávöxtun
+  fyrir skatta og kostnað.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-2-2027-08@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270820
 DTEND;VALUE=DATE:20270821
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
+ fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
+ lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
+ tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-1-2027-09@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270904
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
+ fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
+ lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
+ tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bill-2027-09@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270913
 DTEND;VALUE=DATE:20270914
 SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisvíxlar eru skammtímaskuld
+ abréf ríkissjóðs\, almennt seld með afföllum og greidd á nafnverði
+  á gjalddaga. Munurinn á kaupverði og innlausnarverði myndar ávöxtun
+  fyrir skatta og kostnað.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-2-2027-09@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270918
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
+ fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
+ lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
+ tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-1-2027-10@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271009
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
+ fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
+ lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
+ tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bill-2027-10@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271018
 DTEND;VALUE=DATE:20271019
 SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisvíxlar eru skammtímaskuld
+ abréf ríkissjóðs\, almennt seld með afföllum og greidd á nafnverði
+  á gjalddaga. Munurinn á kaupverði og innlausnarverði myndar ávöxtun
+  fyrir skatta og kostnað.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-2-2027-10@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271022
 DTEND;VALUE=DATE:20271023
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
+ fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
+ lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
+ tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-1-2027-11@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271105
 DTEND;VALUE=DATE:20271106
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
+ fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
+ lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
+ tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bill-2027-11@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271115
 DTEND;VALUE=DATE:20271116
 SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisvíxlar eru skammtímaskuld
+ abréf ríkissjóðs\, almennt seld með afföllum og greidd á nafnverði
+  á gjalddaga. Munurinn á kaupverði og innlausnarverði myndar ávöxtun
+  fyrir skatta og kostnað.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-2-2027-11@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271119
 DTEND;VALUE=DATE:20271120
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
+ fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
+ lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
+ tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-1-2027-12@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271203
 DTEND;VALUE=DATE:20271204
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
+ fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
+ lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
+ tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bill-2027-12@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271213
 DTEND;VALUE=DATE:20271214
 SUMMARY:Lánamál ríkisins – Útboð ríkisvíxla
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisvíxlar eru skammtímaskuld
+ abréf ríkissjóðs\, almennt seld með afföllum og greidd á nafnverði
+  á gjalddaga. Munurinn á kaupverði og innlausnarverði myndar ávöxtun
+  fyrir skatta og kostnað.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-2-2027-12@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271217
 DTEND;VALUE=DATE:20271218
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar
+ ndar/auction-calendar\n\n────────────────\
+ nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
+ fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
+ lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
+ tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT

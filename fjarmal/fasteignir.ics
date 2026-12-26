@@ -8,685 +8,844 @@ X-WR-TIMEZONE:Atlantic/Reykjavik
 X-APPLE-CALENDAR-COLOR:#CE9136
 BEGIN:VEVENT
 UID:hms-assessed-value-2027-effective@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:HMS – Fasteignamat 2027 tekur gildi
 DESCRIPTION:Dagsetning samkvæmt birtingaráætlun HMS.\nHeimild: https://h
- ms.is/utgafuaaetlun
+ ms.is/utgafuaaetlun\n\n────────────────\n
+ ÚTSKÝRING – Hvað þýðir þetta?\nFasteignamat er opinbert mat á ve
+ rðmæti fasteigna og er meðal annars notað við álagningu fasteignagja
+ lda. Það er ekki trygging fyrir því verði sem eign selst á.
 URL:https://hms.is/utgafuaaetlun
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-price-2027-01@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270119T110000Z
 SUMMARY:HMS – Vísitala íbúðaverðs
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nVísitala íbúðaverðs mælir þróun verðs á 
+ íbúðarhúsnæði. Hún er mælikvarði á verðbreytingar á markaðnum
+  en segir ekki til um nákvæmt verð einstakrar eignar.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-rent-2027-01@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270120T110000Z
 SUMMARY:HMS – Vísitala leiguverðs
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nVísitala leiguverðs mælir þróun leiguverðs 
+ á húsnæði samkvæmt aðferðafræði HMS. Hún veitir upplýsingar um 
+ þróun leigumarkaðarins en ákvarðar ekki leigu í einstökum samningi.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-report-2027-01@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:HMS – Mánaðarskýrsla húsnæðismarkaðar
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nMánaðarskýrsla húsnæðismarkaðar dregur sama
+ n þróun á húsnæðismarkaði\, svo sem verð\, viðskipti\, framboð o
+ g eftirspurn\, eftir því hvaða gögn liggja fyrir hverju sinni.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-build-2027-01@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270122T090000Z
 SUMMARY:Hagstofan – Vísitala byggingarkostnaðar – janúar 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala byggingarkost
+ naðar mælir breytingar á kostnaði við byggingarframkvæmdir samkvæmt
+  skilgreindum grunni. Hún er notuð til að fylgjast með kostnaðarþró
+ un og getur nýst við verðleiðréttingu samninga.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-price-2027-02@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270216T110000Z
 SUMMARY:HMS – Vísitala íbúðaverðs
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nVísitala íbúðaverðs mælir þróun verðs á 
+ íbúðarhúsnæði. Hún er mælikvarði á verðbreytingar á markaðnum
+  en segir ekki til um nákvæmt verð einstakrar eignar.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-rent-2027-02@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270217T110000Z
 SUMMARY:HMS – Vísitala leiguverðs
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nVísitala leiguverðs mælir þróun leiguverðs 
+ á húsnæði samkvæmt aðferðafræði HMS. Hún veitir upplýsingar um 
+ þróun leigumarkaðarins en ákvarðar ekki leigu í einstökum samningi.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-report-2027-02@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:HMS – Mánaðarskýrsla húsnæðismarkaðar
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nMánaðarskýrsla húsnæðismarkaðar dregur sama
+ n þróun á húsnæðismarkaði\, svo sem verð\, viðskipti\, framboð o
+ g eftirspurn\, eftir því hvaða gögn liggja fyrir hverju sinni.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-build-2027-02@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270223T090000Z
 SUMMARY:Hagstofan – Vísitala byggingarkostnaðar – febrúar 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala byggingarkost
+ naðar mælir breytingar á kostnaði við byggingarframkvæmdir samkvæmt
+  skilgreindum grunni. Hún er notuð til að fylgjast með kostnaðarþró
+ un og getur nýst við verðleiðréttingu samninga.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-price-2027-03@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270316T110000Z
 SUMMARY:HMS – Vísitala íbúðaverðs
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nVísitala íbúðaverðs mælir þróun verðs á 
+ íbúðarhúsnæði. Hún er mælikvarði á verðbreytingar á markaðnum
+  en segir ekki til um nákvæmt verð einstakrar eignar.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-rent-2027-03@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270317T110000Z
 SUMMARY:HMS – Vísitala leiguverðs
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nVísitala leiguverðs mælir þróun leiguverðs 
+ á húsnæði samkvæmt aðferðafræði HMS. Hún veitir upplýsingar um 
+ þróun leigumarkaðarins en ákvarðar ekki leigu í einstökum samningi.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-report-2027-03@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:HMS – Mánaðarskýrsla húsnæðismarkaðar
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nMánaðarskýrsla húsnæðismarkaðar dregur sama
+ n þróun á húsnæðismarkaði\, svo sem verð\, viðskipti\, framboð o
+ g eftirspurn\, eftir því hvaða gögn liggja fyrir hverju sinni.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-build-2027-03@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270322T090000Z
 SUMMARY:Hagstofan – Vísitala byggingarkostnaðar – mars 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala byggingarkost
+ naðar mælir breytingar á kostnaði við byggingarframkvæmdir samkvæmt
+  skilgreindum grunni. Hún er notuð til að fylgjast með kostnaðarþró
+ un og getur nýst við verðleiðréttingu samninga.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-price-2027-04@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270420T110000Z
 SUMMARY:HMS – Vísitala íbúðaverðs
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nVísitala íbúðaverðs mælir þróun verðs á 
+ íbúðarhúsnæði. Hún er mælikvarði á verðbreytingar á markaðnum
+  en segir ekki til um nákvæmt verð einstakrar eignar.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-rent-2027-04@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270421T110000Z
 SUMMARY:HMS – Vísitala leiguverðs
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nVísitala leiguverðs mælir þróun leiguverðs 
+ á húsnæði samkvæmt aðferðafræði HMS. Hún veitir upplýsingar um 
+ þróun leigumarkaðarins en ákvarðar ekki leigu í einstökum samningi.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-report-2027-04@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:HMS – Mánaðarskýrsla húsnæðismarkaðar
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nMánaðarskýrsla húsnæðismarkaðar dregur sama
+ n þróun á húsnæðismarkaði\, svo sem verð\, viðskipti\, framboð o
+ g eftirspurn\, eftir því hvaða gögn liggja fyrir hverju sinni.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-build-2027-04@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270423T090000Z
 SUMMARY:Hagstofan – Vísitala byggingarkostnaðar – apríl 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala byggingarkost
+ naðar mælir breytingar á kostnaði við byggingarframkvæmdir samkvæmt
+  skilgreindum grunni. Hún er notuð til að fylgjast með kostnaðarþró
+ un og getur nýst við verðleiðréttingu samninga.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-price-2027-05@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270518T110000Z
 SUMMARY:HMS – Vísitala íbúðaverðs
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nVísitala íbúðaverðs mælir þróun verðs á 
+ íbúðarhúsnæði. Hún er mælikvarði á verðbreytingar á markaðnum
+  en segir ekki til um nákvæmt verð einstakrar eignar.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-rent-2027-05@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270519T110000Z
 SUMMARY:HMS – Vísitala leiguverðs
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nVísitala leiguverðs mælir þróun leiguverðs 
+ á húsnæði samkvæmt aðferðafræði HMS. Hún veitir upplýsingar um 
+ þróun leigumarkaðarins en ákvarðar ekki leigu í einstökum samningi.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-report-2027-05@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:HMS – Mánaðarskýrsla húsnæðismarkaðar
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nMánaðarskýrsla húsnæðismarkaðar dregur sama
+ n þróun á húsnæðismarkaði\, svo sem verð\, viðskipti\, framboð o
+ g eftirspurn\, eftir því hvaða gögn liggja fyrir hverju sinni.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-build-2027-05@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270521T090000Z
 SUMMARY:Hagstofan – Vísitala byggingarkostnaðar – maí 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala byggingarkost
+ naðar mælir breytingar á kostnaði við byggingarframkvæmdir samkvæmt
+  skilgreindum grunni. Hún er notuð til að fylgjast með kostnaðarþró
+ un og getur nýst við verðleiðréttingu samninga.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-price-2027-06@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270615T110000Z
 SUMMARY:HMS – Vísitala íbúðaverðs
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nVísitala íbúðaverðs mælir þróun verðs á 
+ íbúðarhúsnæði. Hún er mælikvarði á verðbreytingar á markaðnum
+  en segir ekki til um nákvæmt verð einstakrar eignar.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-rent-2027-06@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270616T110000Z
 SUMMARY:HMS – Vísitala leiguverðs
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nVísitala leiguverðs mælir þróun leiguverðs 
+ á húsnæði samkvæmt aðferðafræði HMS. Hún veitir upplýsingar um 
+ þróun leigumarkaðarins en ákvarðar ekki leigu í einstökum samningi.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-report-2027-06@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270618
 SUMMARY:HMS – Mánaðarskýrsla húsnæðismarkaðar
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nMánaðarskýrsla húsnæðismarkaðar dregur sama
+ n þróun á húsnæðismarkaði\, svo sem verð\, viðskipti\, framboð o
+ g eftirspurn\, eftir því hvaða gögn liggja fyrir hverju sinni.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-build-2027-06@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270624T090000Z
 SUMMARY:Hagstofan – Vísitala byggingarkostnaðar – júní 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala byggingarkost
+ naðar mælir breytingar á kostnaði við byggingarframkvæmdir samkvæmt
+  skilgreindum grunni. Hún er notuð til að fylgjast með kostnaðarþró
+ un og getur nýst við verðleiðréttingu samninga.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-price-2027-07@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270720T110000Z
 SUMMARY:HMS – Vísitala íbúðaverðs
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nVísitala íbúðaverðs mælir þróun verðs á 
+ íbúðarhúsnæði. Hún er mælikvarði á verðbreytingar á markaðnum
+  en segir ekki til um nákvæmt verð einstakrar eignar.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-rent-2027-07@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270721T110000Z
 SUMMARY:HMS – Vísitala leiguverðs
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nVísitala leiguverðs mælir þróun leiguverðs 
+ á húsnæði samkvæmt aðferðafræði HMS. Hún veitir upplýsingar um 
+ þróun leigumarkaðarins en ákvarðar ekki leigu í einstökum samningi.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-report-2027-07@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270723
 SUMMARY:HMS – Mánaðarskýrsla húsnæðismarkaðar
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nMánaðarskýrsla húsnæðismarkaðar dregur sama
+ n þróun á húsnæðismarkaði\, svo sem verð\, viðskipti\, framboð o
+ g eftirspurn\, eftir því hvaða gögn liggja fyrir hverju sinni.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-build-2027-07@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270722T090000Z
 SUMMARY:Hagstofan – Vísitala byggingarkostnaðar – júlí 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala byggingarkost
+ naðar mælir breytingar á kostnaði við byggingarframkvæmdir samkvæmt
+  skilgreindum grunni. Hún er notuð til að fylgjast með kostnaðarþró
+ un og getur nýst við verðleiðréttingu samninga.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-price-2027-08@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270817T110000Z
 SUMMARY:HMS – Vísitala íbúðaverðs
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nVísitala íbúðaverðs mælir þróun verðs á 
+ íbúðarhúsnæði. Hún er mælikvarði á verðbreytingar á markaðnum
+  en segir ekki til um nákvæmt verð einstakrar eignar.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-rent-2027-08@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270818T110000Z
 SUMMARY:HMS – Vísitala leiguverðs
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nVísitala leiguverðs mælir þróun leiguverðs 
+ á húsnæði samkvæmt aðferðafræði HMS. Hún veitir upplýsingar um 
+ þróun leigumarkaðarins en ákvarðar ekki leigu í einstökum samningi.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-report-2027-08@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270819
 DTEND;VALUE=DATE:20270820
 SUMMARY:HMS – Mánaðarskýrsla húsnæðismarkaðar
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nMánaðarskýrsla húsnæðismarkaðar dregur sama
+ n þróun á húsnæðismarkaði\, svo sem verð\, viðskipti\, framboð o
+ g eftirspurn\, eftir því hvaða gögn liggja fyrir hverju sinni.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-build-2027-08@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270823T090000Z
 SUMMARY:Hagstofan – Vísitala byggingarkostnaðar – ágúst 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala byggingarkost
+ naðar mælir breytingar á kostnaði við byggingarframkvæmdir samkvæmt
+  skilgreindum grunni. Hún er notuð til að fylgjast með kostnaðarþró
+ un og getur nýst við verðleiðréttingu samninga.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-price-2027-09@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270921T110000Z
 SUMMARY:HMS – Vísitala íbúðaverðs
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nVísitala íbúðaverðs mælir þróun verðs á 
+ íbúðarhúsnæði. Hún er mælikvarði á verðbreytingar á markaðnum
+  en segir ekki til um nákvæmt verð einstakrar eignar.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-rent-2027-09@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270922T110000Z
 SUMMARY:HMS – Vísitala leiguverðs
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nVísitala leiguverðs mælir þróun leiguverðs 
+ á húsnæði samkvæmt aðferðafræði HMS. Hún veitir upplýsingar um 
+ þróun leigumarkaðarins en ákvarðar ekki leigu í einstökum samningi.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-report-2027-09@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270924
 SUMMARY:HMS – Mánaðarskýrsla húsnæðismarkaðar
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nMánaðarskýrsla húsnæðismarkaðar dregur sama
+ n þróun á húsnæðismarkaði\, svo sem verð\, viðskipti\, framboð o
+ g eftirspurn\, eftir því hvaða gögn liggja fyrir hverju sinni.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-build-2027-09@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270923T090000Z
 SUMMARY:Hagstofan – Vísitala byggingarkostnaðar – september 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala byggingarkost
+ naðar mælir breytingar á kostnaði við byggingarframkvæmdir samkvæmt
+  skilgreindum grunni. Hún er notuð til að fylgjast með kostnaðarþró
+ un og getur nýst við verðleiðréttingu samninga.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-price-2027-10@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20271019T110000Z
 SUMMARY:HMS – Vísitala íbúðaverðs
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nVísitala íbúðaverðs mælir þróun verðs á 
+ íbúðarhúsnæði. Hún er mælikvarði á verðbreytingar á markaðnum
+  en segir ekki til um nákvæmt verð einstakrar eignar.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-rent-2027-10@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20271020T110000Z
 SUMMARY:HMS – Vísitala leiguverðs
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nVísitala leiguverðs mælir þróun leiguverðs 
+ á húsnæði samkvæmt aðferðafræði HMS. Hún veitir upplýsingar um 
+ þróun leigumarkaðarins en ákvarðar ekki leigu í einstökum samningi.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-report-2027-10@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271021
 DTEND;VALUE=DATE:20271022
 SUMMARY:HMS – Mánaðarskýrsla húsnæðismarkaðar
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nMánaðarskýrsla húsnæðismarkaðar dregur sama
+ n þróun á húsnæðismarkaði\, svo sem verð\, viðskipti\, framboð o
+ g eftirspurn\, eftir því hvaða gögn liggja fyrir hverju sinni.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-build-2027-10@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20271022T090000Z
 SUMMARY:Hagstofan – Vísitala byggingarkostnaðar – október 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala byggingarkost
+ naðar mælir breytingar á kostnaði við byggingarframkvæmdir samkvæmt
+  skilgreindum grunni. Hún er notuð til að fylgjast með kostnaðarþró
+ un og getur nýst við verðleiðréttingu samninga.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-price-2027-11@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20271116T110000Z
 SUMMARY:HMS – Vísitala íbúðaverðs
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nVísitala íbúðaverðs mælir þróun verðs á 
+ íbúðarhúsnæði. Hún er mælikvarði á verðbreytingar á markaðnum
+  en segir ekki til um nákvæmt verð einstakrar eignar.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-rent-2027-11@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20271117T110000Z
 SUMMARY:HMS – Vísitala leiguverðs
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nVísitala leiguverðs mælir þróun leiguverðs 
+ á húsnæði samkvæmt aðferðafræði HMS. Hún veitir upplýsingar um 
+ þróun leigumarkaðarins en ákvarðar ekki leigu í einstökum samningi.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-report-2027-11@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271118
 DTEND;VALUE=DATE:20271119
 SUMMARY:HMS – Mánaðarskýrsla húsnæðismarkaðar
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nMánaðarskýrsla húsnæðismarkaðar dregur sama
+ n þróun á húsnæðismarkaði\, svo sem verð\, viðskipti\, framboð o
+ g eftirspurn\, eftir því hvaða gögn liggja fyrir hverju sinni.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-build-2027-11@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20271123T090000Z
 SUMMARY:Hagstofan – Vísitala byggingarkostnaðar – nóvember 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala byggingarkost
+ naðar mælir breytingar á kostnaði við byggingarframkvæmdir samkvæmt
+  skilgreindum grunni. Hún er notuð til að fylgjast með kostnaðarþró
+ un og getur nýst við verðleiðréttingu samninga.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-price-2027-12@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20271221T110000Z
 SUMMARY:HMS – Vísitala íbúðaverðs
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nVísitala íbúðaverðs mælir þróun verðs á 
+ íbúðarhúsnæði. Hún er mælikvarði á verðbreytingar á markaðnum
+  en segir ekki til um nákvæmt verð einstakrar eignar.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-build-2027-12@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20271222T090000Z
 SUMMARY:Hagstofan – Vísitala byggingarkostnaðar – desember 2027
 DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
- /frettasafn/birtingaraaetlun/
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala byggingarkost
+ naðar mælir breytingar á kostnaði við byggingarframkvæmdir samkvæmt
+  skilgreindum grunni. Hún er notuð til að fylgjast með kostnaðarþró
+ un og getur nýst við verðleiðréttingu samninga.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-rent-2027-12@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20271222T110000Z
 SUMMARY:HMS – Vísitala leiguverðs
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nVísitala leiguverðs mælir þróun leiguverðs 
+ á húsnæði samkvæmt aðferðafræði HMS. Hún veitir upplýsingar um 
+ þróun leigumarkaðarins en ákvarðar ekki leigu í einstökum samningi.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hms-report-2027-12@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271223
 DTEND;VALUE=DATE:20271224
 SUMMARY:HMS – Mánaðarskýrsla húsnæðismarkaðar
 DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  iðjudagur og næstu dagar). Staðfesta sérstaklega fyrir frídaga og bre
  ytingar.\nHeimild: https://hms.is/frettir/breyttur-birtingartimi-visitalna
- -hms
+ -hms\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nMánaðarskýrsla húsnæðismarkaðar dregur sama
+ n þróun á húsnæðismarkaði\, svo sem verð\, viðskipti\, framboð o
+ g eftirspurn\, eftir því hvaða gögn liggja fyrir hverju sinni.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT

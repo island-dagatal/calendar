@@ -8,13 +8,18 @@ X-WR-TIMEZONE:Atlantic/Reykjavik
 X-APPLE-CALENDAR-COLOR:#3584DF
 BEGIN:VEVENT
 UID:cbi-mpc-2027-1@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270203T083000Z
 SUMMARY:Seðlabankinn – Stýrivaxtaákvörðun
 DESCRIPTION:Fyrirhuguð birting yfirlýsingar peningastefnunefndar. Dagsetn
  ing getur breyst.\nHeimild: https://cb.is/news-and-publications/events/eve
- nt/statement-of-the-monetary-policy-committee-2027-02-03
+ nt/statement-of-the-monetary-policy-committee-2027-02-03\n\n────
+ ────────────\nÚTSKÝRING – Hvað þýðir þett
+ a?\nPeningastefnunefnd ákveður meginvexti Seðlabankans. Stýrivextir ha
+ fa áhrif á fjármögnunarkostnað\, innláns- og útlánsvexti\, eftirsp
+ urn og verðbólgu. Ákvörðunin getur falið í sér hækkun\, lækkun e
+ ða óbreytta vexti.
 URL:https://cb.is/news-and-publications/events/event/statement-of-the-monet
  ary-policy-committee-2027-02-03
 STATUS:CONFIRMED
@@ -22,55 +27,74 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:isb-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Íslandsbanki – Uppgjör (4. ársfj. 2026)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
  etur breyst.\nHeimild: https://www.islandsbanki.is/en/article/financial-ca
- lendar
+ lendar\n\n────────────────\nÚTSKÝRING 
+ – Hvað þýðir þetta?\nÍ ársuppgjöri eru birtar fjárhagsupplýsin
+ gar um liðið reikningsár\, eftir atvikum ásamt niðurstöðu fjórða 
+ ársfjórðungs. Þar má meðal annars meta tekjur\, afkomu\, eignir\, sk
+ uldir og eigið fé. Arðgreiðslutillaga kann að fylgja en er ekki sjál
+ fkrafa samþykkt.
 URL:https://www.islandsbanki.is/en/article/financial-calendar
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:landsbankinn-fy2026@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Landsbankinn – Ársuppgjör 2026
 DESCRIPTION:Fyrirhuguð birting\; dagsetning getur breyst.\nHeimild: https:
- //www.landsbankinn.is/en/the-bank/investor-relations
+ //www.landsbankinn.is/en/the-bank/investor-relations\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÍ
+  ársuppgjöri eru birtar fjárhagsupplýsingar um liðið reikningsár\, 
+ eftir atvikum ásamt niðurstöðu fjórða ársfjórðungs. Þar má með
+ al annars meta tekjur\, afkomu\, eignir\, skuldir og eigið fé. Arðgrei
+ ðslutillaga kann að fylgja en er ekki sjálfkrafa samþykkt.
 URL:https://www.landsbankinn.is/en/the-bank/investor-relations
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:isb-q4-2026-investor@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Íslandsbanki – Fjárfestafundur vegna ársuppgjörs 2026
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  a\; dagsetning getur breyst.\nHeimild: https://www.islandsbanki.is/en/arti
- cle/financial-calendar
+ cle/financial-calendar\n\n────────────────
+ \nÚTSKÝRING – Hvað þýðir þetta?\nÁ fjárfestafundi kynna stjórn
+ endur yfirleitt afkomu\, helstu rekstrarþætti og horfur og svara eftir a
+ tvikum spurningum. Þar má fá nánara samhengi við birt fjárhagsuppgj
+ ör.
 URL:https://www.islandsbanki.is/en/article/financial-calendar
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:arion-fy2026@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Arion banki – Ársuppgjör 2026
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
  nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
- ation/financial-calendar
+ ation/financial-calendar\n\n───────────────
+ ─\nÚTSKÝRING – Hvað þýðir þetta?\nÍ ársuppgjöri eru birtar f
+ járhagsupplýsingar um liðið reikningsár\, eftir atvikum ásamt niður
+ stöðu fjórða ársfjórðungs. Þar má meðal annars meta tekjur\, afk
+ omu\, eignir\, skuldir og eigið fé. Arðgreiðslutillaga kann að fylgja
+  en er ekki sjálfkrafa samþykkt.
 URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
  inancial-calendar
 STATUS:CONFIRMED
@@ -78,28 +102,37 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kvika-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Kvika banki – Uppgjör (4. ársfj. 2026)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
  etur breyst.\nHeimild: https://kvika.is/en/fjarfestaupplysingar/?category=
- Financial+Calendar
+ Financial+Calendar\n\n────────────────\nÚ
+ TSKÝRING – Hvað þýðir þetta?\nÍ ársuppgjöri eru birtar fjárhag
+ supplýsingar um liðið reikningsár\, eftir atvikum ásamt niðurstöðu
+  fjórða ársfjórðungs. Þar má meðal annars meta tekjur\, afkomu\, e
+ ignir\, skuldir og eigið fé. Arðgreiðslutillaga kann að fylgja en er 
+ ekki sjálfkrafa samþykkt.
 URL:https://kvika.is/en/fjarfestaupplysingar/?category=Financial+Calendar
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:arion-fy2026-investor@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Arion banki – Fjárfestafundur vegna ársuppgjörs
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
  nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
- ation/financial-calendar
+ ation/financial-calendar\n\n───────────────
+ ─\nÚTSKÝRING – Hvað þýðir þetta?\nÁ fjárfestafundi kynna stj
+ órnendur yfirleitt afkomu\, helstu rekstrarþætti og horfur og svara eft
+ ir atvikum spurningum. Þar má fá nánara samhengi við birt fjárhagsup
+ pgjör.
 URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
  inancial-calendar
 STATUS:CONFIRMED
@@ -107,14 +140,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:arion-annual-report-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Arion banki – Árs- og sjálfbærniskýrsla 2026
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
  nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
- ation/financial-calendar
+ ation/financial-calendar\n\n───────────────
+ ─\nÚTSKÝRING – Hvað þýðir þetta?\nÁrsskýrsla veitir yfirlit y
+ fir afkomu\, starfsemi og helstu áhættuþætti ársins. Sjálfbærniuppl
+ ýsingar fjalla meðal annars um umhverfis-\, félags- og stjórnarhætti.
 URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
  inancial-calendar
 STATUS:CONFIRMED
@@ -122,28 +158,38 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:isb-agm-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Íslandsbanki – Aðalfundur 2027
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  a\; dagsetning getur breyst.\nHeimild: https://www.islandsbanki.is/en/arti
- cle/financial-calendar
+ cle/financial-calendar\n\n────────────────
+ \nÚTSKÝRING – Hvað þýðir þetta?\nAðalfundur er formlegur fundur 
+ hluthafa þar sem meðal annars er fjallað um ársreikning\, stjórnarkj
+ ör og ráðstöfun hagnaðar. Ef lagt er til að greiða arð er hann afg
+ reiddur samkvæmt dagskrá fundarins\; fundardagurinn einn staðfestir ekk
+ i arðgreiðslu.
 URL:https://www.islandsbanki.is/en/article/financial-calendar
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:arion-agm-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Arion banki – Aðalfundur
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
  nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
- ation/financial-calendar
+ ation/financial-calendar\n\n───────────────
+ ─\nÚTSKÝRING – Hvað þýðir þetta?\nAðalfundur er formlegur fund
+ ur hluthafa þar sem meðal annars er fjallað um ársreikning\, stjórnar
+ kjör og ráðstöfun hagnaðar. Ef lagt er til að greiða arð er hann a
+ fgreiddur samkvæmt dagskrá fundarins\; fundardagurinn einn staðfestir e
+ kki arðgreiðslu.
 URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
  inancial-calendar
 STATUS:CONFIRMED
@@ -151,13 +197,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cbi-fsc-2027-1@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270317T083000Z
 SUMMARY:Seðlabankinn – Yfirlýsing fjármálastöðugleikanefndar
 DESCRIPTION:Fyrirhuguð birting yfirlýsingar fjármálastöðugleikanefnda
  r samkvæmt opinberu dagatali.\nHeimild: https://cb.is/news-and-publicatio
- ns/events/event/statement-of-the-financial-stability-committee-2027-03-17
+ ns/events/event/statement-of-the-financial-stability-committee-2027-03-17\
+ n\n────────────────\nÚTSKÝRING – Hvað
+  þýðir þetta?\nFjármálastöðugleikanefnd metur áhættu í fjármá
+ lakerfinu og fjallar meðal annars um viðnámsþrótt fjármálafyrirtæk
+ ja. Nefndin getur tilkynnt um breytingar á þjóðhagsvarúðartækjum\, 
+ svo sem sveiflujöfnunarauka.
 URL:https://cb.is/news-and-publications/events/event/statement-of-the-finan
  cial-stability-committee-2027-03-17
 STATUS:CONFIRMED
@@ -165,13 +216,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cbi-mpc-2027-2@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270407T083000Z
 SUMMARY:Seðlabankinn – Stýrivaxtaákvörðun
 DESCRIPTION:Fyrirhuguð birting yfirlýsingar peningastefnunefndar. Dagsetn
  ing getur breyst.\nHeimild: https://cb.is/news-and-publications/events/eve
- nt/statement-of-the-monetary-policy-committee-2027-02-03
+ nt/statement-of-the-monetary-policy-committee-2027-02-03\n\n────
+ ────────────\nÚTSKÝRING – Hvað þýðir þett
+ a?\nPeningastefnunefnd ákveður meginvexti Seðlabankans. Stýrivextir ha
+ fa áhrif á fjármögnunarkostnað\, innláns- og útlánsvexti\, eftirsp
+ urn og verðbólgu. Ákvörðunin getur falið í sér hækkun\, lækkun e
+ ða óbreytta vexti.
 URL:https://cb.is/news-and-publications/events/event/statement-of-the-monet
  ary-policy-committee-2027-02-03
 STATUS:CONFIRMED
@@ -179,42 +235,55 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:isb-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:Íslandsbanki – Uppgjör (1. ársfj. 2027)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
  etur breyst.\nHeimild: https://www.islandsbanki.is/en/article/financial-ca
- lendar
+ lendar\n\n────────────────\nÚTSKÝRING 
+ – Hvað þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar um afkom
+ u og fjárhagsstöðu félagsins á tilteknu tímabili. Það hjálpar til
+  við að bera rekstur saman við fyrri tímabil og meta þróun tekna\, h
+ agnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.islandsbanki.is/en/article/financial-calendar
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:isb-q1-2027-investor@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Íslandsbanki – Fjárfestafundur 1. ársfj. 2027
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  a\; dagsetning getur breyst.\nHeimild: https://www.islandsbanki.is/en/arti
- cle/financial-calendar
+ cle/financial-calendar\n\n────────────────
+ \nÚTSKÝRING – Hvað þýðir þetta?\nÁ fjárfestafundi kynna stjórn
+ endur yfirleitt afkomu\, helstu rekstrarþætti og horfur og svara eftir a
+ tvikum spurningum. Þar má fá nánara samhengi við birt fjárhagsuppgj
+ ör.
 URL:https://www.islandsbanki.is/en/article/financial-calendar
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:arion-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:Arion banki – Uppgjör 1. ársfjórðungs 2027
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
  nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
- ation/financial-calendar
+ ation/financial-calendar\n\n───────────────
+ ─\nÚTSKÝRING – Hvað þýðir þetta?\nÁrshlutauppgjör veitir uppl
+ ýsingar um afkomu og fjárhagsstöðu félagsins á tilteknu tímabili. 
+ Það hjálpar til við að bera rekstur saman við fyrri tímabil og meta
+  þróun tekna\, hagnaðar\, skulda og sjóðstreymis eftir því sem birt
+  er.
 URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
  inancial-calendar
 STATUS:CONFIRMED
@@ -222,14 +291,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:arion-q1-2027-investor@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:Arion banki – Fjárfestafundur 1. ársfjórðungs
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
  nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
- ation/financial-calendar
+ ation/financial-calendar\n\n───────────────
+ ─\nÚTSKÝRING – Hvað þýðir þetta?\nÁ fjárfestafundi kynna stj
+ órnendur yfirleitt afkomu\, helstu rekstrarþætti og horfur og svara eft
+ ir atvikum spurningum. Þar má fá nánara samhengi við birt fjárhagsup
+ pgjör.
 URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
  inancial-calendar
 STATUS:CONFIRMED
@@ -237,13 +310,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cbi-mpc-2027-3@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270520T083000Z
 SUMMARY:Seðlabankinn – Stýrivaxtaákvörðun
 DESCRIPTION:Fyrirhuguð birting yfirlýsingar peningastefnunefndar. Dagsetn
  ing getur breyst.\nHeimild: https://cb.is/news-and-publications/events/eve
- nt/statement-of-the-monetary-policy-committee-2027-02-03
+ nt/statement-of-the-monetary-policy-committee-2027-02-03\n\n────
+ ────────────\nÚTSKÝRING – Hvað þýðir þett
+ a?\nPeningastefnunefnd ákveður meginvexti Seðlabankans. Stýrivextir ha
+ fa áhrif á fjármögnunarkostnað\, innláns- og útlánsvexti\, eftirsp
+ urn og verðbólgu. Ákvörðunin getur falið í sér hækkun\, lækkun e
+ ða óbreytta vexti.
 URL:https://cb.is/news-and-publications/events/event/statement-of-the-monet
  ary-policy-committee-2027-02-03
 STATUS:CONFIRMED
@@ -251,13 +329,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cbi-fsc-2027-2@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART:20270609T083000Z
 SUMMARY:Seðlabankinn – Yfirlýsing fjármálastöðugleikanefndar
 DESCRIPTION:Fyrirhuguð birting yfirlýsingar fjármálastöðugleikanefnda
  r samkvæmt opinberu dagatali.\nHeimild: https://cb.is/news-and-publicatio
- ns/events/event/statement-of-the-financial-stability-committee-2027-06-09
+ ns/events/event/statement-of-the-financial-stability-committee-2027-06-09\
+ n\n────────────────\nÚTSKÝRING – Hvað
+  þýðir þetta?\nFjármálastöðugleikanefnd metur áhættu í fjármá
+ lakerfinu og fjallar meðal annars um viðnámsþrótt fjármálafyrirtæk
+ ja. Nefndin getur tilkynnt um breytingar á þjóðhagsvarúðartækjum\, 
+ svo sem sveiflujöfnunarauka.
 URL:https://cb.is/news-and-publications/events/event/statement-of-the-finan
  cial-stability-committee-2027-06-09
 STATUS:CONFIRMED
@@ -265,14 +348,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:arion-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270729
 SUMMARY:Arion banki – Uppgjör 2. ársfjórðungs 2027
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
  nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
- ation/financial-calendar
+ ation/financial-calendar\n\n───────────────
+ ─\nÚTSKÝRING – Hvað þýðir þetta?\nÁrshlutauppgjör veitir uppl
+ ýsingar um afkomu og fjárhagsstöðu félagsins á tilteknu tímabili. 
+ Það hjálpar til við að bera rekstur saman við fyrri tímabil og meta
+  þróun tekna\, hagnaðar\, skulda og sjóðstreymis eftir því sem birt
+  er.
 URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
  inancial-calendar
 STATUS:CONFIRMED
@@ -280,28 +368,36 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:isb-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270729
 SUMMARY:Íslandsbanki – Uppgjör (2. ársfj. 2027)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
  etur breyst.\nHeimild: https://www.islandsbanki.is/en/article/financial-ca
- lendar
+ lendar\n\n────────────────\nÚTSKÝRING 
+ – Hvað þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar um afkom
+ u og fjárhagsstöðu félagsins á tilteknu tímabili. Það hjálpar til
+  við að bera rekstur saman við fyrri tímabil og meta þróun tekna\, h
+ agnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.islandsbanki.is/en/article/financial-calendar
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:arion-q2-2027-investor@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270729
 DTEND;VALUE=DATE:20270730
 SUMMARY:Arion banki – Fjárfestafundur 2. ársfjórðungs
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
  nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
- ation/financial-calendar
+ ation/financial-calendar\n\n───────────────
+ ─\nÚTSKÝRING – Hvað þýðir þetta?\nÁ fjárfestafundi kynna stj
+ órnendur yfirleitt afkomu\, helstu rekstrarþætti og horfur og svara eft
+ ir atvikum spurningum. Þar má fá nánara samhengi við birt fjárhagsup
+ pgjör.
 URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
  inancial-calendar
 STATUS:CONFIRMED
@@ -309,28 +405,37 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:isb-q2-2027-investor@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270729
 DTEND;VALUE=DATE:20270730
 SUMMARY:Íslandsbanki – Fjárfestafundur 2. ársfj. 2027
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  a\; dagsetning getur breyst.\nHeimild: https://www.islandsbanki.is/en/arti
- cle/financial-calendar
+ cle/financial-calendar\n\n────────────────
+ \nÚTSKÝRING – Hvað þýðir þetta?\nÁ fjárfestafundi kynna stjórn
+ endur yfirleitt afkomu\, helstu rekstrarþætti og horfur og svara eftir a
+ tvikum spurningum. Þar má fá nánara samhengi við birt fjárhagsuppgj
+ ör.
 URL:https://www.islandsbanki.is/en/article/financial-calendar
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cbi-mpc-2027-4@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270818
 DTEND;VALUE=DATE:20270819
 SUMMARY:Seðlabankinn – Stýrivaxtaákvörðun
 DESCRIPTION:Fyrirhuguð birting yfirlýsingar peningastefnunefndar. Dagsetn
  ing getur breyst.\nHeimild: https://cb.is/news-and-publications/events/eve
- nt/statement-of-the-monetary-policy-committee-2027-02-03
+ nt/statement-of-the-monetary-policy-committee-2027-02-03\n\n────
+ ────────────\nÚTSKÝRING – Hvað þýðir þett
+ a?\nPeningastefnunefnd ákveður meginvexti Seðlabankans. Stýrivextir ha
+ fa áhrif á fjármögnunarkostnað\, innláns- og útlánsvexti\, eftirsp
+ urn og verðbólgu. Ákvörðunin getur falið í sér hækkun\, lækkun e
+ ða óbreytta vexti.
 URL:https://cb.is/news-and-publications/events/event/statement-of-the-monet
  ary-policy-committee-2027-02-03
 STATUS:CONFIRMED
@@ -338,14 +443,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cbi-fsc-2027-3@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270923
 SUMMARY:Seðlabankinn – Yfirlýsing fjármálastöðugleikanefndar
 DESCRIPTION:Fyrirhuguð birting yfirlýsingar fjármálastöðugleikanefnda
  r samkvæmt opinberu dagatali.\nHeimild: https://cb.is/news-and-publicatio
- ns/events/event/statement-of-the-financial-stability-committee-2027-03-17
+ ns/events/event/statement-of-the-financial-stability-committee-2027-03-17\
+ n\n────────────────\nÚTSKÝRING – Hvað
+  þýðir þetta?\nFjármálastöðugleikanefnd metur áhættu í fjármá
+ lakerfinu og fjallar meðal annars um viðnámsþrótt fjármálafyrirtæk
+ ja. Nefndin getur tilkynnt um breytingar á þjóðhagsvarúðartækjum\, 
+ svo sem sveiflujöfnunarauka.
 URL:https://cb.is/news-and-publications/events/event/statement-of-the-finan
  cial-stability-committee-2027-03-17
 STATUS:CONFIRMED
@@ -353,14 +463,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:arion-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271027
 DTEND;VALUE=DATE:20271028
 SUMMARY:Arion banki – Uppgjör 3. ársfjórðungs 2027
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
  nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
- ation/financial-calendar
+ ation/financial-calendar\n\n───────────────
+ ─\nÚTSKÝRING – Hvað þýðir þetta?\nÁrshlutauppgjör veitir uppl
+ ýsingar um afkomu og fjárhagsstöðu félagsins á tilteknu tímabili. 
+ Það hjálpar til við að bera rekstur saman við fyrri tímabil og meta
+  þróun tekna\, hagnaðar\, skulda og sjóðstreymis eftir því sem birt
+  er.
 URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
  inancial-calendar
 STATUS:CONFIRMED
@@ -368,14 +483,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:arion-q3-2027-investor@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271028
 DTEND;VALUE=DATE:20271029
 SUMMARY:Arion banki – Fjárfestafundur 3. ársfjórðungs
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
  nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
- ation/financial-calendar
+ ation/financial-calendar\n\n───────────────
+ ─\nÚTSKÝRING – Hvað þýðir þetta?\nÁ fjárfestafundi kynna stj
+ órnendur yfirleitt afkomu\, helstu rekstrarþætti og horfur og svara eft
+ ir atvikum spurningum. Þar má fá nánara samhengi við birt fjárhagsup
+ pgjör.
 URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
  inancial-calendar
 STATUS:CONFIRMED
@@ -383,42 +502,55 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:isb-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:1
+DTSTAMP:20261226T074030Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20271028
 DTEND;VALUE=DATE:20271029
 SUMMARY:Íslandsbanki – Uppgjör (3. ársfj. 2027)
 DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
  etur breyst.\nHeimild: https://www.islandsbanki.is/en/article/financial-ca
- lendar
+ lendar\n\n────────────────\nÚTSKÝRING 
+ – Hvað þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar um afkom
+ u og fjárhagsstöðu félagsins á tilteknu tímabili. Það hjálpar til
+  við að bera rekstur saman við fyrri tímabil og meta þróun tekna\, h
+ agnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.islandsbanki.is/en/article/financial-calendar
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:isb-q3-2027-investor@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271029
 DTEND;VALUE=DATE:20271030
 SUMMARY:Íslandsbanki – Fjárfestafundur 3. ársfj. 2027
 DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  a\; dagsetning getur breyst.\nHeimild: https://www.islandsbanki.is/en/arti
- cle/financial-calendar
+ cle/financial-calendar\n\n────────────────
+ \nÚTSKÝRING – Hvað þýðir þetta?\nÁ fjárfestafundi kynna stjórn
+ endur yfirleitt afkomu\, helstu rekstrarþætti og horfur og svara eftir a
+ tvikum spurningum. Þar má fá nánara samhengi við birt fjárhagsuppgj
+ ör.
 URL:https://www.islandsbanki.is/en/article/financial-calendar
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cbi-mpc-2027-5@fjarmal.island-dagatal
-DTSTAMP:20261226T000000Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271118
 SUMMARY:Seðlabankinn – Stýrivaxtaákvörðun
 DESCRIPTION:Fyrirhuguð birting yfirlýsingar peningastefnunefndar. Dagsetn
  ing getur breyst.\nHeimild: https://cb.is/news-and-publications/events/eve
- nt/statement-of-the-monetary-policy-committee-2027-02-03
+ nt/statement-of-the-monetary-policy-committee-2027-02-03\n\n────
+ ────────────\nÚTSKÝRING – Hvað þýðir þett
+ a?\nPeningastefnunefnd ákveður meginvexti Seðlabankans. Stýrivextir ha
+ fa áhrif á fjármögnunarkostnað\, innláns- og útlánsvexti\, eftirsp
+ urn og verðbólgu. Ákvörðunin getur falið í sér hækkun\, lækkun e
+ ða óbreytta vexti.
 URL:https://cb.is/news-and-publications/events/event/statement-of-the-monet
  ary-policy-committee-2027-02-03
 STATUS:CONFIRMED
@@ -426,14 +558,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cbi-fsc-2027-4@fjarmal.island-dagatal
-DTSTAMP:20261226T050915Z
-SEQUENCE:0
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271208
 DTEND;VALUE=DATE:20271209
 SUMMARY:Seðlabankinn – Yfirlýsing fjármálastöðugleikanefndar
 DESCRIPTION:Fyrirhuguð birting yfirlýsingar fjármálastöðugleikanefnda
  r samkvæmt opinberu dagatali.\nHeimild: https://cb.is/news-and-publicatio
- ns/events/event/statement-of-the-financial-stability-committee-2027-03-17
+ ns/events/event/statement-of-the-financial-stability-committee-2027-03-17\
+ n\n────────────────\nÚTSKÝRING – Hvað
+  þýðir þetta?\nFjármálastöðugleikanefnd metur áhættu í fjármá
+ lakerfinu og fjallar meðal annars um viðnámsþrótt fjármálafyrirtæk
+ ja. Nefndin getur tilkynnt um breytingar á þjóðhagsvarúðartækjum\, 
+ svo sem sveiflujöfnunarauka.
 URL:https://cb.is/news-and-publications/events/event/statement-of-the-finan
  cial-stability-committee-2027-03-17
 STATUS:CONFIRMED
