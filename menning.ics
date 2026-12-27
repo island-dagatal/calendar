@@ -1,0 +1,1687 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//island-dagatal//Island Menning og skemmtun//IS
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ísland – Menning og skemmtun
+X-WR-CALDESC:Opinberir menningarviðburðir og skemmtanir á Íslandi. Áhe
+ rsla á höfuðborgarsvæðið.
+X-WR-TIMEZONE:Atlantic/Reykjavik
+X-APPLE-CALENDAR-COLOR:#9864D2
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:menning-h-how-to-become-icelandic-in-60-minutes-202612281900@island-dag
+ atal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20261228T190000Z
+SUMMARY:How to become Icelandic in 60 minutes
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Skemmtun
+DESCRIPTION:Skemmtun samkvæmt auglýstri dagskrá.\n\nLokatími ekki stað
+ festur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra?s
+ yna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-the-music-of-queen-live-202701022000@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270102T200000Z
+SUMMARY:The Music of Queen Live
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/vidburd
+ ir/21021
+URL:https://www.harpa.is/vidburdir/21021
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-a-nyarsball-starfsmanna-manadarins-202701022100@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270102T210000Z
+DTEND:20270102T230000Z
+SUMMARY:Nýársball Starfsmanna mánaðarins
+LOCATION:Ægir 220\, Strandgata 90\, 220 Hafnarfjörður\, Ísland
+CATEGORIES:Dansleikur
+DESCRIPTION:Auglýst dansleikur á opinberri viðburðaskrá. Staðfesting 
+ frá skipuleggjanda ófundin\; athugið dagskrá og miðasölu fyrir mæti
+ ngu. Einnig: https://gjugg.is/event/nyarsball-starfsmannanna-2-januar-a-ae
+ gi-220-i-hafnarfirdi/37580458-5db2-41f5-88df-c7f594e48e39\n\nHeimild og n
+ ánari upplýsingar: https://leit.is/vidburdur/37580458-5db2-41f5-88df-c7f
+ 594e48e39?lang=is
+URL:https://leit.is/vidburdur/37580458-5db2-41f5-88df-c7f594e48e39?lang=is
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-vinartonleikar-sinfoniuhljomsveit-islands-202701071930@island
+ -dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270107T193000Z
+SUMMARY:Vínartónleikar – Sinfóníuhljómsveit Íslands
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-b-nyarstonleikar-unu-torfa-202701082000@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270108T200000Z
+SUMMARY:Nýárstónleikar Unu Torfa
+LOCATION:Bæjarbíó\, Strandgata 6\, 220 Hafnarfjörður\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Miðaverð samkvæmt viðburðarsíðu: 8.990 kr.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://baejarbio.is
+ /vidburdur/nyarstonleikar-unu-torfa/
+URL:https://baejarbio.is/vidburdur/nyarstonleikar-unu-torfa/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-forskot-a-falstaff-202701101100@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270110T110000Z
+SUMMARY:Forskot á Falstaff
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Fjölskylduviðburður
+DESCRIPTION:Fjölskylduviðburður samkvæmt auglýstri dagskrá.\n\nLokat
+ ími ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.har
+ pa.is/dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-ad-verda-operuhetja-i-fimm-einfoldum-skrefum-202701101300@isl
+ and-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270110T130000Z
+SUMMARY:Að verða óperuhetja – í fimm einföldum skrefum
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Fjölskylduviðburður
+DESCRIPTION:Fjölskylduviðburður samkvæmt auglýstri dagskrá.\n\nLokat
+ ími ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.har
+ pa.is/dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-andrew-og-sa-spila-rachmaninoff-2-202701101600@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270110T160000Z
+SUMMARY:Andrew og SÁ spila Rachmaninoff 2
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-gullold-sveiflunnar-storsveit-reykjavikur-202701102000@island
+ -dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270110T200000Z
+SUMMARY:Gullöld sveiflunnar – Stórsveit Reykjavíkur
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Jazz
+DESCRIPTION:Jazz samkvæmt auglýstri dagskrá.\n\nLokatími ekki staðfest
+ ur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra?syna=
+ 120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-opnar-aefingar-sinfoniuhljomsveitar-islands-202701141000@isla
+ nd-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270114T100000Z
+SUMMARY:Opnar æfingar Sinfóníuhljómsveitar Íslands
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-fra-nyja-heiminum-sinfoniuhljomsveit-islands-202701141930@isl
+ and-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270114T193000Z
+SUMMARY:Frá nýja heiminum – Sinfóníuhljómsveit Íslands
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-l-petur-og-kotturinn-brandur-frumsyning-20270116@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270116
+SUMMARY:Pétur og kötturinn Brandur – frumsýning
+LOCATION:Borgarleikhúsið\, Reykjavík\, Ísland
+CATEGORIES:Leiksýning
+DESCRIPTION:Fjölskyldusýning\; tímasetning og miðasala á vef leikhúss
+ ins.\n\nHeimild og nánari upplýsingar: https://www.borgarleikhus.is/syni
+ ngar/petur-og-kotturinn-brandur
+URL:https://www.borgarleikhus.is/syningar/petur-og-kotturinn-brandur
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-sigildir-sunnudagar-songlog-eftir-gylfa-th-gislason-202701171
+ 600@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270117T160000Z
+SUMMARY:Sígildir sunnudagar – Sönglög eftir Gylfa Þ. Gíslason
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-s-mork-hins-skrifada-og-hins-spunna-202701202000@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270120T200000Z
+SUMMARY:Mörk hins skrifaða og hins spunna
+LOCATION:Salurinn\, Hamraborg 6\, 200 Kópavogur\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://salurinn.kop
+ avogur.is/
+URL:https://salurinn.kopavogur.is/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-b-palmi-gunnars-i-baejarbioi-202701212000@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270121T200000Z
+SUMMARY:Pálmi Gunnars í Bæjarbíói
+LOCATION:Bæjarbíó\, Strandgata 6\, 220 Hafnarfjörður\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Miðaverð samkvæmt viðburðarsíðu: 8.990 kr.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://baejarbio.is
+ /vidburdur/palmi-gunnars-i-baejarbioi/
+URL:https://baejarbio.is/vidburdur/palmi-gunnars-i-baejarbioi/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-songbok-gunna-thordar-sinfoniuhljomsveit-islands-202701212000
+ @island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270121T200000Z
+SUMMARY:Söngbók Gunna Þórðar – Sinfóníuhljómsveit Íslands
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra
+ ?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-s-mugison-af-fingrum-fram-202701212030@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270121T203000Z
+SUMMARY:Mugison – Af fingrum fram
+LOCATION:Salurinn\, Hamraborg 6\, 200 Kópavogur\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Miðaverð: 7.900–9.900 kr.\n\nLokatími ekki staðfestur.\n\
+ nHeimild og nánari upplýsingar: https://salurinn.kopavogur.is/event/mugi
+ son-af-fingrum-fram/
+URL:https://salurinn.kopavogur.is/event/mugison-af-fingrum-fram/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-b-palmi-gunnars-i-baejarbioi-202701222000@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270122T200000Z
+SUMMARY:Pálmi Gunnars í Bæjarbíói
+LOCATION:Bæjarbíó\, Strandgata 6\, 220 Hafnarfjörður\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Miðaverð samkvæmt viðburðarsíðu: 8.990 kr.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://baejarbio.is
+ /vidburdur/palmi-gunnars-i-baejarbioi/
+URL:https://baejarbio.is/vidburdur/palmi-gunnars-i-baejarbioi/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-laddi-80-i-eldborg-202701232000@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270123T200000Z
+SUMMARY:Laddi 80 í Eldborg
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Skemmtun
+DESCRIPTION:Skemmtun samkvæmt auglýstri dagskrá.\n\nLokatími ekki stað
+ festur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra?s
+ yna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-mozart-requiem-operukorinn-i-reykjavik-202701241700@island-da
+ gatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270124T170000Z
+SUMMARY:Mozart Requiem – Óperukórinn í Reykjavík
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-upprasin-harun-alfur-flyguy-5-krilljon-202701262000@island-da
+ gatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270126T200000Z
+SUMMARY:Upprásin – HáRún\, ΔΑΙΜΟΝΙΟ\, Álfur Flyguy 5$krilljó
+ n
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra
+ ?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-sinfonian-a-myrkum-202701281930@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270128T193000Z
+SUMMARY:Sinfónían á Myrkum
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-solo-tonskaldid-sem-flytjandi-202701282200@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270128T220000Z
+SUMMARY:SÓLÓ – Tónskáldið sem flytjandi
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra
+ ?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-white-is-the-ever-renewed-accident-of-the-desert-og-gleypa-20
+ 2701291700@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270129T170000Z
+SUMMARY:WHITE IS THE EVER-RENEWED ACCIDENT OF THE DESERT og GLEYPA
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra
+ ?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-vers-perfect-score-202701291800@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270129T180000Z
+SUMMARY:VERS / PERFECT SCORE
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra
+ ?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-osynilegar-borgir-trio-sol-202701291900@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270129T190000Z
+SUMMARY:Ósýnilegar borgir – Tríó Sól
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra
+ ?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-s-blodbond-asgeir-trausti-steini-202701292000@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270129T200000Z
+SUMMARY:Blóðbönd – Ásgeir Trausti & Steini
+LOCATION:Salurinn\, Hamraborg 6\, 200 Kópavogur\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://salurinn.kopavogur.i
+ s/
+URL:https://salurinn.kopavogur.is/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-carolin-widmann-einleikstonleikar-202701292000@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270129T200000Z
+SUMMARY:Carolin Widmann – Einleikstónleikar
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra
+ ?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-b-jonas-sig-ritvelar-framtidarinnar-202701292000@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270129T200000Z
+SUMMARY:Jónas Sig & Ritvélar framtíðarinnar
+LOCATION:Bæjarbíó\, Strandgata 6\, 220 Hafnarfjörður\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Miðaverð samkvæmt viðburðarsíðu: 8.990 kr.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://baejarbio.is
+ /vidburdur/jonas-sig-ritvelar-framtidarinnar/
+URL:https://baejarbio.is/vidburdur/jonas-sig-ritvelar-framtidarinnar/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-ouroboros-caput-ensemble-202701292100@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270129T210000Z
+SUMMARY:OUROBOROS – Caput Ensemble
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra
+ ?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-mit-og-muba-a-myrkum-202701301300@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270130T130000Z
+SUMMARY:Mít og Muba á Myrkum
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra
+ ?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-kammerkorinn-huldur-202701301600@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270130T160000Z
+SUMMARY:Kammerkórinn Huldur
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra
+ ?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-4x4-tuha-tubjo-202701301730@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270130T173000Z
+SUMMARY:4x4 – TuHa? TuBjö!
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra
+ ?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-diskantdraumar-n-icegirls-202701301900@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270130T190000Z
+SUMMARY:Diskantdraumar – (N)ICEGIRLS
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra
+ ?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-s-blodbond-asgeir-trausti-steini-202701302000@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270130T200000Z
+SUMMARY:Blóðbönd – Ásgeir Trausti & Steini
+LOCATION:Salurinn\, Hamraborg 6\, 200 Kópavogur\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://salurinn.kopavogur.i
+ s/
+URL:https://salurinn.kopavogur.is/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-kammersveitin-a-myrkum-202701302100@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270130T210000Z
+SUMMARY:Kammersveitin á Myrkum
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra
+ ?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-103-202701302215@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270130T221500Z
+SUMMARY:103°
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra
+ ?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-krakkarokkur-fra-marbendli-202701311200@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270131T120000Z
+SUMMARY:Krakkarökkur: Frá marbendli
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Fjölskylduviðburður
+DESCRIPTION:Fjölskylduviðburður samkvæmt auglýstri dagskrá.\n\nLokat
+ ími ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.har
+ pa.is/dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-duo-i-aldarfjordung-gudrun-johanna-og-francisco-javier-202701
+ 311600@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270131T160000Z
+SUMMARY:Dúó í aldarfjórðung – Guðrún Jóhanna og Francisco Javier
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-arnheidur-syngur-mahler-sinfoniuhljomsveit-islands-2027020419
+ 30@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270204T193000Z
+SUMMARY:Arnheiður syngur Mahler – Sinfóníuhljómsveit Íslands
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-b-biddu-bara-thetta-reddast-202702042000@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270204T200000Z
+SUMMARY:Bíddu bara – ÞETTA REDDAST
+LOCATION:Bæjarbíó\, Strandgata 6\, 220 Hafnarfjörður\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Sketsa- og uppistandssýning með Björk Jakobs\, Sölku Sól o
+ g Selmu Björns. Miðaverð: 9.990 kr.\n\nLokatími ekki staðfestur.\n\nH
+ eimild og nánari upplýsingar: https://baejarbio.is/vidburdur/biddu-bara-
+ thetta-reddast/
+URL:https://baejarbio.is/vidburdur/biddu-bara-thetta-reddast/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-b-biddu-bara-thetta-reddast-202702052000@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270205T200000Z
+SUMMARY:Bíddu bara – ÞETTA REDDAST
+LOCATION:Bæjarbíó\, Strandgata 6\, 220 Hafnarfjörður\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Sketsa- og uppistandssýning með Björk Jakobs\, Sölku Sól o
+ g Selmu Björns. Miðaverð: 9.990 kr.\n\nLokatími ekki staðfestur.\n\nH
+ eimild og nánari upplýsingar: https://baejarbio.is/vidburdur/biddu-bara-
+ thetta-reddast/
+URL:https://baejarbio.is/vidburdur/biddu-bara-thetta-reddast/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-f-vetrarhatid-20270205@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:Vetrarhátíð
+LOCATION:Höfuðborgarsvæðið\, Ísland
+CATEGORIES:Hátíð
+DESCRIPTION:Ókeypis viðburðir í sex sveitarfélögum. Nýjasta hátíð
+ arsíða tilgreinir 5.–7. febrúar en önnur opinber síða 4.–7. febr
+ úar\; upphafsdagur þarfnast staðfestingar.\n\nHeimild og nánari upplý
+ singar: https://reykjavik.is/vetrarhatid
+URL:https://reykjavik.is/vetrarhatid
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-kmk70-nr-4-kammermusikklubburinn-sjotugur-202702071600@island
+ -dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270207T160000Z
+SUMMARY:KMK70 nr. 4 – Kammermúsíkklúbburinn sjötugur
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-b-biddu-bara-thetta-reddast-202702072000@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270207T200000Z
+SUMMARY:Bíddu bara – ÞETTA REDDAST
+LOCATION:Bæjarbíó\, Strandgata 6\, 220 Hafnarfjörður\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Sketsa- og uppistandssýning með Björk Jakobs\, Sölku Sól o
+ g Selmu Björns. Miðaverð: 9.990 kr.\n\nLokatími ekki staðfestur.\n\nH
+ eimild og nánari upplýsingar: https://baejarbio.is/vidburdur/biddu-bara-
+ thetta-reddast/
+URL:https://baejarbio.is/vidburdur/biddu-bara-thetta-reddast/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-prometheifur-sinfoniuhljomsveit-islands-202702111930@island-d
+ agatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270211T193000Z
+SUMMARY:Prómeþeifur – Sinfóníuhljómsveit Íslands
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-b-biddu-bara-thetta-reddast-202702112000@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270211T200000Z
+SUMMARY:Bíddu bara – ÞETTA REDDAST
+LOCATION:Bæjarbíó\, Strandgata 6\, 220 Hafnarfjörður\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Sketsa- og uppistandssýning með Björk Jakobs\, Sölku Sól o
+ g Selmu Björns. Miðaverð: 9.990 kr.\n\nLokatími ekki staðfestur.\n\nH
+ eimild og nánari upplýsingar: https://baejarbio.is/vidburdur/biddu-bara-
+ thetta-reddast/
+URL:https://baejarbio.is/vidburdur/biddu-bara-thetta-reddast/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-s-briet-af-fingrum-fram-202702112030@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270211T203000Z
+SUMMARY:Bríet – Af fingrum fram
+LOCATION:Salurinn\, Hamraborg 6\, 200 Kópavogur\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://salurinn.kopavogur.i
+ s/
+URL:https://salurinn.kopavogur.is/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-a-country-night-in-nashville-202702122000@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270212T200000Z
+SUMMARY:A Country Night in Nashville
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra
+ ?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-b-biddu-bara-thetta-reddast-202702122000@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270212T200000Z
+SUMMARY:Bíddu bara – ÞETTA REDDAST
+LOCATION:Bæjarbíó\, Strandgata 6\, 220 Hafnarfjörður\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Sketsa- og uppistandssýning með Björk Jakobs\, Sölku Sól o
+ g Selmu Björns. Miðaverð: 9.990 kr.\n\nLokatími ekki staðfestur.\n\nH
+ eimild og nánari upplýsingar: https://baejarbio.is/vidburdur/biddu-bara-
+ thetta-reddast/
+URL:https://baejarbio.is/vidburdur/biddu-bara-thetta-reddast/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-hannigan-chamayou-kammertonleikar-202702131700@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270213T170000Z
+SUMMARY:Hannigan & Chamayou – Kammertónleikar
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-b-jon-jonsson-i-baejarbio-202702132000@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270213T200000Z
+SUMMARY:Jón Jónsson í Bæjarbíó
+LOCATION:Bæjarbíó\, Strandgata 6\, 220 Hafnarfjörður\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Einnig auglýst á dagskrá Bæjarbíós: https://baejarbio.is/
+ \n\nLokatími ekki staðfestur.\n\nHeimild og nánari upplýsingar: https:
+ //tonlistarfolk.is/vidburdir/jon-jonsson-i-baejarbio-1234
+URL:https://tonlistarfolk.is/vidburdir/jon-jonsson-i-baejarbio-1234
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-tonlistarkviss-fjolskyldunnar-8-ara-202702141400@island-dagat
+ al
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270214T140000Z
+SUMMARY:Tónlistarkviss fjölskyldunnar (8 ára+)
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Fjölskylduviðburður
+DESCRIPTION:Fjölskylduviðburður samkvæmt auglýstri dagskrá.\n\nLokat
+ ími ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.har
+ pa.is/dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-megas-fyrir-piano-og-strengjakvartett-202702141600@island-dag
+ atal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270214T160000Z
+SUMMARY:Megas fyrir píanó og strengjakvartett
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-b-biddu-bara-thetta-reddast-202702142000@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270214T200000Z
+SUMMARY:Bíddu bara – ÞETTA REDDAST
+LOCATION:Bæjarbíó\, Strandgata 6\, 220 Hafnarfjörður\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Sketsa- og uppistandssýning með Björk Jakobs\, Sölku Sól o
+ g Selmu Björns. Miðaverð: 9.990 kr.\n\nLokatími ekki staðfestur.\n\nH
+ eimild og nánari upplýsingar: https://baejarbio.is/vidburdur/biddu-bara-
+ thetta-reddast/
+URL:https://baejarbio.is/vidburdur/biddu-bara-thetta-reddast/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-candy-floss-a-rafgitar-francesco-rista-202702211600@island-da
+ gatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270221T160000Z
+SUMMARY:Candy Floss á rafgítar – Francesco Rista
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra
+ ?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-sigurdur-flosason-daniel-nolgard-utgafutonleikar-202702212000
+ @island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270221T200000Z
+SUMMARY:Sigurður Flosason / Daniel Nolgård – útgáfutónleikar
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Jazz
+DESCRIPTION:Jazz samkvæmt auglýstri dagskrá.\n\nLokatími ekki staðfest
+ ur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra?syna=
+ 120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-s-fra-helgisidum-til-rapsodiu-202702242000@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270224T200000Z
+SUMMARY:Frá helgisiðum til rapsódíu
+LOCATION:Salurinn\, Hamraborg 6\, 200 Kópavogur\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://salurinn.kop
+ avogur.is/
+URL:https://salurinn.kopavogur.is/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-skies-pianotonleikar-nikola-pesic-202702251930@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270225T193000Z
+SUMMARY:SKIES – Píanótónleikar Nikola Pešić
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-s-blodbond-pall-oskar-diddu-202702252000@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270225T200000Z
+SUMMARY:Blóðbönd – Páll Óskar & Diddú
+LOCATION:Salurinn\, Hamraborg 6\, 200 Kópavogur\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://salurinn.kopavogur.i
+ s/
+URL:https://salurinn.kopavogur.is/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-s-blodbond-pall-oskar-diddu-202702262000@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270226T200000Z
+SUMMARY:Blóðbönd – Páll Óskar & Diddú
+LOCATION:Salurinn\, Hamraborg 6\, 200 Kópavogur\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://salurinn.kopavogur.i
+ s/
+URL:https://salurinn.kopavogur.is/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-petur-og-ulfurinn-202702281100@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270228T110000Z
+SUMMARY:Pétur og úlfurinn
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Fjölskylduviðburður
+DESCRIPTION:Fjölskylduviðburður samkvæmt auglýstri dagskrá.\n\nLokat
+ ími ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.har
+ pa.is/dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-pall-palomares-nina-margret-202702281600@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270228T160000Z
+SUMMARY:Páll Palomares & Nína Margrét
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-upprasin-roshildur-simmi-nuclear-nathan-202703022000@island-d
+ agatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270302T200000Z
+SUMMARY:Upprásin – Róshildur\, Simmi\, Nuclear Nathan
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra
+ ?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-grzegorz-niemczuk-hljomleikar-til-heidurs-chopin-202703051930
+ @island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270305T193000Z
+SUMMARY:Grzegorz Niemczuk – Hljómleikar til heiðurs Chopin
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-palli-var-einn-i-heiminum-202703061300@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270306T130000Z
+SUMMARY:Palli var einn í heiminum
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Fjölskylduviðburður
+DESCRIPTION:Fjölskylduviðburður samkvæmt auglýstri dagskrá.\n\nLokat
+ ími ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.har
+ pa.is/dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-falstaff-operan-202703061930@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270306T193000Z
+SUMMARY:Falstaff – Óperan
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Ópera
+DESCRIPTION:Ópera samkvæmt auglýstri dagskrá.\n\nLokatími ekki staðfe
+ stur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra?syn
+ a=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-kikjum-baksvids-fyrir-9-15-ara-202703071300@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270307T130000Z
+SUMMARY:Kíkjum baksviðs! (fyrir 9–15 ára)
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Fjölskylduviðburður
+DESCRIPTION:Fjölskylduviðburður samkvæmt auglýstri dagskrá.\n\nLokat
+ ími ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.har
+ pa.is/dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-tvofold-barokkveisla-202703071600@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270307T160000Z
+SUMMARY:Tvöföld barokkveisla
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-morgan-jay-la-dolce-vita-tour-202703081900@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270308T190000Z
+SUMMARY:Morgan Jay: La Dolce Vita Tour
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Uppistand samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra
+ ?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-s-tileinkun-202703102000@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270310T200000Z
+SUMMARY:Tileinkun
+LOCATION:Salurinn\, Hamraborg 6\, 200 Kópavogur\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://salurinn.kop
+ avogur.is/
+URL:https://salurinn.kopavogur.is/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-asta-dora-leikur-grieg-sinfoniuhljomsveit-islands-20270311193
+ 0@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270311T193000Z
+SUMMARY:Ásta Dóra leikur Grieg – Sinfóníuhljómsveit Íslands
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-s-daniel-agust-af-fingrum-fram-202703112030@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270311T203000Z
+SUMMARY:Daníel Ágúst – Af fingrum fram
+LOCATION:Salurinn\, Hamraborg 6\, 200 Kópavogur\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://salurinn.kopavogur.i
+ s/event/mugison-af-fingrum-fram/
+URL:https://salurinn.kopavogur.is/event/mugison-af-fingrum-fram/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-f-musiktilraunir-undankvold-20270311@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270315
+SUMMARY:Músíktilraunir – undankvöld
+LOCATION:Reykjavík\, Ísland
+CATEGORIES:Hátíð
+DESCRIPTION:Fjögur undankvöld\; nákvæm dagskrá kemur frá skipuleggjan
+ da.\n\nHeimild og nánari upplýsingar: https://reykjavik.is/musiktilrauni
+ r
+URL:https://reykjavik.is/musiktilraunir
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-mattheusarpassian-sinfoniuhljomsveit-islands-202703181900@isl
+ and-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270318T190000Z
+SUMMARY:Mattheusarpassían – Sinfóníuhljómsveit Íslands
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-b-dimma-snyr-aftur-i-baejarbio-202703202000@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270320T200000Z
+SUMMARY:DIMMA snýr aftur í Bæjarbíó!
+LOCATION:Bæjarbíó\, Strandgata 6\, 220 Hafnarfjörður\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Miðaverð samkvæmt viðburðarsíðu: 7.990 kr.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://baejarbio.is
+ /vidburdur/dimma-snyr-aftur-i-baejarbio/
+URL:https://baejarbio.is/vidburdur/dimma-snyr-aftur-i-baejarbio/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-stewart-copeland-police-deranged-for-orchestra-202703212000@i
+ sland-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270321T200000Z
+SUMMARY:Stewart Copeland – Police Deranged for Orchestra
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra
+ ?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-f-musiktilraunir-urslitakvold-20270321@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Músíktilraunir – úrslitakvöld
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Hátíð
+DESCRIPTION:Úrslitakvöld tónlistarhátíðarinnar.\n\nHeimild og nánari
+  upplýsingar: https://reykjavik.is/musiktilraunir
+URL:https://reykjavik.is/musiktilraunir
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-reykjavik-early-music-festival-paskakantotur-202703231900@isl
+ and-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270323T190000Z
+SUMMARY:Reykjavík Early Music Festival – Páskakantötur
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-reykjavik-early-music-festival-hirddansar-og-ludrathytur-2027
+ 03241900@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270324T190000Z
+SUMMARY:Reykjavík Early Music Festival – Hirðdansar og lúðraþytur
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-reykjavik-early-music-festival-ahrifavaldarnir-202703251900@i
+ sland-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270325T190000Z
+SUMMARY:Reykjavík Early Music Festival – Áhrifavaldarnir
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-f-aldrei-for-eg-sudur-20270326@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270328
+SUMMARY:Aldrei fór ég suður
+LOCATION:Ísafjörður\, Ísland
+CATEGORIES:Hátíð
+DESCRIPTION:Tónlistarhátíð\; sjá dagskrá skipuleggjanda.\n\nHeimild o
+ g nánari upplýsingar: https://www.aldrei.is/aldrei_for_eg_sudur/
+URL:https://www.aldrei.is/aldrei_for_eg_sudur/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-b-stebbi-og-eyfi-i-baejarbio-202703272000@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270327T200000Z
+SUMMARY:Stebbi og Eyfi í Bæjarbíó
+LOCATION:Bæjarbíó\, Strandgata 6\, 220 Hafnarfjörður\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Miðaverð samkvæmt viðburðarsíðu: 8.990 kr.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://baejarbio.is
+ /vidburdur/stebbi-og-eyfi-i-baejarbio/
+URL:https://baejarbio.is/vidburdur/stebbi-og-eyfi-i-baejarbio/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-hisaishi-stjornar-hisaishi-sinfoniuhljomsveit-islands-2027040
+ 21930@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270402T193000Z
+SUMMARY:Hisaishi stjórnar Hisaishi – Sinfóníuhljómsveit Íslands
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-kmk70-nr-5-gardur-gledi-og-sorgar-202704041600@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270404T160000Z
+SUMMARY:KMK70 nr. 5 – Garður gleði og sorgar
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-s-olof-arnalds-af-fingrum-fram-202704082030@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270408T203000Z
+SUMMARY:Ólöf Arnalds – Af fingrum fram
+LOCATION:Salurinn\, Hamraborg 6\, 200 Kópavogur\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://salurinn.kopavogur.i
+ s/event/mugison-af-fingrum-fram/
+URL:https://salurinn.kopavogur.is/event/mugison-af-fingrum-fram/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-lion-king-biotonleikar-sinfoniuhljomsveit-islands-20270409190
+ 0@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270409T190000Z
+SUMMARY:Lion King bíótónleikar – Sinfóníuhljómsveit Íslands
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra
+ ?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-lion-king-biotonleikar-med-islensku-tali-202704101400@island-
+ dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270410T140000Z
+SUMMARY:Lion King bíótónleikar með íslensku tali
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Fjölskylduviðburður
+DESCRIPTION:Fjölskylduviðburður samkvæmt auglýstri dagskrá.\n\nLokat
+ ími ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.har
+ pa.is/dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-sungid-fyrir-dyrin-202704111100@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270411T110000Z
+SUMMARY:Sungið fyrir dýrin
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Fjölskylduviðburður
+DESCRIPTION:Fjölskylduviðburður samkvæmt auglýstri dagskrá.\n\nLokat
+ ími ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.har
+ pa.is/dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-upprasin-synthea-starlight-smurjon-sot-202704132000@island-da
+ gatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270413T200000Z
+SUMMARY:Upprásin – Synthea Starlight\, Smurjón\, Sót
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra
+ ?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-eva-stjornar-bruckner-5-sinfoniuhljomsveit-islands-2027041519
+ 30@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270415T193000Z
+SUMMARY:Eva stjórnar Bruckner 5 – Sinfóníuhljómsveit Íslands
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-ungir-einleikarar-2027-sinfoniuhljomsveit-islands-20270423193
+ 0@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270423T193000Z
+SUMMARY:Ungir einleikarar 2027 – Sinfóníuhljómsveit Íslands
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-sir-elton-john-80-ara-heidurstonleikar-202704242000@island-da
+ gatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270424T200000Z
+SUMMARY:Sir Elton John 80 ára heiðurstónleikar
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra
+ ?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-leonskaja-leikur-mozart-sinfoniuhljomsveit-islands-2027042919
+ 30@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270429T193000Z
+SUMMARY:Leonskaja leikur Mozart – Sinfóníuhljómsveit Íslands
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-maximus-musikus-heimsaekir-hljomsveitina-202705021100@island-
+ dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270502T110000Z
+SUMMARY:Maxímús Músíkús heimsækir hljómsveitina
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Fjölskylduviðburður
+DESCRIPTION:Fjölskylduviðburður samkvæmt auglýstri dagskrá.\n\nLokat
+ ími ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.har
+ pa.is/dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-kmk70-nr-6-heimbod-202705021600@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270502T160000Z
+SUMMARY:KMK70 nr. 6 – Heimboð
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-upprasin-skadi-thordardottir-thrumudaetur-sanju-shinju-202705
+ 042000@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270504T200000Z
+SUMMARY:Upprásin – Skaði Þórðardóttir\, Þrumudætur\, Sanju Shinju
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
+ ðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra
+ ?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-s-soli-holm-af-fingrum-fram-202705062030@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270506T203000Z
+SUMMARY:Sóli Hólm – Af fingrum fram
+LOCATION:Salurinn\, Hamraborg 6\, 200 Kópavogur\, Ísland
+CATEGORIES:Skemmtun
+DESCRIPTION:Skemmtun samkvæmt auglýstri dagskrá.\n\nLokatími ekki stað
+ festur.\n\nHeimild og nánari upplýsingar: https://salurinn.kopavogur.is/
+ event/mugison-af-fingrum-fram/
+URL:https://salurinn.kopavogur.is/event/mugison-af-fingrum-fram/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-i-graenni-lautu-sinfoniuhljomsveit-islands-202705081400@islan
+ d-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270508T140000Z
+SUMMARY:Í grænni lautu – Sinfóníuhljómsveit Íslands
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-tonskaldid-alexandra-chernyshova-202705091600@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270509T160000Z
+SUMMARY:Tónskáldið Alexandra Chernyshova
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-antonini-avital-sinfoniuhljomsveit-islands-202705201930@islan
+ d-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270520T193000Z
+SUMMARY:Antonini & Avital – Sinfóníuhljómsveit Íslands
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-oskubuska-cinderella-on-ice-202705221530@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270522T153000Z
+SUMMARY:Öskubuska – Cinderella on Ice
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Skemmtun
+DESCRIPTION:Skemmtun samkvæmt auglýstri dagskrá.\n\nLokatími ekki stað
+ festur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra?s
+ yna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-listauppskera-fellaskola-202705231300@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270523T130000Z
+SUMMARY:Listauppskera Fellaskóla
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Fjölskylduviðburður
+DESCRIPTION:Fjölskylduviðburður samkvæmt auglýstri dagskrá.\n\nLokat
+ ími ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.har
+ pa.is/dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-fronsk-veisla-202705231600@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270523T160000Z
+SUMMARY:Frönsk veisla
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-ny-islensk-tonlist-storsveit-reykjavikur-202705232000@island-
+ dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270523T200000Z
+SUMMARY:Ný íslensk tónlist – Stórsveit Reykjavíkur
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Jazz
+DESCRIPTION:Jazz samkvæmt auglýstri dagskrá.\n\nLokatími ekki staðfest
+ ur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra?syna=
+ 120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-freyja-sinfoniuhljomsveit-islands-202705271930@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270527T193000Z
+SUMMARY:Freyja – Sinfóníuhljómsveit Íslands
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Klassísk tónlist
+DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími 
+ ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
+ /dagskra?syna=120
+URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-h-diana-krall-202709132000@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART:20270913T200000Z
+SUMMARY:Diana Krall
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Jazz
+DESCRIPTION:Jazz samkvæmt auglýstri dagskrá.\n\nLokatími ekki staðfest
+ ur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra?categ
+ ory=jazz-og-blus
+URL:https://www.harpa.is/dagskra?category=jazz-og-blus
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-f-iceland-airwaves-20271111@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271114
+SUMMARY:Iceland Airwaves
+LOCATION:Reykjavík\, Ísland
+CATEGORIES:Hátíð
+DESCRIPTION:Tónlistarhátíð á mörgum stöðum í Reykjavík.\n\nHeimil
+ d og nánari upplýsingar: https://icelandairwaves.is/
+URL:https://icelandairwaves.is/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
