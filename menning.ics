@@ -4,12 +4,27 @@ PRODID:-//island-dagatal//Island Menning og skemmtun//IS
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Ísland – Menning og skemmtun
-X-WR-CALDESC:Opinberir menningarviðburðir og skemmtanir á Íslandi. Áhe
- rsla á höfuðborgarsvæðið.
+X-WR-CALDESC:Menning og skemmtun á höfuðborgarsvæðinu.
 X-WR-TIMEZONE:Atlantic/Reykjavik
 X-APPLE-CALENDAR-COLOR:#9864D2
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:menning-haskolabio-ari-eldjarn-aramotaskop-2026-202612281800@island-dag
+ atal
+DTSTAMP:20261227T211700Z
+SEQUENCE:0
+DTSTART:20261228T180000Z
+SUMMARY:Ari Eldjárn: Áramótaskop 2026
+LOCATION:Háskólabíó\, Hagatorg\, 107 Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Miðaverð frá 9.990 kr. Uppselt samkvæmt Tix við skráningu
+  27. desember 2026.\nLokatími ekki staðfestur.\nHeimild og miðasala: ht
+ tps://tix.is/event/22147
+URL:https://tix.is/event/22147
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 BEGIN:VEVENT
 UID:menning-h-how-to-become-icelandic-in-60-minutes-202612281900@island-dag
  atal
@@ -23,6 +38,86 @@ DESCRIPTION:Skemmtun samkvæmt auglýstri dagskrá.\n\nLokatími ekki stað
  festur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra?s
  yna=120
 URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-haskolabio-ari-eldjarn-aramotaskop-2026-202612282100@island-dag
+ atal
+DTSTAMP:20261227T211700Z
+SEQUENCE:0
+DTSTART:20261228T210000Z
+SUMMARY:Ari Eldjárn: Áramótaskop 2026
+LOCATION:Háskólabíó\, Hagatorg\, 107 Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Miðaverð frá 9.990 kr. Uppselt samkvæmt Tix við skráningu
+  27. desember 2026.\nLokatími ekki staðfestur.\nHeimild og miðasala: ht
+ tps://tix.is/event/22147
+URL:https://tix.is/event/22147
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-haskolabio-ari-eldjarn-aramotaskop-2026-202612291800@island-dag
+ atal
+DTSTAMP:20261227T211700Z
+SEQUENCE:0
+DTSTART:20261229T180000Z
+SUMMARY:Ari Eldjárn: Áramótaskop 2026
+LOCATION:Háskólabíó\, Hagatorg\, 107 Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Miðaverð frá 9.990 kr. Uppselt samkvæmt Tix við skráningu
+  27. desember 2026.\nLokatími ekki staðfestur.\nHeimild og miðasala: ht
+ tps://tix.is/event/22147
+URL:https://tix.is/event/22147
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-haskolabio-ari-eldjarn-aramotaskop-2026-202612292100@island-dag
+ atal
+DTSTAMP:20261227T211700Z
+SEQUENCE:0
+DTSTART:20261229T210000Z
+SUMMARY:Ari Eldjárn: Áramótaskop 2026
+LOCATION:Háskólabíó\, Hagatorg\, 107 Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Miðaverð frá 9.990 kr. Uppselt samkvæmt Tix við skráningu
+  27. desember 2026.\nLokatími ekki staðfestur.\nHeimild og miðasala: ht
+ tps://tix.is/event/22147
+URL:https://tix.is/event/22147
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-haskolabio-ari-eldjarn-aramotaskop-2026-202612301800@island-dag
+ atal
+DTSTAMP:20261227T211700Z
+SEQUENCE:0
+DTSTART:20261230T180000Z
+SUMMARY:Ari Eldjárn: Áramótaskop 2026
+LOCATION:Háskólabíó\, Hagatorg\, 107 Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Miðaverð frá 9.990 kr. Uppselt samkvæmt Tix við skráningu
+  27. desember 2026.\nLokatími ekki staðfestur.\nHeimild og miðasala: ht
+ tps://tix.is/event/22147
+URL:https://tix.is/event/22147
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-haskolabio-ari-eldjarn-aramotaskop-2026-202612302100@island-dag
+ atal
+DTSTAMP:20261227T211700Z
+SEQUENCE:0
+DTSTART:20261230T210000Z
+SUMMARY:Ari Eldjárn: Áramótaskop 2026
+LOCATION:Háskólabíó\, Hagatorg\, 107 Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Miðaverð frá 9.990 kr. Uppselt samkvæmt Tix við skráningu
+  27. desember 2026.\nLokatími ekki staðfestur.\nHeimild og miðasala: ht
+ tps://tix.is/event/22147
+URL:https://tix.is/event/22147
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -77,6 +172,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:menning-haskolabio-ari-eldjarn-aramotaskop-2026-202701081800@island-dag
+ atal
+DTSTAMP:20261227T211700Z
+SEQUENCE:0
+DTSTART:20270108T180000Z
+SUMMARY:Ari Eldjárn: Áramótaskop 2026
+LOCATION:Háskólabíó\, Hagatorg\, 107 Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Miðaverð frá 9.990 kr.\nLokatími ekki staðfestur.\nHeimild
+  og miðasala: https://tix.is/event/22147
+URL:https://tix.is/event/22147
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:menning-b-nyarstonleikar-unu-torfa-202701082000@island-dagatal
 DTSTAMP:20261227T000000Z
 SEQUENCE:0
@@ -88,6 +198,51 @@ DESCRIPTION:Miðaverð samkvæmt viðburðarsíðu: 8.990 kr.\n\nLokatími
  ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://baejarbio.is
  /vidburdur/nyarstonleikar-unu-torfa/
 URL:https://baejarbio.is/vidburdur/nyarstonleikar-unu-torfa/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-haskolabio-ari-eldjarn-aramotaskop-2026-202701082100@island-dag
+ atal
+DTSTAMP:20261227T211700Z
+SEQUENCE:0
+DTSTART:20270108T210000Z
+SUMMARY:Ari Eldjárn: Áramótaskop 2026
+LOCATION:Háskólabíó\, Hagatorg\, 107 Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Miðaverð frá 9.990 kr.\nLokatími ekki staðfestur.\nHeimild
+  og miðasala: https://tix.is/event/22147
+URL:https://tix.is/event/22147
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-haskolabio-ari-eldjarn-aramotaskop-2026-202701091800@island-dag
+ atal
+DTSTAMP:20261227T211700Z
+SEQUENCE:0
+DTSTART:20270109T180000Z
+SUMMARY:Ari Eldjárn: Áramótaskop 2026
+LOCATION:Háskólabíó\, Hagatorg\, 107 Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Miðaverð frá 9.990 kr.\nLokatími ekki staðfestur.\nHeimild
+  og miðasala: https://tix.is/event/22147
+URL:https://tix.is/event/22147
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-haskolabio-ari-eldjarn-aramotaskop-2026-202701092100@island-dag
+ atal
+DTSTAMP:20261227T211700Z
+SEQUENCE:0
+DTSTART:20270109T210000Z
+SUMMARY:Ari Eldjárn: Áramótaskop 2026
+LOCATION:Háskólabíó\, Hagatorg\, 107 Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Miðaverð frá 9.990 kr.\nLokatími ekki staðfestur.\nHeimild
+  og miðasala: https://tix.is/event/22147
+URL:https://tix.is/event/22147
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -186,6 +341,36 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:menning-haskolabio-ari-eldjarn-aramotaskop-2026-202701151800@island-dag
+ atal
+DTSTAMP:20261227T211700Z
+SEQUENCE:0
+DTSTART:20270115T180000Z
+SUMMARY:Ari Eldjárn: Áramótaskop 2026
+LOCATION:Háskólabíó\, Hagatorg\, 107 Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Miðaverð frá 9.990 kr.\nLokatími ekki staðfestur.\nHeimild
+  og miðasala: https://tix.is/event/22147
+URL:https://tix.is/event/22147
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-haskolabio-ari-eldjarn-aramotaskop-2026-202701152100@island-dag
+ atal
+DTSTAMP:20261227T211700Z
+SEQUENCE:0
+DTSTART:20270115T210000Z
+SUMMARY:Ari Eldjárn: Áramótaskop 2026
+LOCATION:Háskólabíó\, Hagatorg\, 107 Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Miðaverð frá 9.990 kr.\nLokatími ekki staðfestur.\nHeimild
+  og miðasala: https://tix.is/event/22147
+URL:https://tix.is/event/22147
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:menning-l-petur-og-kotturinn-brandur-frumsyning-20270116@island-dagatal
 DTSTAMP:20261227T000000Z
 SEQUENCE:0
@@ -197,6 +382,36 @@ DESCRIPTION:Fjölskyldusýning\; tímasetning og miðasala á vef leikhúss
  ins.\n\nHeimild og nánari upplýsingar: https://www.borgarleikhus.is/syni
  ngar/petur-og-kotturinn-brandur
 URL:https://www.borgarleikhus.is/syningar/petur-og-kotturinn-brandur
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-haskolabio-ari-eldjarn-aramotaskop-2026-202701161800@island-dag
+ atal
+DTSTAMP:20261227T211700Z
+SEQUENCE:0
+DTSTART:20270116T180000Z
+SUMMARY:Ari Eldjárn: Áramótaskop 2026
+LOCATION:Háskólabíó\, Hagatorg\, 107 Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Miðaverð frá 9.990 kr.\nLokatími ekki staðfestur.\nHeimild
+  og miðasala: https://tix.is/event/22147
+URL:https://tix.is/event/22147
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-haskolabio-ari-eldjarn-aramotaskop-2026-202701162100@island-dag
+ atal
+DTSTAMP:20261227T211700Z
+SEQUENCE:0
+DTSTART:20270116T210000Z
+SUMMARY:Ari Eldjárn: Áramótaskop 2026
+LOCATION:Háskólabíó\, Hagatorg\, 107 Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Miðaverð frá 9.990 kr.\nLokatími ekki staðfestur.\nHeimild
+  og miðasala: https://tix.is/event/22147
+URL:https://tix.is/event/22147
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -645,6 +860,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:menning-f-vetrarhatid-20270205@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:Vetrarhátíð
+LOCATION:Höfuðborgarsvæðið\, Ísland
+CATEGORIES:Hátíð
+DESCRIPTION:Ókeypis viðburðir í sex sveitarfélögum. Nýjasta hátíð
+ arsíða tilgreinir 5.–7. febrúar en önnur opinber síða 4.–7. febr
+ úar\; upphafsdagur þarfnast staðfestingar.\n\nHeimild og nánari upplý
+ singar: https://reykjavik.is/vetrarhatid
+URL:https://reykjavik.is/vetrarhatid
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:menning-b-biddu-bara-thetta-reddast-202702052000@island-dagatal
 DTSTAMP:20261227T000000Z
 SEQUENCE:0
@@ -661,20 +893,18 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:menning-f-vetrarhatid-20270205@island-dagatal
-DTSTAMP:20261227T000000Z
+UID:menning-haskolabio-rumours-50-ara-202702062000@island-dagatal
+DTSTAMP:20261227T211700Z
 SEQUENCE:0
-DTSTART;VALUE=DATE:20270205
-DTEND;VALUE=DATE:20270208
-SUMMARY:Vetrarhátíð
-LOCATION:Höfuðborgarsvæðið\, Ísland
-CATEGORIES:Hátíð
-DESCRIPTION:Ókeypis viðburðir í sex sveitarfélögum. Nýjasta hátíð
- arsíða tilgreinir 5.–7. febrúar en önnur opinber síða 4.–7. febr
- úar\; upphafsdagur þarfnast staðfestingar.\n\nHeimild og nánari upplý
- singar: https://reykjavik.is/vetrarhatid
-URL:https://reykjavik.is/vetrarhatid
-STATUS:TENTATIVE
+DTSTART:20270206T200000Z
+SUMMARY:Rumours 50 ára
+LOCATION:Háskólabíó\, Hagatorg\, 107 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Miðaverð frá 9.900 kr. Lengd 115 mínútur samkvæmt miðas
+ ölu.\nLokatími ekki staðfestur.\nHeimild og miðasala: https://tix.is/e
+ vent/22356
+URL:https://tix.is/event/22356
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -818,6 +1048,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:menning-haskolabio-1991-202702132100@island-dagatal
+DTSTAMP:20261227T211700Z
+SEQUENCE:0
+DTSTART:20270213T210000Z
+SUMMARY:1991
+LOCATION:Háskólabíó\, Hagatorg\, 107 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Rokktónleikar með áherslu á tónlist ársins 1991.\nLokatí
+ mi ekki staðfestur.\nHeimild og miðasala: https://tix.is/event/22604/199
+ 1
+URL:https://tix.is/event/22604/1991
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:menning-h-tonlistarkviss-fjolskyldunnar-8-ara-202702141400@island-dagat
  al
 DTSTAMP:20261227T000000Z
@@ -862,6 +1107,21 @@ DESCRIPTION:Sketsa- og uppistandssýning með Björk Jakobs\, Sölku Sól o
  eimild og nánari upplýsingar: https://baejarbio.is/vidburdur/biddu-bara-
  thetta-reddast/
 URL:https://baejarbio.is/vidburdur/biddu-bara-thetta-reddast/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-haskolabio-daniel-sloss-bitter-202702181930@island-dagatal
+DTSTAMP:20261227T211700Z
+SEQUENCE:0
+DTSTART:20270218T193000Z
+SUMMARY:Daniel Sloss – Bitter
+LOCATION:Háskólabíó\, Hagatorg\, 107 Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Miðaverð 11.990 kr. Sterkt orðbragð\; 16 ára og yngri þur
+ fa fylgd forráðamanna.\nLokatími ekki staðfestur.\nHeimild og miðasal
+ a: https://tix.is/event/21743
+URL:https://tix.is/event/21743
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -958,6 +1218,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:menning-haskolabio-david-bowie-80-ara-tonleikasyning-202702272000@islan
+ d-dagatal
+DTSTAMP:20261227T211700Z
+SEQUENCE:0
+DTSTART:20270227T200000Z
+SUMMARY:David Bowie 80 ára – tónleikasýning
+LOCATION:Háskólabíó\, Hagatorg\, 107 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Miðaverð 9.900–18.900 kr. samkvæmt MidiX.\nLokatími ekki 
+ staðfestur.\nHeimild og miðasala: https://www.midix.is/index.php/en/davi
+ d-bowie-80-ara-tonleikasyning-27-feb-2027/eid/1140
+URL:https://www.midix.is/index.php/en/david-bowie-80-ara-tonleikasyning-27-
+ feb-2027/eid/1140
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:menning-h-petur-og-ulfurinn-202702281100@island-dagatal
 DTSTAMP:20261227T000000Z
 SEQUENCE:0
@@ -1050,6 +1327,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:menning-haskolabio-creedence-clearwater-revival-heidurstonleikar-202703
+ 062000@island-dagatal
+DTSTAMP:20261227T211700Z
+SEQUENCE:0
+DTSTART:20270306T200000Z
+SUMMARY:Creedence Clearwater Revival – heiðurstónleikar
+LOCATION:Háskólabíó\, Hagatorg\, 107 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Miðaverð frá 9.900 kr.\nLokatími ekki staðfestur.\nHeimild
+  og miðasala: https://tix.is/event/22701
+URL:https://tix.is/event/22701
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:menning-h-kikjum-baksvids-fyrir-9-15-ara-202703071300@island-dagatal
 DTSTAMP:20261227T000000Z
 SEQUENCE:0
@@ -1110,6 +1402,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:menning-f-musiktilraunir-undankvold-20270311@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270315
+SUMMARY:Músíktilraunir – undankvöld
+LOCATION:Reykjavík\, Ísland
+CATEGORIES:Hátíð
+DESCRIPTION:Fjögur undankvöld\; nákvæm dagskrá kemur frá skipuleggjan
+ da.\n\nHeimild og nánari upplýsingar: https://reykjavik.is/musiktilrauni
+ r
+URL:https://reykjavik.is/musiktilraunir
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:menning-h-asta-dora-leikur-grieg-sinfoniuhljomsveit-islands-20270311193
  0@island-dagatal
 DTSTAMP:20261227T000000Z
@@ -1137,22 +1445,6 @@ DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
  ðfestur.\n\nHeimild og nánari upplýsingar: https://salurinn.kopavogur.i
  s/event/mugison-af-fingrum-fram/
 URL:https://salurinn.kopavogur.is/event/mugison-af-fingrum-fram/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:menning-f-musiktilraunir-undankvold-20270311@island-dagatal
-DTSTAMP:20261227T000000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270311
-DTEND;VALUE=DATE:20270315
-SUMMARY:Músíktilraunir – undankvöld
-LOCATION:Reykjavík\, Ísland
-CATEGORIES:Hátíð
-DESCRIPTION:Fjögur undankvöld\; nákvæm dagskrá kemur frá skipuleggjan
- da.\n\nHeimild og nánari upplýsingar: https://reykjavik.is/musiktilrauni
- r
-URL:https://reykjavik.is/musiktilraunir
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1188,6 +1480,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:menning-f-musiktilraunir-urslitakvold-20270321@island-dagatal
+DTSTAMP:20261227T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Músíktilraunir – úrslitakvöld
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+CATEGORIES:Hátíð
+DESCRIPTION:Úrslitakvöld tónlistarhátíðarinnar.\n\nHeimild og nánari
+  upplýsingar: https://reykjavik.is/musiktilraunir
+URL:https://reykjavik.is/musiktilraunir
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:menning-h-stewart-copeland-police-deranged-for-orchestra-202703212000@i
  sland-dagatal
 DTSTAMP:20261227T000000Z
@@ -1200,21 +1507,6 @@ DESCRIPTION:Tónleikar samkvæmt auglýstri dagskrá.\n\nLokatími ekki sta
  ðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is/dagskra
  ?syna=120
 URL:https://www.harpa.is/dagskra?syna=120
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:menning-f-musiktilraunir-urslitakvold-20270321@island-dagatal
-DTSTAMP:20261227T000000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270321
-DTEND;VALUE=DATE:20270322
-SUMMARY:Músíktilraunir – úrslitakvöld
-LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
-CATEGORIES:Hátíð
-DESCRIPTION:Úrslitakvöld tónlistarhátíðarinnar.\n\nHeimild og nánari
-  upplýsingar: https://reykjavik.is/musiktilraunir
-URL:https://reykjavik.is/musiktilraunir
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1263,21 +1555,6 @@ DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími
  ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
  /dagskra?syna=120
 URL:https://www.harpa.is/dagskra?syna=120
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:menning-f-aldrei-for-eg-sudur-20270326@island-dagatal
-DTSTAMP:20261227T000000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270326
-DTEND;VALUE=DATE:20270328
-SUMMARY:Aldrei fór ég suður
-LOCATION:Ísafjörður\, Ísland
-CATEGORIES:Hátíð
-DESCRIPTION:Tónlistarhátíð\; sjá dagskrá skipuleggjanda.\n\nHeimild o
- g nánari upplýsingar: https://www.aldrei.is/aldrei_for_eg_sudur/
-URL:https://www.aldrei.is/aldrei_for_eg_sudur/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1359,6 +1636,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:menning-haskolabio-villi-vill-hananu-50-ara-202704092000@island-dagatal
+DTSTAMP:20261227T211700Z
+SEQUENCE:0
+DTSTART:20270409T200000Z
+SUMMARY:Villi Vill – Hananú 50 ára
+LOCATION:Háskólabíó\, Hagatorg\, 107 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Miðaverð 9.900–18.900 kr. samkvæmt MidiX.\nLokatími ekki 
+ staðfestur.\nHeimild og miðasala: https://www.midix.is/en/villi-vill-han
+ anu-50-ara-09-apr-2027/eid/1305
+URL:https://www.midix.is/en/villi-vill-hananu-50-ara-09-apr-2027/eid/1305
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:menning-h-lion-king-biotonleikar-med-islensku-tali-202704101400@island-
  dagatal
 DTSTAMP:20261227T000000Z
@@ -1371,6 +1663,23 @@ DESCRIPTION:Fjölskylduviðburður samkvæmt auglýstri dagskrá.\n\nLokat
  ími ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.har
  pa.is/dagskra?syna=120
 URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-haskolabio-skonrokk-haekkid-i-graejunum-202704102000@island-dag
+ atal
+DTSTAMP:20261227T211700Z
+SEQUENCE:0
+DTSTART:20270410T200000Z
+SUMMARY:Skonrokk – Hækkið í græjunum!
+LOCATION:Háskólabíó\, Hagatorg\, 107 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Miðaverð 9.900–18.900 kr. samkvæmt MidiX.\nLokatími ekki 
+ staðfestur.\nHeimild og miðasala: https://www.midix.is/index.php/en/skon
+ rokk-turn-up-the-volume-10-apr-2027/eid/1319
+URL:https://www.midix.is/index.php/en/skonrokk-turn-up-the-volume-10-apr-20
+ 27/eid/1319
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1422,6 +1731,20 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:menning-haskolabio-mannakorn-i-haskolabio-202704212000@island-dagatal
+DTSTAMP:20261227T211700Z
+SEQUENCE:0
+DTSTART:20270421T200000Z
+SUMMARY:Mannakorn í Háskólabíó
+LOCATION:Háskólabíó\, Hagatorg\, 107 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Miðaverð frá 9.500 kr.\nLokatími ekki staðfestur.\nHeimild
+  og miðasala: https://tix.is/event/22722/mannakorn-i-haskolabio
+URL:https://tix.is/event/22722/mannakorn-i-haskolabio
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:menning-h-ungir-einleikarar-2027-sinfoniuhljomsveit-islands-20270423193
  0@island-dagatal
 DTSTAMP:20261227T000000Z
@@ -1466,6 +1789,20 @@ DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími
  ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
  /dagskra?syna=120
 URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-haskolabio-land-synir-202704302000@island-dagatal
+DTSTAMP:20261227T211700Z
+SEQUENCE:0
+DTSTART:20270430T200000Z
+SUMMARY:Land & synir
+LOCATION:Háskólabíó\, Hagatorg\, 107 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Miðaverð frá 7.990 kr.\nLokatími ekki staðfestur.\nHeimild
+  og miðasala: https://tix.is/event/22141
+URL:https://tix.is/event/22141
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
