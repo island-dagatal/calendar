@@ -42,6 +42,20 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:menning-hu-bookstore-band-holidays-202612282000@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20261228T200000Z
+SUMMARY:Bookstore Band – Holidays
+LOCATION:Hús Máls og Menningar\, Laugavegur 18\, 101 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Jólatónlist og lifandi tónlist samkvæmt dagskrá hússins.\
+ nHeimild og nánari upplýsingar: https://husmalsogmenningar.is/
+URL:https://husmalsogmenningar.is/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:menning-haskolabio-ari-eldjarn-aramotaskop-2026-202612282100@island-dag
  atal
 DTSTAMP:20261227T211700Z
@@ -74,6 +88,71 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:menning-ba-comedy-bakken-rvk-open-mic-202612291900@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20261229T190000Z
+DTEND:20261229T210000Z
+SUMMARY:Comedy @ Bakken RVK – Open Mic
+LOCATION:Bakken RVK\, Frakkastígur 7\, 101 Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Ókeypis uppistand\; kynnar Dan Nava og Gabriela Rubio. Sendið
+  Bakken skilaboð til að bóka borð. Dagsetningar auglýstar í opinberr
+ i viðburðaskrá\; bein staðfesting skipuleggjanda ófundin.\nHeimild og
+  nánari upplýsingar: https://leit.is/vidburdur/ba2e1afa-752f-4282-905f-1
+ e7accfc21b7?lang=is
+URL:https://leit.is/vidburdur/ba2e1afa-752f-4282-905f-1e7accfc21b7?lang=is
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-au-risa-uppistand-202612291900@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20261229T190000Z
+SUMMARY:RISA Uppistand
+LOCATION:Austurbæjarbíó\, Snorrabraut 37\, 105 Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Miðaverð 5.500 kr. Samkvæmt vef hússins 18 ára aldurstakma
+ rk\; sýning u.þ.b. tvær klukkustundir með hléi. Tími skv. https://gj
+ ugg.is/event/risa-uppistand/2860c58f-06a9-4e4e-9527-c7262e0478d1\nHeimild 
+ og nánari upplýsingar: https://austurbaejarbio.is/vidburdur/risa-uppista
+ nd/
+URL:https://austurbaejarbio.is/vidburdur/risa-uppistand/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-sy-pudursykur-202612291900@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20261229T190000Z
+SUMMARY:Púðursykur
+LOCATION:Sykursalurinn\, Gróska\, Kristínargata 1\, Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Fjórir uppistandarar auk kynnis. Miðaverð frá 8.990 kr. Sý
+ ning um tvær klukkustundir með hléi. Húsið opnar hálftíma fyrr. Upp
+ selt samkvæmt Tix við skráningu.\nHeimild og nánari upplýsingar: http
+ s://tix.is/en/event/22189%2Fpudursykur
+URL:https://tix.is/en/event/22189%2Fpudursykur
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-hu-bookstore-band-holidays-202612292000@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20261229T200000Z
+SUMMARY:Bookstore Band – Holidays
+LOCATION:Hús Máls og Menningar\, Laugavegur 18\, 101 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Jólatónlist og lifandi tónlist samkvæmt dagskrá hússins.\
+ nHeimild og nánari upplýsingar: https://husmalsogmenningar.is/
+URL:https://husmalsogmenningar.is/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:menning-haskolabio-ari-eldjarn-aramotaskop-2026-202612292100@island-dag
  atal
 DTSTAMP:20261227T211700Z
@@ -86,6 +165,21 @@ DESCRIPTION:Miðaverð frá 9.990 kr. Uppselt samkvæmt Tix við skráningu
   27. desember 2026.\nLokatími ekki staðfestur.\nHeimild og miðasala: ht
  tps://tix.is/event/22147
 URL:https://tix.is/event/22147
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-sy-pudursykur-202612292200@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20261229T220000Z
+SUMMARY:Púðursykur
+LOCATION:Sykursalurinn\, Gróska\, Kristínargata 1\, Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Fjórir uppistandarar auk kynnis. Miðaverð frá 8.990 kr. Sý
+ ning um tvær klukkustundir með hléi. Húsið opnar hálftíma fyrr.\nHe
+ imild og nánari upplýsingar: https://tix.is/en/event/22189%2Fpudursykur
+URL:https://tix.is/en/event/22189%2Fpudursykur
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -106,6 +200,52 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:menning-sy-pudursykur-202612301900@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20261230T190000Z
+SUMMARY:Púðursykur
+LOCATION:Sykursalurinn\, Gróska\, Kristínargata 1\, Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Fjórir uppistandarar auk kynnis. Miðaverð frá 8.990 kr. Sý
+ ning um tvær klukkustundir með hléi. Húsið opnar hálftíma fyrr. Upp
+ selt samkvæmt Tix við skráningu.\nHeimild og nánari upplýsingar: http
+ s://tix.is/en/event/22189%2Fpudursykur
+URL:https://tix.is/en/event/22189%2Fpudursykur
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-sn-snorrabar-open-mic-comedy-202612302000@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20261230T200000Z
+SUMMARY:Snorrabar Open Mic Comedy
+LOCATION:Snorra Bar\, Snorrabraut 56\, 105 Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Ókeypis uppistand\; opið svið. Auglýst dagsetning: https://
+ leit.is/vidburdur/17f2426b-ccf2-4b89-9127-0ac92d9b24ff?lang=is\nLokatími 
+ óstaðfestur.\nHeimild og nánari upplýsingar: https://comedyiniceland.c
+ om/open-mic/
+URL:https://comedyiniceland.com/open-mic/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-hu-bookstore-band-holidays-202612302000@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20261230T200000Z
+SUMMARY:Bookstore Band – Holidays
+LOCATION:Hús Máls og Menningar\, Laugavegur 18\, 101 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Jólatónlist og lifandi tónlist samkvæmt dagskrá hússins.\
+ nHeimild og nánari upplýsingar: https://husmalsogmenningar.is/
+URL:https://husmalsogmenningar.is/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:menning-haskolabio-ari-eldjarn-aramotaskop-2026-202612302100@island-dag
  atal
 DTSTAMP:20261227T211700Z
@@ -118,6 +258,36 @@ DESCRIPTION:Miðaverð frá 9.990 kr. Uppselt samkvæmt Tix við skráningu
   27. desember 2026.\nLokatími ekki staðfestur.\nHeimild og miðasala: ht
  tps://tix.is/event/22147
 URL:https://tix.is/event/22147
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-sy-pudursykur-202612302200@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20261230T220000Z
+SUMMARY:Púðursykur
+LOCATION:Sykursalurinn\, Gróska\, Kristínargata 1\, Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Fjórir uppistandarar auk kynnis. Miðaverð frá 8.990 kr. Sý
+ ning um tvær klukkustundir með hléi. Húsið opnar hálftíma fyrr. Upp
+ selt samkvæmt Tix við skráningu.\nHeimild og nánari upplýsingar: http
+ s://tix.is/en/event/22189%2Fpudursykur
+URL:https://tix.is/en/event/22189%2Fpudursykur
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-hu-bookstore-band-holidays-202612312000@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20261231T200000Z
+SUMMARY:Bookstore Band – Holidays
+LOCATION:Hús Máls og Menningar\, Laugavegur 18\, 101 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Jólatónlist og lifandi tónlist samkvæmt dagskrá hússins.\
+ nHeimild og nánari upplýsingar: https://husmalsogmenningar.is/
+URL:https://husmalsogmenningar.is/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -156,6 +326,40 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:menning-ba-comedy-bakken-rvk-open-mic-202701051900@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20270105T190000Z
+DTEND:20270105T210000Z
+SUMMARY:Comedy @ Bakken RVK – Open Mic
+LOCATION:Bakken RVK\, Frakkastígur 7\, 101 Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Ókeypis uppistand\; kynnar Dan Nava og Gabriela Rubio. Sendið
+  Bakken skilaboð til að bóka borð. Dagsetningar auglýstar í opinberr
+ i viðburðaskrá\; bein staðfesting skipuleggjanda ófundin.\nHeimild og
+  nánari upplýsingar: https://leit.is/vidburdur/e53c68da-03a7-4e63-ade0-8
+ 98e69963d24?lang=is
+URL:https://leit.is/vidburdur/e53c68da-03a7-4e63-ade0-898e69963d24?lang=is
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-sn-snorrabar-open-mic-comedy-202701062000@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20270106T200000Z
+SUMMARY:Snorrabar Open Mic Comedy
+LOCATION:Snorra Bar\, Snorrabraut 56\, 105 Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Ókeypis uppistand\; opið svið. Auglýst dagsetning: https://
+ leit.is/vidburdur/17f2426b-ccf2-4b89-9127-0ac92d9b24ff?lang=is\nLokatími 
+ óstaðfestur.\nHeimild og nánari upplýsingar: https://comedyiniceland.c
+ om/open-mic/
+URL:https://comedyiniceland.com/open-mic/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:menning-h-vinartonleikar-sinfoniuhljomsveit-islands-202701071930@island
  -dagatal
 DTSTAMP:20261227T000000Z
@@ -187,6 +391,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:menning-sy-pudursykur-202701081900@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20270108T190000Z
+SUMMARY:Púðursykur
+LOCATION:Sykursalurinn\, Gróska\, Kristínargata 1\, Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Fjórir uppistandarar auk kynnis. Miðaverð frá 8.990 kr. Sý
+ ning um tvær klukkustundir með hléi. Húsið opnar hálftíma fyrr. Upp
+ selt samkvæmt Tix við skráningu.\nHeimild og nánari upplýsingar: http
+ s://tix.is/en/event/22189%2Fpudursykur
+URL:https://tix.is/en/event/22189%2Fpudursykur
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:menning-b-nyarstonleikar-unu-torfa-202701082000@island-dagatal
 DTSTAMP:20261227T000000Z
 SEQUENCE:0
@@ -213,6 +433,22 @@ CATEGORIES:Uppistand
 DESCRIPTION:Miðaverð frá 9.990 kr.\nLokatími ekki staðfestur.\nHeimild
   og miðasala: https://tix.is/event/22147
 URL:https://tix.is/event/22147
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-sy-pudursykur-202701082200@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20270108T220000Z
+SUMMARY:Púðursykur
+LOCATION:Sykursalurinn\, Gróska\, Kristínargata 1\, Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Fjórir uppistandarar auk kynnis. Miðaverð frá 8.990 kr. Sý
+ ning um tvær klukkustundir með hléi. Húsið opnar hálftíma fyrr. Upp
+ selt samkvæmt Tix við skráningu.\nHeimild og nánari upplýsingar: http
+ s://tix.is/en/event/22189%2Fpudursykur
+URL:https://tix.is/en/event/22189%2Fpudursykur
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -309,6 +545,24 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:menning-ba-comedy-bakken-rvk-open-mic-202701121900@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20270112T190000Z
+DTEND:20270112T210000Z
+SUMMARY:Comedy @ Bakken RVK – Open Mic
+LOCATION:Bakken RVK\, Frakkastígur 7\, 101 Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Ókeypis uppistand\; kynnar Dan Nava og Gabriela Rubio. Sendið
+  Bakken skilaboð til að bóka borð. Dagsetningar auglýstar í opinberr
+ i viðburðaskrá\; bein staðfesting skipuleggjanda ófundin.\nHeimild og
+  nánari upplýsingar: https://leit.is/vidburdur/ba2e1afa-752f-4282-905f-1
+ e7accfc21b7?lang=is
+URL:https://leit.is/vidburdur/ba2e1afa-752f-4282-905f-1e7accfc21b7?lang=is
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:menning-h-opnar-aefingar-sinfoniuhljomsveitar-islands-202701141000@isla
  nd-dagatal
 DTSTAMP:20261227T000000Z
@@ -356,6 +610,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:menning-sy-pudursykur-202701151900@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20270115T190000Z
+SUMMARY:Púðursykur
+LOCATION:Sykursalurinn\, Gróska\, Kristínargata 1\, Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Fjórir uppistandarar auk kynnis. Miðaverð frá 8.990 kr. Sý
+ ning um tvær klukkustundir með hléi. Húsið opnar hálftíma fyrr.\nHe
+ imild og nánari upplýsingar: https://tix.is/en/event/22189%2Fpudursykur
+URL:https://tix.is/en/event/22189%2Fpudursykur
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:menning-haskolabio-ari-eldjarn-aramotaskop-2026-202701152100@island-dag
  atal
 DTSTAMP:20261227T211700Z
@@ -367,6 +636,21 @@ CATEGORIES:Uppistand
 DESCRIPTION:Miðaverð frá 9.990 kr.\nLokatími ekki staðfestur.\nHeimild
   og miðasala: https://tix.is/event/22147
 URL:https://tix.is/event/22147
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-sy-pudursykur-202701152200@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20270115T220000Z
+SUMMARY:Púðursykur
+LOCATION:Sykursalurinn\, Gróska\, Kristínargata 1\, Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Fjórir uppistandarar auk kynnis. Miðaverð frá 8.990 kr. Sý
+ ning um tvær klukkustundir með hléi. Húsið opnar hálftíma fyrr.\nHe
+ imild og nánari upplýsingar: https://tix.is/en/event/22189%2Fpudursykur
+URL:https://tix.is/en/event/22189%2Fpudursykur
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -401,6 +685,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:menning-sy-pudursykur-202701161900@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20270116T190000Z
+SUMMARY:Púðursykur
+LOCATION:Sykursalurinn\, Gróska\, Kristínargata 1\, Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Fjórir uppistandarar auk kynnis. Miðaverð frá 8.990 kr. Sý
+ ning um tvær klukkustundir með hléi. Húsið opnar hálftíma fyrr.\nHe
+ imild og nánari upplýsingar: https://tix.is/en/event/22189%2Fpudursykur
+URL:https://tix.is/en/event/22189%2Fpudursykur
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:menning-haskolabio-ari-eldjarn-aramotaskop-2026-202701162100@island-dag
  atal
 DTSTAMP:20261227T211700Z
@@ -412,6 +711,21 @@ CATEGORIES:Uppistand
 DESCRIPTION:Miðaverð frá 9.990 kr.\nLokatími ekki staðfestur.\nHeimild
   og miðasala: https://tix.is/event/22147
 URL:https://tix.is/event/22147
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-sy-pudursykur-202701162200@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20270116T220000Z
+SUMMARY:Púðursykur
+LOCATION:Sykursalurinn\, Gróska\, Kristínargata 1\, Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Fjórir uppistandarar auk kynnis. Miðaverð frá 8.990 kr. Sý
+ ning um tvær klukkustundir með hléi. Húsið opnar hálftíma fyrr.\nHe
+ imild og nánari upplýsingar: https://tix.is/en/event/22189%2Fpudursykur
+URL:https://tix.is/en/event/22189%2Fpudursykur
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -432,6 +746,24 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:menning-ba-comedy-bakken-rvk-open-mic-202701191900@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20270119T190000Z
+DTEND:20270119T210000Z
+SUMMARY:Comedy @ Bakken RVK – Open Mic
+LOCATION:Bakken RVK\, Frakkastígur 7\, 101 Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Ókeypis uppistand\; kynnar Dan Nava og Gabriela Rubio. Sendið
+  Bakken skilaboð til að bóka borð. Dagsetningar auglýstar í opinberr
+ i viðburðaskrá\; bein staðfesting skipuleggjanda ófundin.\nHeimild og
+  nánari upplýsingar: https://leit.is/vidburdur/a8f94dc1-37cf-4bb6-ac08-4
+ 9cd0dfcc8fb?lang=is
+URL:https://leit.is/vidburdur/a8f94dc1-37cf-4bb6-ac08-49cd0dfcc8fb?lang=is
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:menning-s-mork-hins-skrifada-og-hins-spunna-202701202000@island-dagatal
 DTSTAMP:20261227T000000Z
 SEQUENCE:0
@@ -443,6 +775,22 @@ DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími
  ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://salurinn.kop
  avogur.is/
 URL:https://salurinn.kopavogur.is/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-sn-snorrabar-open-mic-comedy-202701202000@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20270120T200000Z
+SUMMARY:Snorrabar Open Mic Comedy
+LOCATION:Snorra Bar\, Snorrabraut 56\, 105 Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Ókeypis uppistand\; opið svið. Auglýst dagsetning: https://
+ leit.is/vidburdur/17f2426b-ccf2-4b89-9127-0ac92d9b24ff?lang=is\nLokatími 
+ óstaðfestur.\nHeimild og nánari upplýsingar: https://comedyiniceland.c
+ om/open-mic/
+URL:https://comedyiniceland.com/open-mic/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -493,6 +841,25 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:menning-th-kjallarakabarett-20270122@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+SUMMARY:Kjallarakabarett
+LOCATION:Þjóðleikhúskjallarinn\, Hverfisgata 19\, 101 Reykjavík\, Ísl
+ and
+CATEGORIES:Skemmtun
+DESCRIPTION:Húsið opnar 20:30\; sýning hefst um kl. 21 eftir sýningu á
+  stóra sviði. Nákvæmur upphafs- og lokatími óstaðfestur. Aldurstakm
+ ark 20 ára samkvæmt https://tix.is/event/14106/kjallarakabarett. Dagskr
+ á frá skipuleggjanda birt í viðburðaskrá\; staðfesting á miðasöl
+ u ófundin.\nHeimild og nánari upplýsingar: https://www.whatson.is/event
+ s/kjallarakabarett/
+URL:https://www.whatson.is/events/kjallarakabarett/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:menning-b-palmi-gunnars-i-baejarbioi-202701222000@island-dagatal
 DTSTAMP:20261227T000000Z
 SEQUENCE:0
@@ -505,6 +872,25 @@ DESCRIPTION:Miðaverð samkvæmt viðburðarsíðu: 8.990 kr.\n\nLokatími
  /vidburdur/palmi-gunnars-i-baejarbioi/
 URL:https://baejarbio.is/vidburdur/palmi-gunnars-i-baejarbioi/
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-th-kjallarakabarett-20270123@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270123
+SUMMARY:Kjallarakabarett
+LOCATION:Þjóðleikhúskjallarinn\, Hverfisgata 19\, 101 Reykjavík\, Ísl
+ and
+CATEGORIES:Skemmtun
+DESCRIPTION:Húsið opnar 20:30\; sýning hefst um kl. 21 eftir sýningu á
+  stóra sviði. Nákvæmur upphafs- og lokatími óstaðfestur. Aldurstakm
+ ark 20 ára samkvæmt https://tix.is/event/14106/kjallarakabarett. Dagskr
+ á frá skipuleggjanda birt í viðburðaskrá\; staðfesting á miðasöl
+ u ófundin.\nHeimild og nánari upplýsingar: https://www.whatson.is/event
+ s/kjallarakabarett/
+URL:https://www.whatson.is/events/kjallarakabarett/
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -536,6 +922,24 @@ DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími
  /dagskra?syna=120
 URL:https://www.harpa.is/dagskra?syna=120
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-ba-comedy-bakken-rvk-open-mic-202701261900@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20270126T190000Z
+DTEND:20270126T210000Z
+SUMMARY:Comedy @ Bakken RVK – Open Mic
+LOCATION:Bakken RVK\, Frakkastígur 7\, 101 Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Ókeypis uppistand\; kynnar Dan Nava og Gabriela Rubio. Sendið
+  Bakken skilaboð til að bóka borð. Dagsetningar auglýstar í opinberr
+ i viðburðaskrá\; bein staðfesting skipuleggjanda ófundin.\nHeimild og
+  nánari upplýsingar: https://leit.is/vidburdur/0e6085a6-13c1-4ace-8708-4
+ 17e98e5191c?lang=is
+URL:https://leit.is/vidburdur/0e6085a6-13c1-4ace-8708-417e98e5191c?lang=is
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -673,6 +1077,21 @@ DESCRIPTION:Miðaverð samkvæmt viðburðarsíðu: 8.990 kr.\n\nLokatími
  ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://baejarbio.is
  /vidburdur/jonas-sig-ritvelar-framtidarinnar/
 URL:https://baejarbio.is/vidburdur/jonas-sig-ritvelar-framtidarinnar/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-ga-pernille-haaland-nordic-af-202701292000@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20270129T200000Z
+DTEND:20270129T220000Z
+SUMMARY:Pernille Haaland – Nordic AF
+LOCATION:Gamla bíó\, Ingólfsstræti 2a\, 101 Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Uppistand með Pernille Haaland.\nHeimild og nánari upplýsing
+ ar: https://gamlabio.is/en/events
+URL:https://gamlabio.is/en/events
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -828,6 +1247,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:menning-sn-snorrabar-open-mic-comedy-202702032000@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20270203T200000Z
+SUMMARY:Snorrabar Open Mic Comedy
+LOCATION:Snorra Bar\, Snorrabraut 56\, 105 Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Ókeypis uppistand\; opið svið. Auglýst dagsetning: https://
+ leit.is/vidburdur/17f2426b-ccf2-4b89-9127-0ac92d9b24ff?lang=is\nLokatími 
+ óstaðfestur.\nHeimild og nánari upplýsingar: https://comedyiniceland.c
+ om/open-mic/
+URL:https://comedyiniceland.com/open-mic/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:menning-h-arnheidur-syngur-mahler-sinfoniuhljomsveit-islands-2027020419
  30@island-dagatal
 DTSTAMP:20261227T000000Z
@@ -874,6 +1309,22 @@ DESCRIPTION:Ókeypis viðburðir í sex sveitarfélögum. Nýjasta hátíð
  singar: https://reykjavik.is/vetrarhatid
 URL:https://reykjavik.is/vetrarhatid
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-ga-jacek-stachursky-30-lat-na-scenie-202702051900@island-dagata
+ l
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20270205T190000Z
+DTEND:20270205T220000Z
+SUMMARY:Jacek Stachursky – 30 Lat na Scenie
+LOCATION:Gamla bíó\, Ingólfsstræti 2a\, 101 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:30 ára tónlistarafmælistónleikar.\nHeimild og nánari uppl
+ ýsingar: https://gamlabio.is/en/events
+URL:https://gamlabio.is/en/events
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -987,6 +1438,25 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:menning-th-kjallarakabarett-20270212@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270212
+SUMMARY:Kjallarakabarett
+LOCATION:Þjóðleikhúskjallarinn\, Hverfisgata 19\, 101 Reykjavík\, Ísl
+ and
+CATEGORIES:Skemmtun
+DESCRIPTION:Húsið opnar 20:30\; sýning hefst um kl. 21 eftir sýningu á
+  stóra sviði. Nákvæmur upphafs- og lokatími óstaðfestur. Aldurstakm
+ ark 20 ára samkvæmt https://tix.is/event/14106/kjallarakabarett. Dagskr
+ á frá skipuleggjanda birt í viðburðaskrá\; staðfesting á miðasöl
+ u ófundin.\nHeimild og nánari upplýsingar: https://www.whatson.is/event
+ s/kjallarakabarett/
+URL:https://www.whatson.is/events/kjallarakabarett/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:menning-h-a-country-night-in-nashville-202702122000@island-dagatal
 DTSTAMP:20261227T000000Z
 SEQUENCE:0
@@ -1015,6 +1485,25 @@ DESCRIPTION:Sketsa- og uppistandssýning með Björk Jakobs\, Sölku Sól o
  thetta-reddast/
 URL:https://baejarbio.is/vidburdur/biddu-bara-thetta-reddast/
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-th-kjallarakabarett-20270213@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270213
+SUMMARY:Kjallarakabarett
+LOCATION:Þjóðleikhúskjallarinn\, Hverfisgata 19\, 101 Reykjavík\, Ísl
+ and
+CATEGORIES:Skemmtun
+DESCRIPTION:Húsið opnar 20:30\; sýning hefst um kl. 21 eftir sýningu á
+  stóra sviði. Nákvæmur upphafs- og lokatími óstaðfestur. Aldurstakm
+ ark 20 ára samkvæmt https://tix.is/event/14106/kjallarakabarett. Dagskr
+ á frá skipuleggjanda birt í viðburðaskrá\; staðfesting á miðasöl
+ u ófundin.\nHeimild og nánari upplýsingar: https://www.whatson.is/event
+ s/kjallarakabarett/
+URL:https://www.whatson.is/events/kjallarakabarett/
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1059,6 +1548,21 @@ DESCRIPTION:Rokktónleikar með áherslu á tónlist ársins 1991.\nLokatí
  mi ekki staðfestur.\nHeimild og miðasala: https://tix.is/event/22604/199
  1
 URL:https://tix.is/event/22604/1991
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-ga-o-s-t-r-dj-haem-202702132100@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20270213T210000Z
+SUMMARY:O.S.T.R. + DJ HAEM
+LOCATION:Gamla bíó\, Ingólfsstræti 2a\, 101 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Tónleikar pólskra hipphopptónlistarmanna. Miðaverð 8.799 k
+ r. samkvæmt https://www.midix.is/en\nHeimild og nánari upplýsingar: htt
+ ps://gamlabio.is/en/events
+URL:https://gamlabio.is/en/events
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1111,6 +1615,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:menning-sn-snorrabar-open-mic-comedy-202702172000@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20270217T200000Z
+SUMMARY:Snorrabar Open Mic Comedy
+LOCATION:Snorra Bar\, Snorrabraut 56\, 105 Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Ókeypis uppistand\; opið svið. Auglýst dagsetning: https://
+ leit.is/vidburdur/17f2426b-ccf2-4b89-9127-0ac92d9b24ff?lang=is\nLokatími 
+ óstaðfestur.\nHeimild og nánari upplýsingar: https://comedyiniceland.c
+ om/open-mic/
+URL:https://comedyiniceland.com/open-mic/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:menning-haskolabio-daniel-sloss-bitter-202702181930@island-dagatal
 DTSTAMP:20261227T211700Z
 SEQUENCE:0
@@ -1122,6 +1642,24 @@ DESCRIPTION:Miðaverð 11.990 kr. Sterkt orðbragð\; 16 ára og yngri þur
  fa fylgd forráðamanna.\nLokatími ekki staðfestur.\nHeimild og miðasal
  a: https://tix.is/event/21743
 URL:https://tix.is/event/21743
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-tj-red-mic-uppistand-a-ensku-202702202000@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20270220T200000Z
+DTEND:20270220T220000Z
+SUMMARY:RED MIC – Uppistand á ensku
+LOCATION:Tjarnarbíó\, Tjarnargata 12\, 101 Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Sex grínistar\; sýning á ensku. Húsið opnar 19:30. Miðar 
+ frá 2.500 kr. á netinu\; 3.900 kr. við dyr ef ekki uppselt. Upptaka fer
+  fram\; leitið til starfsfólks ef þið viljið ekki sjást í upptöku.
+ \nHeimild og nánari upplýsingar: https://fienta.com/red-mic-reykjavik-20
+ 27-02-20
+URL:https://fienta.com/red-mic-reykjavik-2027-02-20
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1218,6 +1756,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:menning-au-sign-tonleikar-fyrir-alla-aldurshopa-202702271600@island-dag
+ atal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20270227T160000Z
+DTEND:20270227T190000Z
+SUMMARY:Sign – tónleikar fyrir alla aldurshópa
+LOCATION:Austurbæjarbíó\, Snorrabraut 37\, 105 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:SIGN\, Slysh og Gaddavír. Miðaverð 3.900 kr. Dagstónleikar 
+ auglýstir fyrir alla aldurshópa.\nHeimild og nánari upplýsingar: https
+ ://austurbaejarbio.is/vidburdir/sign/
+URL:https://austurbaejarbio.is/vidburdir/sign/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:menning-haskolabio-david-bowie-80-ara-tonleikasyning-202702272000@islan
  d-dagatal
 DTSTAMP:20261227T211700Z
@@ -1231,6 +1786,22 @@ DESCRIPTION:Miðaverð 9.900–18.900 kr. samkvæmt MidiX.\nLokatími ekki
  d-bowie-80-ara-tonleikasyning-27-feb-2027/eid/1140
 URL:https://www.midix.is/index.php/en/david-bowie-80-ara-tonleikasyning-27-
  feb-2027/eid/1140
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-au-sign-kvoldtonleikar-202702272000@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20270227T200000Z
+DTEND:20270228T000000Z
+SUMMARY:Sign – kvöldtónleikar
+LOCATION:Austurbæjarbíó\, Snorrabraut 37\, 105 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:SIGN\, Slysh og Gaddavír. Miðaverð 6.900 kr. 20 ára aldurst
+ akmark.\nHeimild og nánari upplýsingar: https://austurbaejarbio.is/vidbu
+ rdir/sign/
+URL:https://austurbaejarbio.is/vidburdir/sign/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1461,6 +2032,21 @@ DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími
  ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
  /dagskra?syna=120
 URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-au-skalmold-baldur-20270320@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270320
+SUMMARY:Skálmöld – Baldur
+LOCATION:Austurbæjarbíó\, Snorrabraut 37\, 105 Reykjavík\, Ísland
+CATEGORIES:Tónleikar
+DESCRIPTION:Angist hitar upp. Miðaverð 9.990 kr. 20 ára aldurstakmark. N
+ ákvæmur upphafstími óstaðfestur.\nHeimild og nánari upplýsingar: ht
+ tps://austurbaejarbio.is/vidburdir/skalmold/
+URL:https://austurbaejarbio.is/vidburdir/skalmold/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1957,6 +2543,24 @@ DESCRIPTION:Klassísk tónlist samkvæmt auglýstri dagskrá.\n\nLokatími
  ekki staðfestur.\n\nHeimild og nánari upplýsingar: https://www.harpa.is
  /dagskra?syna=120
 URL:https://www.harpa.is/dagskra?syna=120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:menning-sy-victor-patrascan-the-biggest-problem-in-the-world-2027052319
+ 00@island-dagatal
+DTSTAMP:20261227T212000Z
+SEQUENCE:0
+DTSTART:20270523T190000Z
+DTEND:20270523T203000Z
+SUMMARY:Victor Patrascan – The Biggest Problem in the World
+LOCATION:Sykursalurinn\, Gróska\, Kristínargata 1\, Reykjavík\, Ísland
+CATEGORIES:Uppistand
+DESCRIPTION:Uppistand á ensku\; 18 ára aldurstakmark. Húsið opnar 18:45
+ . Miðar frá 3.000 kr. á netinu\; 5.000 kr. við dyr.\nHeimild og nánar
+ i upplýsingar: https://fienta.com/the-biggest-problem-in-the-world-reykja
+ vik
+URL:https://fienta.com/the-biggest-problem-in-the-world-reykjavik
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
