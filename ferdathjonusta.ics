@@ -4,8 +4,8 @@ PRODID:-//island-dagatal//Ferðaþjónusta//IS
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Ferðaþjónusta
-X-WR-CALDESC:Fagviðburðir\, ferðakaupstefnur og áætlaðar komur
-  skemmtiferðaskipa á Íslandi.
+X-WR-CALDESC:Fagviðburðir\, ferðakaupstefnur og áætlaðar komur skemmt
+ iferðaskipa á Íslandi.
 X-WR-TIMEZONE:Atlantic/Reykjavik
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -23,6 +23,21 @@ LOCATION:KPMG\, Borgartún 27\, Reykjavík\, Ísland
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.ferdamalastofa.is/is/ferdathjonustuvikan
+END:VEVENT
+BEGIN:VEVENT
+UID:ferdathjonusta-konur-2027@island-dagatal
+DTSTAMP:20261228T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Konur í ferðaþjónustu
+DESCRIPTION:Kl. 12:15–13:30. Viðburður á dagskrá Ferðaþjónustuviku
+ nnar 2027 á höfuðborgarsvæðinu. Nákvæm staðsetning er óbirt. Dags
+ krá og skráning á vef Ferðamálastofu.\nHeimild: https://www.ferdamala
+ stofa.is/is/ferdathjonustuvikan
+URL:https://www.ferdamalastofa.is/is/ferdathjonustuvikan
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ferdathjonusta-ferdavikan-2027@island-dagatal
@@ -62,15 +77,18 @@ URL:https://www.markadsstofur.is/is/vidburdir/mannamot/gestir
 END:VEVENT
 BEGIN:VEVENT
 UID:ferdathjonusta-midatlantic-2027@island-dagatal
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261228T120000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270201
 SUMMARY:Alþjóðleg ferðakaupstefna Icelandair
 DESCRIPTION:Mid-Atlantic: tengslamyndun og viðskiptafundir íslenskra og e
  rlendra ferðaþjónustuaðila. Móttaka 28. jan. kl. 19–21\; kaupstefna
   29. jan. kl. 08:45–17:00\; valfrjálsar ferðir og lokakvöldverður 30
- . jan.\; brottfarardagur 31. jan. Dagskrá er til bráðabirgða.
-LOCATION:Laugardalshöll og fleiri staðir
+ . jan.\; brottfarardagur 31. jan. Dagskrá er til bráðabirgða.\nHeimild
+  um staðsetningu: https://ish.is/um-hollina/faq/
+LOCATION:Laugardalshöll\, Engjavegur 8\, 104 Reykjavík\, Ísland (kaupste
+ fnan)\; fleiri staðir
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.icelandair.com/en-gb/flights/campaign/midatlantic/

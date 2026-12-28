@@ -403,15 +403,17 @@ URL:https://reykjavik.is/hatidir-og-tyllidagar
 END:VEVENT
 BEGIN:VEVENT
 UID:thorrablot-stjornunnar-2027-en@island-dagatal
-DTSTAMP:20261226T114540Z
+DTSTAMP:20261228T120000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Stjarnan Þorrablót (Midwinter Feast)
 DESCRIPTION:Stjarnan midwinter feast on Husband's Day. Advertised ticket pr
  ice ISK 17\,900. Exact time not confirmed in the sources.\nAdditional sour
  ce: https://postar.is/wp-content/uploads/2026/01/Gp-29.januar2026low.pdf#p
- age=14
-LOCATION:Mýrin\, Garðabær\, Iceland
+ age=14\nLocation source: https://www.gardabaer.is/ithrottir-og-tomstundir/
+ ithrottamannvirki/tm-hollin-ithrottamidstodin-myrin
+LOCATION:Mýrin\, Skólabraut 8\, 210 Garðabær\, Iceland
 TRANSP:TRANSPARENT
 URL:https://www.stjarnan.is/
 END:VEVENT
@@ -477,7 +479,8 @@ URL:https://arvo.is/e/thorrablot-vikings
 END:VEVENT
 BEGIN:VEVENT
 UID:thorrablot-midbaer-hlidar-2027-en@island-dagatal
-DTSTAMP:20261221T050600Z
+DTSTAMP:20261228T120000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Miðbær and Hlíðar Þorrablót (Midwinter Feast)
@@ -485,8 +488,10 @@ DESCRIPTION:Neighbourhood festival featuring a Þorri feast\, traditional f
  estive food and vegan dishes from Lux veitingar. Doors open at 19:00\, din
  ner starts at 20:15 and dance guests can arrive from 22:45. Eva Ruza\, Hj
  álmar\, Daníel Ágúst\, Salka Sól and Stuðlabandið perform. Minimum 
- age: 18\; dance-only tickets are also advertised.
-LOCATION:N1 Hall\, Hlíðarendi\, Reykjavík
+ age: 18\; dance-only tickets are also advertised.\nLocation source: https:
+ //www.midix.is/index.php/is/thorrablot-midbaejar-og-hlida-30-jan-2027/eid/
+ 1295
+LOCATION:N1 Hall\, Hlíðarendi\, 102 Reykjavík\, Iceland
 TRANSP:TRANSPARENT
 URL:https://www.midix.is/is/thorrablot-midbaejar-og-hlida-30-jan-2027/eid/1
  295
@@ -546,14 +551,16 @@ URL:https://www.reykjavik.is/vetrarhatid
 END:VEVENT
 BEGIN:VEVENT
 UID:thorrablot-hafnarfjardar-2027-en@island-dagatal
-DTSTAMP:20261226T114540Z
+DTSTAMP:20261228T120000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Hafnarfjörður Þorrablót (Midwinter Feast)
 DESCRIPTION:Fifth-anniversary Hafnarfjörður midwinter feast. Advertised s
  tart at 18:00. Tickets available via the event website.\nAdditional source
- : https://leit.is/vidburdur/4bcc5d52-8ff8-46f2-a720-a95a0f69521f?lang=is
-LOCATION:Ásvellir\, Hafnarfjörður\, Iceland
+ : https://leit.is/vidburdur/4bcc5d52-8ff8-46f2-a720-a95a0f69521f?lang=is\n
+ Location source: https://www.haukar.is/
+LOCATION:Ásvellir\, Ásvellir 1\, 221 Hafnarfjörður\, Iceland
 TRANSP:TRANSPARENT
 URL:https://blot.is/
 END:VEVENT
@@ -881,6 +888,24 @@ DESCRIPTION:Marathon\, half marathon\, 10 km race and fun run.
 LOCATION:Reykjavík
 TRANSP:TRANSPARENT
 URL:https://www.rmi.is/en/registration
+END:VEVENT
+BEGIN:VEVENT
+UID:skattur-kaerufrestur-einstaklingar-2027-en@island-dagatal
+DTSTAMP:20261228T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Tax appeal deadline – individuals
+DESCRIPTION:The Icelandic Revenue and Customs authority states that 31 Augu
+ st 2027 is the deadline to appeal the 2027 personal tax assessment (income
+  year 2026). Appeals may be submitted electronically at skattur.is. This i
+ s an assessment appeal deadline\, not a tax return filing or payment deadl
+ ine.\nSource: https://www.skatturinn.is/einstaklingar/framtal-og-alagning/
+ alagningarsedill-og-forsendur/2027/
+URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
+ edill-og-forsendur/2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ljosanott-2027-en@island-dagatal

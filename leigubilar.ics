@@ -40,7 +40,8 @@ URL:https://breidablik.is/vidburdur/thorrablot-breidabliks/
 END:VEVENT
 BEGIN:VEVENT
 UID:leigubilar-midatlantic-2027@island-dagatal
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261228T120000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270201
 SUMMARY:Alþjóðleg ferðakaupstefna Icelandair
@@ -48,8 +49,10 @@ DESCRIPTION:Mid-Atlantic. Áætluð dagskrá: 28. jan. móttaka kl. 19–21
   í Hafnarfirði\; 29. jan. sýning kl. 08:45–17 og kvöldverður kl. 19
  :30 á Valsheimilinu\; 30. jan. kvöldverður kl. 19 í Vör\; 31. jan. br
  ottfarardagur. Möguleiki á hótel- og flugvallarakstri\; hluti gesta kan
- n að vera með fyrirfram skipulagðan akstur.
-LOCATION:Laugardalshöll og fleiri staðir
+ n að vera með fyrirfram skipulagðan akstur.\nHeimild um staðsetningu: 
+ https://ish.is/um-hollina/faq/
+LOCATION:Laugardalshöll\, Engjavegur 8\, 104 Reykjavík\, Ísland (kaupste
+ fnan)\; fleiri staðir
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.icelandair.com/en-gb/flights/campaign/midatlantic/
@@ -86,13 +89,16 @@ URL:https://arvo.is/e/thorrablot-vikings
 END:VEVENT
 BEGIN:VEVENT
 UID:leigubilar-midbaer-2027@island-dagatal
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261228T120000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Þorrablót Miðbæjar og Hlíða
 DESCRIPTION:Húsið opnar kl. 19:00\; borðhald kl. 20:15 og ball frá kl. 
- 22:45. Möguleg eftirspurn seint um kvöldið.
-LOCATION:N1-höllin\, Hlíðarendi\, Reykjavík
+ 22:45. Möguleg eftirspurn seint um kvöldið.\nHeimild um staðsetningu: 
+ https://www.midix.is/index.php/is/thorrablot-midbaejar-og-hlida-30-jan-202
+ 7/eid/1295
+LOCATION:N1-höllin\, Hlíðarendi\, 102 Reykjavík\, Ísland
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.midix.is/is/thorrablot-midbaejar-og-hlida-30-jan-2027/eid/1
