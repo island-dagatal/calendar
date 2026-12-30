@@ -7,6 +7,53 @@ X-WR-CALNAME:Fjármáladagatal Íslands – Allt
 X-WR-TIMEZONE:Atlantic/Reykjavik
 X-APPLE-CALENDAR-COLOR:#3584DF
 BEGIN:VEVENT
+UID:jbtmarel-div-2026-12-record@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:JBT Marel – Arðsréttindadagur
+DESCRIPTION:Stjórn JBT Marel samþykkti ársfjórðungslegan arð 3. desem
+ ber 2026\, 0\,10 USD á hlut fyrir skatta. Arðsréttindadagur: 14. desemb
+ er 2026 við lok viðskiptadags. Tilkynntur arðgreiðsludagur: 28. desemb
+ er 2026. Arðleysisdagur á íslenskum markaði hefur ekki fengist staðfe
+ stur í frumheimild.\nHeimildir: https://ir.jbtmarel.com/news/press-releas
+ es/detail/545/jbt-marel-corporation-declares-quarterly-dividend\nhttps://v
+ iew.news.eu.nasdaq.com/view?id=b57b842d2c29919cac34a1158219bfe4d&lang=en&s
+ rc=listed\n\n────────────────\nÚTSKÝRING
+  – Hvað þýðir þetta?\nArðsréttindadagur (arðsviðmiðunardagur):
+  Dagurinn þegar skráning hluthafa er notuð til að ákvarða hverjir ei
+ ga rétt á arðinum.
+URL:https://ir.jbtmarel.com/news/press-releases/detail/545/jbt-marel-corpor
+ ation-declares-quarterly-dividend
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jbtmarel-div-2026-12-payment@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:JBT Marel – Arðgreiðsludagur
+DESCRIPTION:Stjórn JBT Marel samþykkti ársfjórðungslegan arð 3. desem
+ ber 2026\, 0\,10 USD á hlut fyrir skatta. Arðsréttindadagur: 14. desemb
+ er 2026 við lok viðskiptadags. Tilkynntur arðgreiðsludagur: 28. desemb
+ er 2026. Arðleysisdagur á íslenskum markaði hefur ekki fengist staðfe
+ stur í frumheimild. Greiðsludagurinn er samkvæmt ákvörðun stjórnar\
+ ; framkvæmd einstakra greiðslna er ekki staðfest hér.\nHeimildir: http
+ s://ir.jbtmarel.com/news/press-releases/detail/545/jbt-marel-corporation-d
+ eclares-quarterly-dividend\nhttps://view.news.eu.nasdaq.com/view?id=b57b84
+ 2d2c29919cac34a1158219bfe4d&lang=en&src=listed\n\n────────
+ ────────\nÚTSKÝRING – Hvað þýðir þetta?\nArðgrei
+ ðsludagur (útborgunardagur): Dagurinn þegar arðurinn er greiddur til 
+ þeirra hluthafa sem eiga rétt á honum.
+URL:https://ir.jbtmarel.com/news/press-releases/detail/545/jbt-marel-corpor
+ ation-declares-quarterly-dividend
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hms-assessed-value-2027-effective@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -23,6 +70,42 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nasdaq-closed-20261231@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Kauphöllin lokuð – Gamlársdagur
+DESCRIPTION:Engin viðskipti á hlutabréfa- og skuldabréfamarkaði Nasdaq
+  Iceland samkvæmt frídagadagatali.\nHeimild: https://www.nasdaq.com/euro
+ pean-market-activity/trading-hours
+URL:https://www.nasdaq.com/european-market-activity/trading-hours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kaldvik-egm-20261231@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20261231T080000Z
+SUMMARY:Kaldvík – Aukahluthafafundur
+DESCRIPTION:Aukahluthafundur 31. desember 2026 kl. 09:00 að miðevrópskum
+  tíma (08:00 á Íslandi). Rafrænn fundur í Lumi Connect. Á dagskrá e
+ r m.a. samþykki fyrir útgáfu 1.233.124.300 nýrra hluta í skilyrtu lok
+ uðu útboði og tillaga um heimild til viðbótarútboðs á allt að 42\
+ ,5 milljónum hluta. Skráningar- og umboðseyðublað og leiðbeiningar f
+ yrir hluthafa í fundargögnum félagsins.\nHeimildir: https://www.kaldvik
+ .is/is/investors/aukahluthafafundur-31-desember-2026\nhttps://www.kaldvik.
+ is/is/news/aukahluthafafundur-31-desember-2026\nhttps://oam.is/view/477664
+ ?lang=en\n\n────────────────\nÚTSKÝRING 
+ – Hvað þýðir þetta?\nAukahluthafafundur er formlegur hluthafafundur
+  utan reglulegs aðalfundar til að fjalla um þau mál sem boðuð eru.
+URL:https://www.kaldvik.is/is/investors/aukahluthafafundur-31-desember-2026
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Netviðburður
+END:VEVENT
+BEGIN:VEVENT
 UID:nasdaq-closed-20270101@fjarmal.island-dagatal
 DTSTAMP:20261226T050915Z
 SEQUENCE:0
@@ -34,6 +117,29 @@ DESCRIPTION:Engin viðskipti á hlutabréfa- og skuldabréfamarkaði Nasdaq
  pean-market-activity/trading-hours
 URL:https://www.nasdaq.com/european-market-activity/trading-hours
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kaldvik-private-placement-settlement-20270105@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Kaldvík – Áætlað uppgjör hlutafjárútboðs
+DESCRIPTION:Í tilkynningu 16. desember 2026 er gert ráð fyrir afhendingu
+  og greiðslu nýrra hluta í lokuðu útboði um 5. janúar 2027\, með f
+ yrirvara um skilyrði útboðsins\, samþykki aukahluthafafundar og aðrar
+  nauðsynlegar ráðstafanir. Útboðsgengi 1\,00 NOK á hlut\; hlutar veg
+ na skuldabreytingar Austur eru undanskildir þessu uppgjöri. Dagsetning e
+ r áætluð\, ekki endanlega staðfest.\nHeimildir: https://view.news.eu.n
+ asdaq.com/view?id=baac45d874b9645236cc25f10b4cdef79&lang=en&src=listed\nht
+ tps://oam.is/view/477664?lang=en\n\n────────────
+ ────\nÚTSKÝRING – Hvað þýðir þetta?\nUppgjör hlutafjár
+ útboðs er afhending nýrra hluta gegn greiðslu samkvæmt skilmálum út
+ boðs. Lokað útboð er ekki almenn áskrift.
+URL:https://view.news.eu.nasdaq.com/view?id=baac45d874b9645236cc25f10b4cdef
+ 79&lang=en&src=listed
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -56,17 +162,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cbi-pensions-2026-11@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART:20270108T090000Z
 SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða
-DESCRIPTION:Fyrirhuguð mánaðarleg birting tölfræði lífeyrissjóða.\
- nHeimild: https://cb.is/statistics/monetary-statistics/\n\n─────
- ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
- nTölfræði lífeyrissjóða veitir yfirlit yfir stöðu og þróun sjó
- ðanna\, svo sem eignir og samsetningu fjárfestinga eftir því sem birt 
- er. Hún er ekki yfirlit yfir réttindi einstakra sjóðfélaga.
-URL:https://cb.is/statistics/monetary-statistics/
+DESCRIPTION:Birting tölfræði lífeyrissjóða. Tímabil: nóvember 2026.
+  Birting samkvæmt opinberri birtingaráætlun Seðlabanka Íslands kl. 09
+ :00. Dagsetning getur breyst.\nHeimildir: https://cb.is/news-and-publicati
+ ons/events/event/pension-funds-2027-05-05\nhttps://cb.is/statistics/moneta
+ ry-statistics/\n\n────────────────\nÚTSK
+ ÝRING – Hvað þýðir þetta?\nTölfræði lífeyrissjóða veitir yfi
+ rlit yfir stöðu og þróun sjóðanna\, svo sem eignir og samsetningu fj
+ árfestinga eftir því sem birt er. Hún er ekki yfirlit yfir réttindi e
+ instakra sjóðfélaga.
+URL:https://cb.is/news-and-publications/events/event/pension-funds-2027-05-
+ 05
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -120,6 +230,43 @@ DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  hjálpar til við að bera rekstur saman við fyrri tímabil og meta þró
  un tekna\, hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.hagar.is/fjarfestar/yfirlit/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skattadagur-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270114T083000Z
+DTEND:20270114T100000Z
+SUMMARY:Skattadagurinn 2027
+DESCRIPTION:Árlegur viðburður Deloitte\, Viðskiptaráðs og Samtaka atv
+ innulífsins. Dagskrá kl. 08:30–10:00\; morgunverður frá kl. 08:00. A
+ ðgangseyrir 3.900 kr. Skráning hjá Deloitte.\nHeimildir: https://www.de
+ loitte.com/is/is/events/skattadagur.html\nhttps://vi.is/frettir/skattadagu
+ rinn-2027-frett\nhttps://sa.is/starfsemin/vidburdir/skattadagurinn-2027\n\
+ n────────────────\nÚTSKÝRING – Hvað 
+ þýðir þetta?\nSkattadagurinn er vettvangur umræðu um skattamál og 
+ áhrif þeirra á atvinnulíf og efnahag.
+URL:https://www.deloitte.com/is/is/events/skattadagur.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Harpa\, Norðurljós\, Austurbakki 2\, 101 Reykjavík\, Ísland
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-fx-transactions-2026-12@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270115T090000Z
+SUMMARY:Seðlabankinn – Gjaldeyrisviðskipti – desember 2026
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: desember 2026.\nHeimild:
+  https://cb.is/news-and-publications/events/event/foreign-exchange-transac
+ tions-2027-12-15\n\n────────────────\nÚTS
+ KÝRING – Hvað þýðir þetta?\nTölur um gjaldeyrisviðskipti varpa l
+ jósi á umsvif á gjaldeyrismarkaði og þróun viðskipta.
+URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
+ actions-2027-12-15
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -212,6 +359,26 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:solid-last-trading-20270122@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Solid Clouds – Síðasti viðskiptadagur
+DESCRIPTION:Nasdaq Iceland hefur samþykkt töku hlutabréfa Solid Clouds (
+ SOLID) úr viðskiptum á First North. Síðasti viðskiptadagur er 22. ja
+ núar 2027.\nHeimild: https://view.news.eu.nasdaq.com/view?id=b6f94911cb92
+ 973bc461828ac90291ce4&lang=en&src=rss\n\n───────────
+ ─────\nÚTSKÝRING – Hvað þýðir þetta?\nÞegar bréf eru 
+ tekin úr viðskiptum á tilteknum markaði lýkur hefðbundnum kauphallar
+ viðskiptum þar. Afskráning ein og sér felur ekki í sér að eignarhlu
+ turinn hverfi.
+URL:https://view.news.eu.nasdaq.com/view?id=b6f94911cb92973bc461828ac90291c
+ e4&lang=en&src=rss
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hag-build-2027-01@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -229,6 +396,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hag-ppi-2026-12@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270122T090000Z
+SUMMARY:Hagstofan – Vísitala framleiðsluverðs – desember 2026
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala framleiðsluv
+ erðs mælir verðbreytingar á afurðum framleiðenda og gefur vísbendin
+ gar um verðþróun á framleiðslustigi.
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hag-wages-2026-12@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -241,6 +424,40 @@ DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
  reytingar á launum fyrir sambærilega vinnu yfir tíma. Samanburður við
   verðbólgu gefur vísbendingu um þróun kaupmáttar.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-monetary-statistics-2026-12@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270125T090000Z
+SUMMARY:Seðlabankinn – Peningamálatölfræði – desember 2026
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: desember 2026.\nHeimild:
+  https://cb.is/news-and-publications/events/event/monetary-statistics-2027
+ -05-25\n\n────────────────\nÚTSKÝRING 
+ – Hvað þýðir þetta?\nPeningamálatölfræði sýnir þróun peninga
+ magns\, innlána\, útlána og tengdra stærða í fjármálakerfinu.
+URL:https://cb.is/news-and-publications/events/event/monetary-statistics-20
+ 27-05-25
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-market-expectations-20270127@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270127T090000Z
+SUMMARY:Seðlabankinn – Könnun á væntingum markaðsaðila
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst.\nHeimild: https://cb.is/page/31404
+ 082-5d78-4d37-a785-9ea3752d2cb4\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nKönnun á væntingum m
+ arkaðsaðila mælir mat svarenda á meðal annars verðbólgu og vöxtum.
+  Svörin eru væntingar\, ekki niðurstöður eða ákvarðanir Seðlabank
+ ans.
+URL:https://cb.is/page/31404082-5d78-4d37-a785-9ea3752d2cb4
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -279,6 +496,24 @@ URL:https://www.sjalfbaer.is/vidburdir/JANFEST2027
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-company-registrations-bankruptcy-2026-q4@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270129T090000Z
+SUMMARY:Hagstofan – Nýskráningar og gjaldþrot fyrirtækja – 4. ársf
+ j. 2026
+DESCRIPTION:Fyrirhuguð birting kl. 09:00 samkvæmt opinberri birtingaráæ
+ tlun Hagstofu Íslands. Dagsetning er ekki föst og getur breyst.\nHeimild
+ ir: https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/\nhttps://www.
+ hagstofa.is/utgafur/frettasafn/reglur-um-birtingar/\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nN
+ ýskráningar fyrirtækja og gjaldþrot gefa vísbendingar um nýliðun og
+  fjárhagsvanda í atvinnulífinu.
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-labor-2026-12@fjarmal.island-dagatal
@@ -430,6 +665,26 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-pensions-2026-12@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
+DTSTART:20270204T090000Z
+SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða
+DESCRIPTION:Birting tölfræði lífeyrissjóða. Tímabil: desember 2026. 
+ Birting samkvæmt opinberri birtingaráætlun Seðlabanka Íslands kl. 09:
+ 00. Dagsetning getur breyst.\nHeimildir: https://cb.is/news-and-publicatio
+ ns/events/event/pension-funds-2027-05-05\nhttps://cb.is/statistics/statist
+ ics-release-calendar/?index=12\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nTölfræði lífeyrissj
+ óða veitir yfirlit yfir stöðu og þróun sjóðanna\, svo sem eignir o
+ g samsetningu fjárfestinga eftir því sem birt er. Hún er ekki yfirlit 
+ yfir réttindi einstakra sjóðfélaga.
+URL:https://cb.is/news-and-publications/events/event/pension-funds-2027-05-
+ 05
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gdm-bond-1-2027-02@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -482,23 +737,6 @@ URL:https://utmessan.is/english
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
-END:VEVENT
-BEGIN:VEVENT
-UID:cbi-pensions-2026-12@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
-DTSTART:20270208T090000Z
-SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða
-DESCRIPTION:Fyrirhuguð birting tölfræði lífeyrissjóða fyrir desember
-  2026.\nHeimild: https://cb.is/statistics/statistics-release-calendar/?ind
- ex=12\n\n────────────────\nÚTSKÝRING –
-  Hvað þýðir þetta?\nTölfræði lífeyrissjóða veitir yfirlit yfir 
- stöðu og þróun sjóðanna\, svo sem eignir og samsetningu fjárfesting
- a eftir því sem birt er. Hún er ekki yfirlit yfir réttindi einstakra s
- jóðfélaga.
-URL:https://cb.is/statistics/statistics-release-calendar/?index=12
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hag-trade-2027-3@fjarmal.island-dagatal
@@ -560,21 +798,45 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:klapp-last-trading-20270210@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Klappir – Síðasti viðskiptadagur
+DESCRIPTION:Nasdaq Iceland hefur samþykkt töku hlutabréfa Klappa (KLAPP)
+  úr viðskiptum á First North. Síðasti viðskiptadagur er 10. febrúar
+  2027. Hlutabréf verða áfram rafrænt skráð hjá Nasdaq verðbréfami
+ ðstöð\; viðskipti fara síðan fram utan kauphallar.\nHeimild: https:/
+ /view.news.eu.nasdaq.com/view?id=b0fe926aa28777ddb17ab0612a414b3a4&lang=en
+ &src=listed\n\n────────────────\nÚTSKÝRI
+ NG – Hvað þýðir þetta?\nÞegar bréf eru tekin úr viðskiptum á t
+ ilteknum markaði lýkur hefðbundnum kauphallarviðskiptum þar. Afskrán
+ ing ein og sér felur ekki í sér að eignarhluturinn hverfi.
+URL:https://view.news.eu.nasdaq.com/view?id=b0fe926aa28777ddb17ab0612a414b3
+ a4&lang=en&src=listed
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:kvika-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:2
+DTSTAMP:20261230T144418Z
+SEQUENCE:3
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Kvika banki – Uppgjör (4. ársfj. 2026)
-DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
- etur breyst.\nHeimild: https://kvika.is/en/fjarfestaupplysingar/?category=
- Financial+Calendar\n\n────────────────\nÚ
- TSKÝRING – Hvað þýðir þetta?\nÍ ársuppgjöri eru birtar fjárhag
- supplýsingar um liðið reikningsár\, eftir atvikum ásamt niðurstöðu
-  fjórða ársfjórðungs. Þar má meðal annars meta tekjur\, afkomu\, e
- ignir\, skuldir og eigið fé. Arðgreiðslutillaga kann að fylgja en er 
- ekki sjálfkrafa samþykkt.
-URL:https://kvika.is/en/fjarfestaupplysingar/?category=Financial+Calendar
+DESCRIPTION:Birting ársuppgjörs 2026 og uppgjörs fjórða ársfjórðung
+ s 10. febrúar 2027\, eftir lokun markaða. Dagsetning getur breyst.\nHeim
+ ildir: https://mfn.se/one/a/kvika-banki/kvika-banki-hf-fjarhagsdagatal-202
+ 7-d3cc4951.iframe\nhttps://kvika.is/en/fjarfestaupplysingar/?category=Fina
+ ncial+Calendar\n\n────────────────\nÚTSK
+ ÝRING – Hvað þýðir þetta?\nÍ ársuppgjöri eru birtar fjárhagsup
+ plýsingar um liðið reikningsár\, eftir atvikum ásamt niðurstöðu fj
+ órða ársfjórðungs. Þar má meðal annars meta tekjur\, afkomu\, eign
+ ir\, skuldir og eigið fé. Arðgreiðslutillaga kann að fylgja en er ekk
+ i sjálfkrafa samþykkt.
+URL:https://mfn.se/one/a/kvika-banki/kvika-banki-hf-fjarhagsdagatal-2027-d3
+ cc4951.iframe
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -661,21 +923,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:skel-h2-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Skel – Uppgjör (2. árshelmingur 2026)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
- rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
- ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
- ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
- eymis eftir því sem birt er.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. Birting eftir lokun markaðar. AKKUR er einnig t
+ il hliðsjónar.\nHeimildir: https://skel.is/fjarfestar/fjarhagsdagatal\nh
+ ttps://www.akkur.net/is/dagatal\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nÁrshlutauppgjör veiti
+ r upplýsingar um afkomu og fjárhagsstöðu félagsins á tilteknu tímab
+ ili. Það hjálpar til við að bera rekstur saman við fyrri tímabil og
+  meta þróun tekna\, hagnaðar\, skulda og sjóðstreymis eftir því sem
+  birt er.
+URL:https://skel.is/fjarfestar/fjarhagsdagatal
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -754,22 +1017,57 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-fx-transactions-2027-01@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270215T090000Z
+SUMMARY:Seðlabankinn – Gjaldeyrisviðskipti – janúar 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: janúar 2027.\nHeimild: 
+ https://cb.is/news-and-publications/events/event/foreign-exchange-transact
+ ions-2027-12-15\n\n────────────────\nÚTSK
+ ÝRING – Hvað þýðir þetta?\nTölur um gjaldeyrisviðskipti varpa lj
+ ósi á umsvif á gjaldeyrismarkaði og þróun viðskipta.
+URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
+ actions-2027-12-15
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:asar-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Ásar – Uppgjör (4. ársfj. 2026)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÍ
-  ársuppgjöri eru birtar fjárhagsupplýsingar um liðið reikningsár\, 
- eftir atvikum ásamt niðurstöðu fjórða ársfjórðungs. Þar má með
- al annars meta tekjur\, afkomu\, eignir\, skuldir og eigið fé. Arðgrei
- ðslutillaga kann að fylgja en er ekki sjálfkrafa samþykkt.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. AKKUR er einnig til hliðsjónar.\nHeimildir: ht
+ tps://www.asar.is/fjarfestar\nhttps://www.akkur.net/is/dagatal\n\n──
+ ──────────────\nÚTSKÝRING – Hvað þýðir
+  þetta?\nÍ ársuppgjöri eru birtar fjárhagsupplýsingar um liðið rei
+ kningsár\, eftir atvikum ásamt niðurstöðu fjórða ársfjórðungs. 
+ Þar má meðal annars meta tekjur\, afkomu\, eignir\, skuldir og eigið f
+ é. Arðgreiðslutillaga kann að fylgja en er ekki sjálfkrafa samþykkt.
+URL:https://www.asar.is/fjarfestar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:islax-q4-2026@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Icelandic Salmon – Uppgjör (4. ársfj. 2026)
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimildir: https://arnarlax.is/investors/\nhttps://newsweb.oslobors.no
+ /message/689044\n\n────────────────\nÚTSK
+ ÝRING – Hvað þýðir þetta?\nÍ ársuppgjöri eru birtar upplýsinga
+ r um rekstur og fjárhagsstöðu félags á liðnu reikningsári\, þar á
+  meðal afkomu\, eignir og skuldir. Arðstillaga kann að fylgja en er ekk
+ i staðfest greiðsla.
+URL:https://arnarlax.is/investors/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -827,21 +1125,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:skagi-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Skagi – Uppgjör (4. ársfj. 2026)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÍ
-  ársuppgjöri eru birtar fjárhagsupplýsingar um liðið reikningsár\, 
- eftir atvikum ásamt niðurstöðu fjórða ársfjórðungs. Þar má með
- al annars meta tekjur\, afkomu\, eignir\, skuldir og eigið fé. Arðgrei
- ðslutillaga kann að fylgja en er ekki sjálfkrafa samþykkt.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. AKKUR er einnig til hliðsjónar.\nHeimildir: ht
+ tps://skagi.is/fjarhagsdagatal\nhttps://www.akkur.net/is/dagatal\n\n──
+ ──────────────\nÚTSKÝRING – Hvað þýðir
+  þetta?\nÍ ársuppgjöri eru birtar fjárhagsupplýsingar um liðið rei
+ kningsár\, eftir atvikum ásamt niðurstöðu fjórða ársfjórðungs. 
+ Þar má meðal annars meta tekjur\, afkomu\, eignir\, skuldir og eigið f
+ é. Arðgreiðslutillaga kann að fylgja en er ekki sjálfkrafa samþykkt.
+URL:https://skagi.is/fjarhagsdagatal
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -877,6 +1175,23 @@ DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  g eftirspurn\, eftir því hvaða gögn liggja fyrir hverju sinni.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ss-fy2026@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Sláturfélag Suðurlands – Ársuppgjör 2026
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://oam.is/view/471944?lang=is\n\n───────
+ ─────────\nÚTSKÝRING – Hvað þýðir þetta?\nÍ á
+ rsuppgjöri eru birtar upplýsingar um rekstur og fjárhagsstöðu félags
+  á liðnu reikningsári\, þar á meðal afkomu\, eignir og skuldir. Arð
+ stillaga kann að fylgja en er ekki staðfest greiðsla.
+URL:https://oam.is/view/471944?lang=is
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -934,6 +1249,26 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jbtmarel-fy2026@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:JBT Marel – Ársuppgjör 2026
+DESCRIPTION:Áætluð dagsetning samkvæmt fjárhagsdagatali útgefanda\, e
+ kki endanlega staðfest. Fyrirhuguð skil til bandaríska verðbréfaeftir
+ litsins: 24. febrúar 2027 (10-K).\nHeimild: https://ir.jbtmarel.com/finan
+ cial-information/expected-annual-financial-calendar\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÍ
+  ársuppgjöri eru birtar upplýsingar um rekstur og fjárhagsstöðu fél
+ ags á liðnu reikningsári\, þar á meðal afkomu\, eignir og skuldir. A
+ rðstillaga kann að fylgja en er ekki staðfest greiðsla.
+URL:https://ir.jbtmarel.com/financial-information/expected-annual-financial
+ -calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hag-build-2027-02@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -951,41 +1286,76 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hag-ppi-2027-01@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270223T090000Z
+SUMMARY:Hagstofan – Vísitala framleiðsluverðs – janúar 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala framleiðsluv
+ erðs mælir verðbreytingar á afurðum framleiðenda og gefur vísbendin
+ gar um verðþróun á framleiðslustigi.
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:blue-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Bláa Lónið – Uppgjör (4. ársfj. 2026)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÍ
-  ársuppgjöri eru birtar fjárhagsupplýsingar um liðið reikningsár\, 
- eftir atvikum ásamt niðurstöðu fjórða ársfjórðungs. Þar má með
- al annars meta tekjur\, afkomu\, eignir\, skuldir og eigið fé. Arðgrei
- ðslutillaga kann að fylgja en er ekki sjálfkrafa samþykkt.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. AKKUR er einnig til hliðsjónar.\nHeimildir: ht
+ tps://www.blaalonidhf.is/en/investors/fjarhagsupplysingar\nhttps://www.akk
+ ur.net/is/dagatal\n\n────────────────\nÚT
+ SKÝRING – Hvað þýðir þetta?\nÍ ársuppgjöri eru birtar fjárhags
+ upplýsingar um liðið reikningsár\, eftir atvikum ásamt niðurstöðu 
+ fjórða ársfjórðungs. Þar má meðal annars meta tekjur\, afkomu\, ei
+ gnir\, skuldir og eigið fé. Arðgreiðslutillaga kann að fylgja en er e
+ kki sjálfkrafa samþykkt.
+URL:https://www.blaalonidhf.is/en/investors/fjarhagsupplysingar
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:icesea-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Iceland Seafood – Uppgjör (4. ársfj. 2026)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÍ
-  ársuppgjöri eru birtar fjárhagsupplýsingar um liðið reikningsár\, 
- eftir atvikum ásamt niðurstöðu fjórða ársfjórðungs. Þar má með
- al annars meta tekjur\, afkomu\, eignir\, skuldir og eigið fé. Arðgrei
- ðslutillaga kann að fylgja en er ekki sjálfkrafa samþykkt.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. AKKUR er einnig til hliðsjónar.\nHeimildir: ht
+ tps://icelandseafood.com/investors/\nhttps://www.akkur.net/is/dagatal\n\n
+ ────────────────\nÚTSKÝRING – Hvað þ
+ ýðir þetta?\nÍ ársuppgjöri eru birtar fjárhagsupplýsingar um liði
+ ð reikningsár\, eftir atvikum ásamt niðurstöðu fjórða ársfjórðu
+ ngs. Þar má meðal annars meta tekjur\, afkomu\, eignir\, skuldir og eig
+ ið fé. Arðgreiðslutillaga kann að fylgja en er ekki sjálfkrafa samþ
+ ykkt.
+URL:https://icelandseafood.com/investors/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-monetary-statistics-2027-01@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270224T090000Z
+SUMMARY:Seðlabankinn – Peningamálatölfræði – janúar 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: janúar 2027.\nHeimild: 
+ https://cb.is/news-and-publications/events/event/monetary-statistics-2027-
+ 05-25\n\n────────────────\nÚTSKÝRING –
+  Hvað þýðir þetta?\nPeningamálatölfræði sýnir þróun peningamag
+ ns\, innlána\, útlána og tengdra stærða í fjármálakerfinu.
+URL:https://cb.is/news-and-publications/events/event/monetary-statistics-20
+ 27-05-25
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1002,6 +1372,23 @@ DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
  Þær gefa vísbendingar um stöðu og þróun vinnumarkaðarins.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-vat-turnover-2026-11-12@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270224T090000Z
+SUMMARY:Hagstofan – Velta skv. VSK – nóvember–desember 2026
+DESCRIPTION:Fyrirhuguð birting kl. 09:00 samkvæmt opinberri birtingaráæ
+ tlun Hagstofu Íslands. Dagsetning er ekki föst og getur breyst.\nHeimild
+ ir: https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/\nhttps://www.
+ hagstofa.is/utgafur/frettasafn/reglur-um-birtingar/\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nVe
+ lta samkvæmt virðisaukaskattsskýrslum gefur vísbendingar um umsvif fyr
+ irtækja eftir atvinnugreinum. Hún er ekki sama stærð og hagnaður.
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1065,21 +1452,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nova-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Nova – Uppgjör (4. ársfj. 2026)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÍ
-  ársuppgjöri eru birtar fjárhagsupplýsingar um liðið reikningsár\, 
- eftir atvikum ásamt niðurstöðu fjórða ársfjórðungs. Þar má með
- al annars meta tekjur\, afkomu\, eignir\, skuldir og eigið fé. Arðgrei
- ðslutillaga kann að fylgja en er ekki sjálfkrafa samþykkt.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. AKKUR er einnig til hliðsjónar.\nHeimildir: ht
+ tps://www.globenewswire.com/news-release/2026/12/29/3428119/0/is/nova-kl%C
+ 3%BAbburinn-hf-fj%C3%A1rhagsdagatal-2027.html\nhttps://www.akkur.net/is/da
+ gatal\n\n────────────────\nÚTSKÝRING –
+  Hvað þýðir þetta?\nÍ ársuppgjöri eru birtar fjárhagsupplýsingar
+  um liðið reikningsár\, eftir atvikum ásamt niðurstöðu fjórða ár
+ sfjórðungs. Þar má meðal annars meta tekjur\, afkomu\, eignir\, skuld
+ ir og eigið fé. Arðgreiðslutillaga kann að fylgja en er ekki sjálfkr
+ afa samþykkt.
+URL:https://www.globenewswire.com/news-release/2026/12/29/3428119/0/is/nova
+ -kl%C3%BAbburinn-hf-fj%C3%A1rhagsdagatal-2027.html
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1118,6 +1508,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hag-goods-services-2026-q4@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270226T090000Z
+SUMMARY:Hagstofan – Vöru- og þjónustuviðskipti – 4. ársfj. 2026
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst. Bráðabirgðatölur.\nHeimild: https
+ ://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nV
+ öru- og þjónustuviðskipti lýsa út- og innflutningi á vörum og þj
+ ónustu\; samanburður þeirra gefur upplýsingar um viðskiptajöfnuð þ
+ essara liða.
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hag-trade-2027-4@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -1136,21 +1543,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ocs-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Oculis – Uppgjör (4. ársfj. 2026)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÍ
-  ársuppgjöri eru birtar fjárhagsupplýsingar um liðið reikningsár\, 
- eftir atvikum ásamt niðurstöðu fjórða ársfjórðungs. Þar má með
- al annars meta tekjur\, afkomu\, eignir\, skuldir og eigið fé. Arðgrei
- ðslutillaga kann að fylgja en er ekki sjálfkrafa samþykkt.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. AKKUR er einnig til hliðsjónar.\nHeimildir: ht
+ tps://investors.oculis.com/events/event-details/q4full-year-earnings-relea
+ se-0\nhttps://www.akkur.net/is/dagatal\n\n──────────
+ ──────\nÚTSKÝRING – Hvað þýðir þetta?\nÍ ársuppgjö
+ ri eru birtar fjárhagsupplýsingar um liðið reikningsár\, eftir atviku
+ m ásamt niðurstöðu fjórða ársfjórðungs. Þar má meðal annars me
+ ta tekjur\, afkomu\, eignir\, skuldir og eigið fé. Arðgreiðslutillaga 
+ kann að fylgja en er ekki sjálfkrafa samþykkt.
+URL:https://investors.oculis.com/events/event-details/q4full-year-earnings-
+ release-0
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1215,21 +1624,41 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:svn-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Síldarvinnslan – Uppgjör (4. ársfj. 2026)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÍ
-  ársuppgjöri eru birtar fjárhagsupplýsingar um liðið reikningsár\, 
- eftir atvikum ásamt niðurstöðu fjórða ársfjórðungs. Þar má með
- al annars meta tekjur\, afkomu\, eignir\, skuldir og eigið fé. Arðgrei
- ðslutillaga kann að fylgja en er ekki sjálfkrafa samþykkt.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. AKKUR er einnig til hliðsjónar.\nHeimildir: ht
+ tps://view.news.eu.nasdaq.com/view?id=b2e0f6e3d5211abb0d305547f2a1050d7&la
+ ng=is\nhttps://www.akkur.net/is/dagatal\n\n──────────
+ ──────\nÚTSKÝRING – Hvað þýðir þetta?\nÍ ársuppgjö
+ ri eru birtar fjárhagsupplýsingar um liðið reikningsár\, eftir atviku
+ m ásamt niðurstöðu fjórða ársfjórðungs. Þar má meðal annars me
+ ta tekjur\, afkomu\, eignir\, skuldir og eigið fé. Arðgreiðslutillaga 
+ kann að fylgja en er ekki sjálfkrafa samþykkt.
+URL:https://view.news.eu.nasdaq.com/view?id=b2e0f6e3d5211abb0d305547f2a1050
+ d7&lang=is
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-bop-2026-q4@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270304T090000Z
+SUMMARY:Seðlabankinn – Greiðslujöfnuður – 4. ársfj. 2026
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: 4. ársfjórðungur 2026
+ .\nHeimild: https://cb.is/news-and-publications/events/event/balance-of-pa
+ yments-2027-09-02\n\n────────────────\nÚT
+ SKÝRING – Hvað þýðir þetta?\nGreiðslujöfnuður lýsir efnahagsle
+ gum viðskiptum Íslands við útlönd\, meðal annars vöru- og þjónust
+ uviðskiptum\, tekjum og fjármagnsflæði.
+URL:https://cb.is/news-and-publications/events/event/balance-of-payments-20
+ 27-09-02
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1270,6 +1699,24 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-pensions-2027-01@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270305T090000Z
+SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða – janúar 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: janúar 2027.\nHeimild: 
+ https://cb.is/news-and-publications/events/event/pension-funds-2027-05-05\
+ n\n────────────────\nÚTSKÝRING – Hvað
+  þýðir þetta?\nTölfræði lífeyrissjóða lýsir stöðu og þróun 
+ sjóðanna\, meðal annars eignum og fjárfestingum. Hún er ekki yfirlit 
+ yfir réttindi einstakra sjóðfélaga.
+URL:https://cb.is/news-and-publications/events/event/pension-funds-2027-05-
+ 05
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:eik-agm-2027@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -1307,42 +1754,106 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:alvo-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Alvotech – Uppgjör (4. ársfj. 2026)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÍ
-  ársuppgjöri eru birtar fjárhagsupplýsingar um liðið reikningsár\, 
- eftir atvikum ásamt niðurstöðu fjórða ársfjórðungs. Þar má með
- al annars meta tekjur\, afkomu\, eignir\, skuldir og eigið fé. Arðgrei
- ðslutillaga kann að fylgja en er ekki sjálfkrafa samþykkt.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. Birting eftir lokun markaða í Bandaríkjunum. 
+ AKKUR er einnig til hliðsjónar.\nHeimildir: https://www.alvotech.com/is/
+ newsroom/fjarhagsdagatal-alvotech-fyrir-arid-2027\nhttps://www.akkur.net/i
+ s/dagatal\n\n────────────────\nÚTSKÝRING
+  – Hvað þýðir þetta?\nÍ ársuppgjöri eru birtar fjárhagsupplýsi
+ ngar um liðið reikningsár\, eftir atvikum ásamt niðurstöðu fjórða
+  ársfjórðungs. Þar má meðal annars meta tekjur\, afkomu\, eignir\, s
+ kuldir og eigið fé. Arðgreiðslutillaga kann að fylgja en er ekki sjá
+ lfkrafa samþykkt.
+URL:https://www.alvotech.com/is/newsroom/fjarhagsdagatal-alvotech-fyrir-ari
+ d-2027
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:arion-agm-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270310
-DTEND;VALUE=DATE:20270311
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
+DTSTART:20270310T160000Z
 SUMMARY:Arion banki – Aðalfundur
-DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
- nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
- ation/financial-calendar\n\n───────────────
- ─\nÚTSKÝRING – Hvað þýðir þetta?\nAðalfundur er formlegur fund
- ur hluthafa þar sem meðal annars er fjallað um ársreikning\, stjórnar
- kjör og ráðstöfun hagnaðar. Ef lagt er til að greiða arð er hann a
- fgreiddur samkvæmt dagskrá fundarins\; fundardagurinn einn staðfestir e
- kki arðgreiðslu.
-URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
- inancial-calendar
+DESCRIPTION:Aðalfundur bankans verður haldinn 10. mars 2027 kl. 16:00 að
+  íslenskum tíma samkvæmt tilkynningu tilnefningarnefndar. Dagsetning ge
+ tur breyst.\nHeimildir: https://www.arionbanki.is/en/investor-relations/in
+ vestor-info/stock-exchange-press-releases/dd4a33c3-954d-41f3-bb98-e832e535
+ 490a\nhttps://www.arionbanki.is/en/investor-relations/financial-informatio
+ n/financial-calendar\n\n────────────────\n
+ ÚTSKÝRING – Hvað þýðir þetta?\nAðalfundur er formlegur fundur hl
+ uthafa þar sem meðal annars er fjallað um ársreikning\, stjórnarkjör
+  og ráðstöfun hagnaðar. Ef lagt er til að greiða arð er hann afgrei
+ ddur samkvæmt dagskrá fundarins\; fundardagurinn einn staðfestir ekki a
+ rðgreiðslu.
+URL:https://www.arionbanki.is/en/investor-relations/investor-info/stock-exc
+ hange-press-releases/dd4a33c3-954d-41f3-bb98-e832e535490a
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alvo-fy2026-investor@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Alvotech – Fjárfestakynning vegna ársuppgjörs 2026
+DESCRIPTION:Fjárfestakynning í beinu streymi samkvæmt fjárhagsdagatali 
+ Alvotech. Upplýsingar um aðgang og upptöku verða birtar í fjárhagsda
+ gatali félagsins fyrir fundinn\; dagsetning getur breyst.\nHeimildir: htt
+ ps://www.alvotech.com/is/newsroom/fjarhagsdagatal-alvotech-fyrir-arid-2027
+ \nhttps://www.alvotech.com/earnings-calendar\n\n────────
+ ────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ fjár
+ festakynningu fara stjórnendur yfir niðurstöður og horfur og svara eft
+ ir atvikum spurningum.
+URL:https://www.alvotech.com/is/newsroom/fjarhagsdagatal-alvotech-fyrir-ari
+ d-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Netviðburður
+END:VEVENT
+BEGIN:VEVENT
+UID:asar-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Ásar – Aðalfundur 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://www.asar.is/fjarfestar\n\n─────────
+ ───────\nÚTSKÝRING – Hvað þýðir þetta?\nAðalfundur
+  er formlegur fundur hluthafa þar sem meðal annars er fjallað um ársre
+ ikning\, stjórnarkjör og ráðstöfun hagnaðar. Fundardagur einn staðf
+ estir ekki arðgreiðslu.
+URL:https://www.asar.is/fjarfestar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fka-synileikadagur-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T081824Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Sýnileikadagur FKA 2027
+DESCRIPTION:Félag kvenna í atvinnulífinu hefur tilkynnt dagsetningu og s
+ taðsetningu. Fjallað er um sýnileika kvenna í atvinnulífi\, reynslu o
+ g tengslanet. Tími og þátttökuskilyrði óbirt.\nHeimildir: https://ww
+ w.fka.is/news/viltu-sitja-i-synileikanefnd-fka-fyrir-arid-2027\nhttps://ww
+ w.arionbanki.is/bankinn/thjonusta/utibu-og-hradbankar/borgartun-19\n\n─
+ ───────────────\nÚTSKÝRING – Hvað þý
+ ðir þetta?\nViðburður um þátttöku og forystu kvenna í viðskiptal
+ ífi og atvinnulífi.
+URL:https://www.fka.is/news/viltu-sitja-i-synileikanefnd-fka-fyrir-arid-202
+ 7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Arion banki\, Borgartún 19\, 105 Reykjavík\, Ísland
 END:VEVENT
 BEGIN:VEVENT
 UID:iceair-agm-2027@fjarmal.island-dagatal
@@ -1360,6 +1871,42 @@ DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  ddur samkvæmt dagskrá fundarins\; fundardagurinn einn staðfestir ekki a
  rðgreiðslu.
 URL:https://www.icelandairgroup.com/investors/shareholders
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sjova-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Sjóvá – Aðalfundur 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://www.mfn.se/one/a/sjova-almennar-tryggingar/sjova-fjar
+ hagsdagatal-2027-59225dae.iframe\n\n────────────
+ ────\nÚTSKÝRING – Hvað þýðir þetta?\nAðalfundur er forml
+ egur fundur hluthafa þar sem meðal annars er fjallað um ársreikning\, 
+ stjórnarkjör og ráðstöfun hagnaðar. Fundardagur einn staðfestir ekk
+ i arðgreiðslu.
+URL:https://www.mfn.se/one/a/sjova-almennar-tryggingar/sjova-fjarhagsdagata
+ l-2027-59225dae.iframe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skel-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Skel – Aðalfundur 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://skel.is/fjarfestar/fjarhagsdagatal\n\n─────
+ ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
+ nAðalfundur er formlegur fundur hluthafa þar sem meðal annars er fjalla
+ ð um ársreikning\, stjórnarkjör og ráðstöfun hagnaðar. Fundardagur
+  einn staðfestir ekki arðgreiðslu.
+URL:https://skel.is/fjarfestar/fjarhagsdagatal
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1383,27 +1930,6 @@ URL:https://is.linkedin.com/company/svth
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 LOCATION:Smárabíó\, Hagasmári 1\, 201 Kópavogur\, Ísland
-END:VEVENT
-BEGIN:VEVENT
-UID:fka-synileikadagur-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T081824Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270311
-DTEND;VALUE=DATE:20270312
-SUMMARY:Sýnileikadagur FKA 2027
-DESCRIPTION:Félag kvenna í atvinnulífinu hefur tilkynnt dagsetningu og s
- taðsetningu. Fjallað er um sýnileika kvenna í atvinnulífi\, reynslu o
- g tengslanet. Tími og þátttökuskilyrði óbirt.\nHeimildir: https://ww
- w.fka.is/news/viltu-sitja-i-synileikanefnd-fka-fyrir-arid-2027\nhttps://ww
- w.arionbanki.is/bankinn/thjonusta/utibu-og-hradbankar/borgartun-19\n\n─
- ───────────────\nÚTSKÝRING – Hvað þý
- ðir þetta?\nViðburður um þátttöku og forystu kvenna í viðskiptal
- ífi og atvinnulífi.
-URL:https://www.fka.is/news/viltu-sitja-i-synileikanefnd-fka-fyrir-arid-202
- 7
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-LOCATION:Arion banki\, Borgartún 19\, 105 Reykjavík\, Ísland
 END:VEVENT
 BEGIN:VEVENT
 UID:heimar-agm-2027@fjarmal.island-dagatal
@@ -1461,6 +1987,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-fx-transactions-2027-02@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270315T090000Z
+SUMMARY:Seðlabankinn – Gjaldeyrisviðskipti – febrúar 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: febrúar 2027.\nHeimild:
+  https://cb.is/news-and-publications/events/event/foreign-exchange-transac
+ tions-2027-12-15\n\n────────────────\nÚTS
+ KÝRING – Hvað þýðir þetta?\nTölur um gjaldeyrisviðskipti varpa l
+ jósi á umsvif á gjaldeyrismarkaði og þróun viðskipta.
+URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
+ actions-2027-12-15
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:bunadarthing-2027@fjarmal.island-dagatal
 DTSTAMP:20261226T081824Z
 SEQUENCE:0
@@ -1499,6 +2042,42 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:kvika-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Kvika banki – Aðalfundur 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://mfn.se/one/a/kvika-banki/kvika-banki-hf-fjarhagsdagat
+ al-2027-d3cc4951.iframe\n\n───────────────
+ ─\nÚTSKÝRING – Hvað þýðir þetta?\nAðalfundur er formlegur fund
+ ur hluthafa þar sem meðal annars er fjallað um ársreikning\, stjórnar
+ kjör og ráðstöfun hagnaðar. Fundardagur einn staðfestir ekki arðgre
+ iðslu.
+URL:https://mfn.se/one/a/kvika-banki/kvika-banki-hf-fjarhagsdagatal-2027-d3
+ cc4951.iframe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:landsbankinn-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Landsbankinn – Aðalfundur 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://www.landsbankinn.is/bankinn/fjarfestatengsl\n\n──
+ ──────────────\nÚTSKÝRING – Hvað þýðir
+  þetta?\nAðalfundur er formlegur fundur hluthafa þar sem meðal annars 
+ er fjallað um ársreikning\, stjórnarkjör og ráðstöfun hagnaðar. Fu
+ ndardagur einn staðfestir ekki arðgreiðslu.
+URL:https://www.landsbankinn.is/bankinn/fjarfestatengsl
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:reitir-agm-2027@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -1533,6 +2112,23 @@ DESCRIPTION:Gjalddagi samkvæmt upplýsingum Lánamála ríkisins.\nHeimild
  l ekki lengur útistandandi\, að því gefnu að greiðsla fari fram samk
  væmt skilmálum.
 URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skagi-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Skagi – Aðalfundur 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://skagi.is/fjarhagsdagatal\n\n────────
+ ────────\nÚTSKÝRING – Hvað þýðir þetta?\nAðalfun
+ dur er formlegur fundur hluthafa þar sem meðal annars er fjallað um ár
+ sreikning\, stjórnarkjör og ráðstöfun hagnaðar. Fundardagur einn sta
+ ðfestir ekki arðgreiðslu.
+URL:https://skagi.is/fjarhagsdagatal
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1586,6 +2182,23 @@ DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  þróun leigumarkaðarins en ákvarðar ekki leigu í einstökum samningi.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blue-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Bláa Lónið – Aðalfundur 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://www.blaalonidhf.is/en/investors/fjarhagsupplysingar\n
+ \n────────────────\nÚTSKÝRING – Hvað 
+ þýðir þetta?\nAðalfundur er formlegur fundur hluthafa þar sem meðal
+  annars er fjallað um ársreikning\, stjórnarkjör og ráðstöfun hagna
+ ðar. Fundardagur einn staðfestir ekki arðgreiðslu.
+URL:https://www.blaalonidhf.is/en/investors/fjarhagsupplysingar
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1647,6 +2260,25 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:svn-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Síldarvinnslan – Aðalfundur 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://view.news.eu.nasdaq.com/view?id=b2e0f6e3d5211abb0d305
+ 547f2a1050d7&lang=is\n\n────────────────\n
+ ÚTSKÝRING – Hvað þýðir þetta?\nAðalfundur er formlegur fundur hl
+ uthafa þar sem meðal annars er fjallað um ársreikning\, stjórnarkjör
+  og ráðstöfun hagnaðar. Fundardagur einn staðfestir ekki arðgreiðsl
+ u.
+URL:https://view.news.eu.nasdaq.com/view?id=b2e0f6e3d5211abb0d305547f2a1050
+ d7&lang=is
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gdm-bond-2-2027-03@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -1662,6 +2294,39 @@ DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:islax-annual-report-2026@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Icelandic Salmon – Ársskýrsla 2026
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimildir: https://arnarlax.is/investors/\nhttps://newsweb.oslobors.no
+ /message/689044\n\n────────────────\nÚTSK
+ ÝRING – Hvað þýðir þetta?\nÁrsskýrsla er yfirlit yfir starfsemi\
+ , rekstur og fjárhagsstöðu félags á liðnu reikningsári.
+URL:https://arnarlax.is/investors/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ss-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Sláturfélag Suðurlands – Aðalfundur 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://oam.is/view/471944?lang=is\n\n───────
+ ─────────\nÚTSKÝRING – Hvað þýðir þetta?\nAðal
+ fundur er formlegur fundur hluthafa þar sem meðal annars er fjallað um 
+ ársreikning\, stjórnarkjör og ráðstöfun hagnaðar. Fundardagur einn 
+ staðfestir ekki arðgreiðslu.
+URL:https://oam.is/view/471944?lang=is
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1714,6 +2379,39 @@ DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   skilgreindum grunni. Hún er notuð til að fylgjast með kostnaðarþró
  un og getur nýst við verðleiðréttingu samninga.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-ppi-2027-02@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270322T090000Z
+SUMMARY:Hagstofan – Vísitala framleiðsluverðs – febrúar 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala framleiðsluv
+ erðs mælir verðbreytingar á afurðum framleiðenda og gefur vísbendin
+ gar um verðþróun á framleiðslustigi.
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-monetary-statistics-2027-02@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270324T090000Z
+SUMMARY:Seðlabankinn – Peningamálatölfræði – febrúar 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: febrúar 2027.\nHeimild:
+  https://cb.is/news-and-publications/events/event/monetary-statistics-2027
+ -05-25\n\n────────────────\nÚTSKÝRING 
+ – Hvað þýðir þetta?\nPeningamálatölfræði sýnir þróun peninga
+ magns\, innlána\, útlána og tengdra stærða í fjármálakerfinu.
+URL:https://cb.is/news-and-publications/events/event/monetary-statistics-20
+ 27-05-25
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1794,21 +2492,42 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:amrq-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Amaroq – Uppgjör (4. ársfj. 2026)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÍ
-  ársuppgjöri eru birtar fjárhagsupplýsingar um liðið reikningsár\, 
- eftir atvikum ásamt niðurstöðu fjórða ársfjórðungs. Þar má með
- al annars meta tekjur\, afkomu\, eignir\, skuldir og eigið fé. Arðgrei
- ðslutillaga kann að fylgja en er ekki sjálfkrafa samþykkt.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. AKKUR er einnig til hliðsjónar.\nHeimildir: ht
+ tps://www.amaroqminerals.com/investors/financial-calendar/\nhttps://www.ak
+ kur.net/is/dagatal\n\n────────────────\nÚ
+ TSKÝRING – Hvað þýðir þetta?\nÍ ársuppgjöri eru birtar fjárhag
+ supplýsingar um liðið reikningsár\, eftir atvikum ásamt niðurstöðu
+  fjórða ársfjórðungs. Þar má meðal annars meta tekjur\, afkomu\, e
+ ignir\, skuldir og eigið fé. Arðgreiðslutillaga kann að fylgja en er 
+ ekki sjálfkrafa samþykkt.
+URL:https://www.amaroqminerals.com/investors/financial-calendar/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nova-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Nova – Aðalfundur 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t. Dagsetning samkvæmt nýju dagatali frá 29. desember 2026 kemur í sta
+ ð 25. mars í eldra dagatali.\nHeimild: https://www.globenewswire.com/new
+ s-release/2026/12/29/3428119/0/is/nova-kl%C3%BAbburinn-hf-fj%C3%A1rhagsdag
+ atal-2027.html\n\n────────────────\nÚTSK
+ ÝRING – Hvað þýðir þetta?\nAðalfundur er formlegur fundur hluthaf
+ a þar sem meðal annars er fjallað um ársreikning\, stjórnarkjör og r
+ áðstöfun hagnaðar. Fundardagur einn staðfestir ekki arðgreiðslu.
+URL:https://www.globenewswire.com/news-release/2026/12/29/3428119/0/is/nova
+ -kl%C3%BAbburinn-hf-fj%C3%A1rhagsdagatal-2027.html
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1922,6 +2641,24 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-pensions-2027-02@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270409T090000Z
+SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða – febrúar 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: febrúar 2027.\nHeimild:
+  https://cb.is/news-and-publications/events/event/pension-funds-2027-05-05
+ \n\n────────────────\nÚTSKÝRING – Hva
+ ð þýðir þetta?\nTölfræði lífeyrissjóða lýsir stöðu og þróu
+ n sjóðanna\, meðal annars eignum og fjárfestingum. Hún er ekki yfirli
+ t yfir réttindi einstakra sjóðfélaga.
+URL:https://cb.is/news-and-publications/events/event/pension-funds-2027-05-
+ 05
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gdm-bill-2027-04@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -1941,21 +2678,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bera-q4-2026-27@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Bera – Uppgjör (4. ársfj. 2026/27)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÍ
-  ársuppgjöri eru birtar fjárhagsupplýsingar um liðið reikningsár\, 
- eftir atvikum ásamt niðurstöðu fjórða ársfjórðungs. Þar má með
- al annars meta tekjur\, afkomu\, eignir\, skuldir og eigið fé. Arðgrei
- ðslutillaga kann að fylgja en er ekki sjálfkrafa samþykkt.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. Birting eftir lokun markaðar. AKKUR er einnig t
+ il hliðsjónar.\nHeimildir: https://www.globenewswire.com/news-release/20
+ 26/02/28/3246884/0/is/bera-hf-fj%C3%A1rhagsdagatal-2026.html\nhttps://www.
+ akkur.net/is/dagatal\n\n────────────────\n
+ ÚTSKÝRING – Hvað þýðir þetta?\nÍ ársuppgjöri eru birtar fjárh
+ agsupplýsingar um liðið reikningsár\, eftir atvikum ásamt niðurstö
+ ðu fjórða ársfjórðungs. Þar má meðal annars meta tekjur\, afkomu\
+ , eignir\, skuldir og eigið fé. Arðgreiðslutillaga kann að fylgja en 
+ er ekki sjálfkrafa samþykkt.
+URL:https://www.globenewswire.com/news-release/2026/02/28/3246884/0/is/bera
+ -hf-fj%C3%A1rhagsdagatal-2026.html
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1991,6 +2731,44 @@ DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
   aðgreint frá birtingu formlegs árs- eða árshlutareiknings\; nánari 
  fjárhagsupplýsingar geta komið fram síðar.
 URL:https://www.hagar.is/fjarfestar/yfirlit/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wellbeing-economy-forum-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270417
+SUMMARY:Wellbeing Economy Forum 2027
+DESCRIPTION:Alþjóðleg ráðstefna um velsældarhagkerfi 15.–16. apríl
+  í Hörpu. Skipuleggjandinn er Embætti landlæknis\; viðburðir fyrir r
+ áðstefnu 14. apríl. Þema ársins fjallar um tengsl fólks\, stefnumót
+ unar og umhverfis. Skráning opin\; þátttökugjald 14.900 kr. til 1. feb
+ rúar 2027\, 19.900 kr. frá 2. febrúar.\nHeimildir: https://www.wellbein
+ geconomyforum.com/\nhttps://www.wellbeingeconomyforum.com/registration\n\n
+ ────────────────\nÚTSKÝRING – Hvað þ
+ ýðir þetta?\nVelsældarhagkerfi leggur áherslu á velsæld fólks og s
+ jálfbærni samhliða efnahagslegum mælikvörðum.
+URL:https://www.wellbeingeconomyforum.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-fx-transactions-2027-03@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270415T090000Z
+SUMMARY:Seðlabankinn – Gjaldeyrisviðskipti – mars 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: mars 2027.\nHeimild: htt
+ ps://cb.is/news-and-publications/events/event/foreign-exchange-transaction
+ s-2027-12-15\n\n────────────────\nÚTSKÝR
+ ING – Hvað þýðir þetta?\nTölur um gjaldeyrisviðskipti varpa ljós
+ i á umsvif á gjaldeyrismarkaði og þróun viðskipta.
+URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
+ actions-2027-12-15
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2043,6 +2821,23 @@ DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
  Þær gefa vísbendingar um stöðu og þróun vinnumarkaðarins.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-vat-turnover-2027-01-02@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270421T090000Z
+SUMMARY:Hagstofan – Velta skv. VSK – janúar–febrúar 2027
+DESCRIPTION:Fyrirhuguð birting kl. 09:00 samkvæmt opinberri birtingaráæ
+ tlun Hagstofu Íslands. Dagsetning er ekki föst og getur breyst.\nHeimild
+ ir: https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/\nhttps://www.
+ hagstofa.is/utgafur/frettasafn/reglur-um-birtingar/\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nVe
+ lta samkvæmt virðisaukaskattsskýrslum gefur vísbendingar um umsvif fyr
+ irtækja eftir atvinnugreinum. Hún er ekki sama stærð og hagnaður.
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2128,6 +2923,40 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hag-company-registrations-bankruptcy-2027-q1@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270423T090000Z
+SUMMARY:Hagstofan – Nýskráningar og gjaldþrot fyrirtækja – 1. ársf
+ j. 2027
+DESCRIPTION:Fyrirhuguð birting kl. 09:00 samkvæmt opinberri birtingaráæ
+ tlun Hagstofu Íslands. Dagsetning er ekki föst og getur breyst.\nHeimild
+ ir: https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/\nhttps://www.
+ hagstofa.is/utgafur/frettasafn/reglur-um-birtingar/\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nN
+ ýskráningar fyrirtækja og gjaldþrot gefa vísbendingar um nýliðun og
+  fjárhagsvanda í atvinnulífinu.
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-ppi-2027-03@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270423T090000Z
+SUMMARY:Hagstofan – Vísitala framleiðsluverðs – mars 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala framleiðsluv
+ erðs mælir verðbreytingar á afurðum framleiðenda og gefur vísbendin
+ gar um verðþróun á framleiðslustigi.
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:iceland-innovation-week-2027@fjarmal.island-dagatal
 DTSTAMP:20261226T081824Z
 SEQUENCE:0
@@ -2147,41 +2976,58 @@ TRANSP:TRANSPARENT
 LOCATION:Reykjavík\, Ísland
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-monetary-statistics-2027-03@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270426T090000Z
+SUMMARY:Seðlabankinn – Peningamálatölfræði – mars 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: mars 2027.\nHeimild: htt
+ ps://cb.is/news-and-publications/events/event/monetary-statistics-2027-05-
+ 25\n\n────────────────\nÚTSKÝRING – Hv
+ að þýðir þetta?\nPeningamálatölfræði sýnir þróun peningamagns\
+ , innlána\, útlána og tengdra stærða í fjármálakerfinu.
+URL:https://cb.is/news-and-publications/events/event/monetary-statistics-20
+ 27-05-25
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:asar-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:Ásar – Uppgjör (1. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
- rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
- ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
- ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
- eymis eftir því sem birt er.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. AKKUR er einnig til hliðsjónar.\nHeimildir: ht
+ tps://www.asar.is/fjarfestar\nhttps://www.akkur.net/is/dagatal\n\n──
+ ──────────────\nÚTSKÝRING – Hvað þýðir
+  þetta?\nÁrshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstö
+ ðu félagsins á tilteknu tímabili. Það hjálpar til við að bera rek
+ stur saman við fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda 
+ og sjóðstreymis eftir því sem birt er.
+URL:https://www.asar.is/fjarfestar
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blue-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:Bláa Lónið – Uppgjör (1. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
- rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
- ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
- ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
- eymis eftir því sem birt er.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. AKKUR er einnig til hliðsjónar.\nHeimildir: ht
+ tps://www.blaalonidhf.is/en/investors/fjarhagsupplysingar\nhttps://www.akk
+ ur.net/is/dagatal\n\n────────────────\nÚT
+ SKÝRING – Hvað þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar
+  um afkomu og fjárhagsstöðu félagsins á tilteknu tímabili. Það hj
+ álpar til við að bera rekstur saman við fyrri tímabil og meta þróun
+  tekna\, hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
+URL:https://www.blaalonidhf.is/en/investors/fjarhagsupplysingar
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2260,22 +3106,58 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:kaldvik-annual-report-2026@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Kaldvík – Ársskýrsla 2026
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://view.news.eu.nasdaq.com/view?id=ba92f05558585850375a8
+ 5ebfbdd93ae5&lang=en&src=listed\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nÁrsskýrsla er yfirlit
+  yfir starfsemi\, rekstur og fjárhagsstöðu félags á liðnu reiknings
+ ári.
+URL:https://view.news.eu.nasdaq.com/view?id=ba92f05558585850375a85ebfbdd93a
+ e5&lang=en&src=listed
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:landsbankinn-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Landsbankinn – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://www.landsbankinn.is/bankinn/fjarfestatengsl\n\n──
+ ──────────────\nÚTSKÝRING – Hvað þýðir
+  þetta?\nÁrshlutauppgjör lýsir rekstri og fjárhagsstöðu félags á 
+ tilteknu tímabili og auðveldar samanburð við fyrri tímabil.
+URL:https://www.landsbankinn.is/bankinn/fjarfestatengsl
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:sjova-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:Sjóvá – Uppgjör (1. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. AKKUR er einnig til hliðsjónar.\nHeimildir: ht
+ tps://www.mfn.se/one/a/sjova-almennar-tryggingar/sjova-fjarhagsdagatal-202
+ 7-59225dae.iframe\nhttps://www.akkur.net/is/dagatal\n\n──────
  ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
  rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
  ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
  ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
  eymis eftir því sem birt er.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+URL:https://www.mfn.se/one/a/sjova-almennar-tryggingar/sjova-fjarhagsdagata
+ l-2027-59225dae.iframe
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2427,22 +3309,61 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jbtmarel-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:JBT Marel – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Áætluð dagsetning samkvæmt fjárhagsdagatali útgefanda\, e
+ kki endanlega staðfest. Fyrirhuguð skil til bandaríska verðbréfaeftir
+ litsins: 5. maí 2027 (10-Q).\nHeimild: https://ir.jbtmarel.com/financial-
+ information/expected-annual-financial-calendar\n\n────────
+ ────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁrshlut
+ auppgjör lýsir rekstri og fjárhagsstöðu félags á tilteknu tímabili
+  og auðveldar samanburð við fyrri tímabil.
+URL:https://ir.jbtmarel.com/financial-information/expected-annual-financial
+ -calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kvika-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Kvika banki – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t. Birting eftir lokun markaða.\nHeimild: https://mfn.se/one/a/kvika-bank
+ i/kvika-banki-hf-fjarhagsdagatal-2027-d3cc4951.iframe\n\n─────
+ ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
+ nÁrshlutauppgjör lýsir rekstri og fjárhagsstöðu félags á tilteknu 
+ tímabili og auðveldar samanburð við fyrri tímabil.
+URL:https://mfn.se/one/a/kvika-banki/kvika-banki-hf-fjarhagsdagatal-2027-d3
+ cc4951.iframe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:alvo-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:Alvotech – Uppgjör (1. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
- rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
- ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
- ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
- eymis eftir því sem birt er.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. Birting eftir lokun markaða í Bandaríkjunum. 
+ AKKUR er einnig til hliðsjónar.\nHeimildir: https://www.alvotech.com/is/
+ newsroom/fjarhagsdagatal-alvotech-fyrir-arid-2027\nhttps://www.akkur.net/i
+ s/dagatal\n\n────────────────\nÚTSKÝRING
+  – Hvað þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar um afko
+ mu og fjárhagsstöðu félagsins á tilteknu tímabili. Það hjálpar ti
+ l við að bera rekstur saman við fyrri tímabil og meta þróun tekna\, 
+ hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
+URL:https://www.alvotech.com/is/newsroom/fjarhagsdagatal-alvotech-fyrir-ari
+ d-2027
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2465,23 +3386,83 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nova-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Nova – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://www.globenewswire.com/news-release/2026/12/29/3428119
+ /0/is/nova-kl%C3%BAbburinn-hf-fj%C3%A1rhagsdagatal-2027.html\n\n───
+ ─────────────\nÚTSKÝRING – Hvað þýðir þ
+ etta?\nÁrshlutauppgjör lýsir rekstri og fjárhagsstöðu félags á til
+ teknu tímabili og auðveldar samanburð við fyrri tímabil.
+URL:https://www.globenewswire.com/news-release/2026/12/29/3428119/0/is/nova
+ -kl%C3%BAbburinn-hf-fj%C3%A1rhagsdagatal-2027.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ocs-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:Oculis – Uppgjör (1. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
- rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
- ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
- ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
- eymis eftir því sem birt er.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. AKKUR er einnig til hliðsjónar.\nHeimildir: ht
+ tps://investors.oculis.com/events/event-details/q1-2027-earnings-release\n
+ https://www.akkur.net/is/dagatal\n\n────────────
+ ────\nÚTSKÝRING – Hvað þýðir þetta?\nÁrshlutauppgjör ve
+ itir upplýsingar um afkomu og fjárhagsstöðu félagsins á tilteknu tí
+ mabili. Það hjálpar til við að bera rekstur saman við fyrri tímabil
+  og meta þróun tekna\, hagnaðar\, skulda og sjóðstreymis eftir því 
+ sem birt er.
+URL:https://investors.oculis.com/events/event-details/q1-2027-earnings-rele
+ ase
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-pensions-2027-03@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270505T090000Z
+SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða – mars 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: mars 2027.\nHeimild: htt
+ ps://cb.is/news-and-publications/events/event/pension-funds-2027-05-05\n\n
+ ────────────────\nÚTSKÝRING – Hvað þ
+ ýðir þetta?\nTölfræði lífeyrissjóða lýsir stöðu og þróun sj
+ óðanna\, meðal annars eignum og fjárfestingum. Hún er ekki yfirlit yf
+ ir réttindi einstakra sjóðfélaga.
+URL:https://cb.is/news-and-publications/events/event/pension-funds-2027-05-
+ 05
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alvo-q1-2027-investor@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Alvotech – Fjárfestakynning vegna uppgjörs 1. ársfjórðungs 2
+ 027
+DESCRIPTION:Fjárfestakynning í beinu streymi samkvæmt fjárhagsdagatali 
+ Alvotech. Upplýsingar um aðgang og upptöku verða birtar í fjárhagsda
+ gatali félagsins fyrir fundinn\; dagsetning getur breyst.\nHeimildir: htt
+ ps://www.alvotech.com/is/newsroom/fjarhagsdagatal-alvotech-fyrir-arid-2027
+ \nhttps://www.alvotech.com/earnings-calendar\n\n────────
+ ────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ fjár
+ festakynningu fara stjórnendur yfir niðurstöður og horfur og svara eft
+ ir atvikum spurningum.
+URL:https://www.alvotech.com/is/newsroom/fjarhagsdagatal-alvotech-fyrir-ari
+ d-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Netviðburður
 END:VEVENT
 BEGIN:VEVENT
 UID:nasdaq-closed-20270506@fjarmal.island-dagatal
@@ -2534,22 +3515,58 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-market-expectations-20270512@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270512T090000Z
+SUMMARY:Seðlabankinn – Könnun á væntingum markaðsaðila
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst.\nHeimild: https://cb.is/page/31404
+ 082-5d78-4d37-a785-9ea3752d2cb4\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nKönnun á væntingum m
+ arkaðsaðila mælir mat svarenda á meðal annars verðbólgu og vöxtum.
+  Svörin eru væntingar\, ekki niðurstöður eða ákvarðanir Seðlabank
+ ans.
+URL:https://cb.is/page/31404082-5d78-4d37-a785-9ea3752d2cb4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:amrq-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Amaroq – Uppgjör (1. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
- rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
- ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
- ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
- eymis eftir því sem birt er.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. AKKUR er einnig til hliðsjónar.\nHeimildir: ht
+ tps://www.amaroqminerals.com/investors/financial-calendar/\nhttps://www.ak
+ kur.net/is/dagatal\n\n────────────────\nÚ
+ TSKÝRING – Hvað þýðir þetta?\nÁrshlutauppgjör veitir upplýsinga
+ r um afkomu og fjárhagsstöðu félagsins á tilteknu tímabili. Það hj
+ álpar til við að bera rekstur saman við fyrri tímabil og meta þróun
+  tekna\, hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
+URL:https://www.amaroqminerals.com/investors/financial-calendar/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bera-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Bera – Aðalfundur 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://www.globenewswire.com/news-release/2026/02/28/3246884
+ /0/is/bera-hf-fj%C3%A1rhagsdagatal-2026.html\n\n────────
+ ────────\nÚTSKÝRING – Hvað þýðir þetta?\nAðalfun
+ dur er formlegur fundur hluthafa þar sem meðal annars er fjallað um ár
+ sreikning\, stjórnarkjör og ráðstöfun hagnaðar. Fundardagur einn sta
+ ðfestir ekki arðgreiðslu.
+URL:https://www.globenewswire.com/news-release/2026/02/28/3246884/0/is/bera
+ -hf-fj%C3%A1rhagsdagatal-2026.html
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2568,6 +3585,25 @@ DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  \, hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.heimar.is/fjarfestar/
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jbtmarel-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:JBT Marel – Aðalfundur 2027
+DESCRIPTION:Áætluð dagsetning samkvæmt fjárhagsdagatali útgefanda\, e
+ kki endanlega staðfest.\nHeimild: https://ir.jbtmarel.com/financial-infor
+ mation/expected-annual-financial-calendar\n\n─────────
+ ───────\nÚTSKÝRING – Hvað þýðir þetta?\nAðalfundur
+  er formlegur fundur hluthafa þar sem meðal annars er fjallað um ársre
+ ikning\, stjórnarkjör og ráðstöfun hagnaðar. Fundardagur einn staðf
+ estir ekki arðgreiðslu.
+URL:https://ir.jbtmarel.com/financial-information/expected-annual-financial
+ -calendar
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2624,21 +3660,38 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:icesea-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:Iceland Seafood – Uppgjör (1. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
- rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
- ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
- ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
- eymis eftir því sem birt er.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. AKKUR er einnig til hliðsjónar.\nHeimildir: ht
+ tps://icelandseafood.com/investors/\nhttps://www.akkur.net/is/dagatal\n\n
+ ────────────────\nÚTSKÝRING – Hvað þ
+ ýðir þetta?\nÁrshlutauppgjör veitir upplýsingar um afkomu og fjárha
+ gsstöðu félagsins á tilteknu tímabili. Það hjálpar til við að be
+ ra rekstur saman við fyrri tímabil og meta þróun tekna\, hagnaðar\, s
+ kulda og sjóðstreymis eftir því sem birt er.
+URL:https://icelandseafood.com/investors/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-fx-transactions-2027-04@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270518T090000Z
+SUMMARY:Seðlabankinn – Gjaldeyrisviðskipti – apríl 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: apríl 2027.\nHeimild: h
+ ttps://cb.is/news-and-publications/events/event/foreign-exchange-transacti
+ ons-2027-12-15\n\n────────────────\nÚTSK
+ ÝRING – Hvað þýðir þetta?\nTölur um gjaldeyrisviðskipti varpa lj
+ ósi á umsvif á gjaldeyrismarkaði og þróun viðskipta.
+URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
+ actions-2027-12-15
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2712,25 +3765,6 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:cbi-mpc-2027-3@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
-DTSTART:20270520T083000Z
-SUMMARY:Seðlabankinn – Stýrivaxtaákvörðun
-DESCRIPTION:Fyrirhuguð birting yfirlýsingar peningastefnunefndar. Dagsetn
- ing getur breyst.\nHeimild: https://cb.is/news-and-publications/events/eve
- nt/statement-of-the-monetary-policy-committee-2027-02-03\n\n────
- ────────────\nÚTSKÝRING – Hvað þýðir þett
- a?\nPeningastefnunefnd ákveður meginvexti Seðlabankans. Stýrivextir ha
- fa áhrif á fjármögnunarkostnað\, innláns- og útlánsvexti\, eftirsp
- urn og verðbólgu. Ákvörðunin getur falið í sér hækkun\, lækkun e
- ða óbreytta vexti.
-URL:https://cb.is/news-and-publications/events/event/statement-of-the-monet
- ary-policy-committee-2027-02-03
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:skattur-alagning-einstaklingar-2027@fjarmal.island-dagatal
 DTSTAMP:20261226T091318Z
 SEQUENCE:0
@@ -2746,6 +3780,25 @@ DESCRIPTION:Niðurstöður álagningar vegna tekjuársins 2026 verða aðge
  st.
 URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
  edill-og-forsendur/2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-mpc-2027-3@fjarmal.island-dagatal
+DTSTAMP:20261226T074030Z
+SEQUENCE:1
+DTSTART:20270520T083000Z
+SUMMARY:Seðlabankinn – Stýrivaxtaákvörðun
+DESCRIPTION:Fyrirhuguð birting yfirlýsingar peningastefnunefndar. Dagsetn
+ ing getur breyst.\nHeimild: https://cb.is/news-and-publications/events/eve
+ nt/statement-of-the-monetary-policy-committee-2027-02-03\n\n────
+ ────────────\nÚTSKÝRING – Hvað þýðir þett
+ a?\nPeningastefnunefnd ákveður meginvexti Seðlabankans. Stýrivextir ha
+ fa áhrif á fjármögnunarkostnað\, innláns- og útlánsvexti\, eftirsp
+ urn og verðbólgu. Ákvörðunin getur falið í sér hækkun\, lækkun e
+ ða óbreytta vexti.
+URL:https://cb.is/news-and-publications/events/event/statement-of-the-monet
+ ary-policy-committee-2027-02-03
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2780,6 +3833,22 @@ DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
  naðar mælir breytingar á kostnaði við byggingarframkvæmdir samkvæmt
   skilgreindum grunni. Hún er notuð til að fylgjast með kostnaðarþró
  un og getur nýst við verðleiðréttingu samninga.
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-ppi-2027-04@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270521T090000Z
+SUMMARY:Hagstofan – Vísitala framleiðsluverðs – apríl 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala framleiðsluv
+ erðs mælir verðbreytingar á afurðum framleiðenda og gefur vísbendin
+ gar um verðþróun á framleiðslustigi.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2820,6 +3889,40 @@ URL:https://www.energycluster.is/islenska/starfsemi/verkefni/igc-iceland-ge
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
+END:VEVENT
+BEGIN:VEVENT
+UID:islax-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Icelandic Salmon – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimildir: https://arnarlax.is/investors/\nhttps://newsweb.oslobors.no
+ /message/689044\n\n────────────────\nÚTSK
+ ÝRING – Hvað þýðir þetta?\nÁrshlutauppgjör lýsir rekstri og fj
+ árhagsstöðu félags á tilteknu tímabili og auðveldar samanburð við
+  fyrri tímabil.
+URL:https://arnarlax.is/investors/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-monetary-statistics-2027-04@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270525T090000Z
+SUMMARY:Seðlabankinn – Peningamálatölfræði – apríl 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: apríl 2027.\nHeimild: h
+ ttps://cb.is/news-and-publications/events/event/monetary-statistics-2027-0
+ 5-25\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nPeningamálatölfræði sýnir þróun peningamagn
+ s\, innlána\, útlána og tengdra stærða í fjármálakerfinu.
+URL:https://cb.is/news-and-publications/events/event/monetary-statistics-20
+ 27-05-25
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:haga-agm-2027@fjarmal.island-dagatal
@@ -2878,22 +3981,59 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:kaldvik-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Kaldvík – Rekstraruppfærsla 1. ársfj. 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://view.news.eu.nasdaq.com/view?id=ba92f05558585850375a8
+ 5ebfbdd93ae5&lang=en&src=listed\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nRekstraruppfærsla birt
+ ir valdar upplýsingar um framvindu rekstrar. Hún er ekki endilega fullb
+ úið fjárhagsuppgjör.
+URL:https://view.news.eu.nasdaq.com/view?id=ba92f05558585850375a85ebfbdd93a
+ e5&lang=en&src=listed
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:svn-q1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:Síldarvinnslan – Uppgjör (1. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
- rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
- ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
- ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
- eymis eftir því sem birt er.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. AKKUR er einnig til hliðsjónar.\nHeimildir: ht
+ tps://view.news.eu.nasdaq.com/view?id=b2e0f6e3d5211abb0d305547f2a1050d7&la
+ ng=is\nhttps://www.akkur.net/is/dagatal\n\n──────────
+ ──────\nÚTSKÝRING – Hvað þýðir þetta?\nÁrshlutauppgj
+ ör veitir upplýsingar um afkomu og fjárhagsstöðu félagsins á tiltek
+ nu tímabili. Það hjálpar til við að bera rekstur saman við fyrri t
+ ímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstreymis eftir
+  því sem birt er.
+URL:https://view.news.eu.nasdaq.com/view?id=b2e0f6e3d5211abb0d305547f2a1050
+ d7&lang=is
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-goods-services-2027-q1@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270527T090000Z
+SUMMARY:Hagstofan – Vöru- og þjónustuviðskipti – 1. ársfj. 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst. Bráðabirgðatölur.\nHeimild: https
+ ://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nV
+ öru- og þjónustuviðskipti lýsa út- og innflutningi á vörum og þj
+ ónustu\; samanburður þeirra gefur upplýsingar um viðskiptajöfnuð þ
+ essara liða.
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2926,6 +4066,46 @@ DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
  ánaða breyting vísitölunnar er algengur mælikvarði á verðbólgu\; 
  vísitalan hefur einnig áhrif á verðtryggðar fjárhæðir.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-assessed-value-2028-publication@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:HMS – Áætluð birting fasteignamats 2028
+DESCRIPTION:HMS tilgreinir í fasteignamatsskýrslu 2027 að fasteignamat n
+ æsta árs sé birt 31. maí ár hvert. Dagsetning 31. maí 2027 er því 
+ leidd af opinberri árlegri reglu og er óstaðfest fyrir birtingu fasteig
+ namats 2028 sérstaklega. Nákvæm dagsetning kynningar eða fundar verðu
+ r staðfest síðar\; hér er ekki boðaður fundur.\nHeimild: https://hms
+ .is/skyrslur/fasteignamatsskyrsla-2027\n\n──────────
+ ──────\nÚTSKÝRING – Hvað þýðir þetta?\nFasteignamat e
+ r opinbert mat á verðmæti fasteigna sem er m.a. notað við álagningu 
+ fasteignagjalda. Birting nýs mats og gildistaka þess eru aðskildir atbu
+ rðir.
+URL:https://hms.is/skyrslur/fasteignamatsskyrsla-2027
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skattur-framtal-logadilar-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T091318Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Skatturinn – Skilafrestur skattframtals lögaðila
+DESCRIPTION:Almennur skilafrestur vegna tekjuársins 2026 fyrir stærri lö
+ gaðila og minni lögaðila sem ekki eru á skilalista fagaðila. Sérregl
+ ur gilda um önnur reikningsár.\nHeimild: https://island.is/stjornartidin
+ di/nr/63807f97-f096-4518-9ed5-17b7aeae6336\n\n─────────
+ ───────\nÚTSKÝRING – Hvað þýðir þetta?\nSkattframta
+ l lögaðila er skýrsla um rekstur\, tekjur\, eignir og skuldir félagsin
+ s. Fresturinn er ekki almennur frestur einstaklinga.
+URL:https://island.is/stjornartidindi/nr/63807f97-f096-4518-9ed5-17b7aeae63
+ 36
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2965,25 +4145,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:skattur-framtal-logadilar-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T091318Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270531
-DTEND;VALUE=DATE:20270601
-SUMMARY:Skatturinn – Skilafrestur skattframtals lögaðila
-DESCRIPTION:Almennur skilafrestur vegna tekjuársins 2026 fyrir stærri lö
- gaðila og minni lögaðila sem ekki eru á skilalista fagaðila. Sérregl
- ur gilda um önnur reikningsár.\nHeimild: https://island.is/stjornartidin
- di/nr/63807f97-f096-4518-9ed5-17b7aeae6336\n\n─────────
- ───────\nÚTSKÝRING – Hvað þýðir þetta?\nSkattframta
- l lögaðila er skýrsla um rekstur\, tekjur\, eignir og skuldir félagsin
- s. Fresturinn er ekki almennur frestur einstaklinga.
-URL:https://island.is/stjornartidindi/nr/63807f97-f096-4518-9ed5-17b7aeae63
- 36
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:nordic-private-markets-2027@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -3001,6 +4162,26 @@ URL:https://www.carmocompanies.com/nordic-private-markets-meeting
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 LOCATION:Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:orlofsuppbot-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T094700Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Orlofsuppbót
+DESCRIPTION:Samkvæmt kjarasamningum VR er almenn orlofsuppbót 2027 64.000
+  kr. fyrir fullan rétt. Greiðist í maí eða eigi síðar en 1. júní 
+ samkvæmt samningi. Réttur og fjárhæð ráðast af gildandi kjarasamnin
+ gi\, starfstíma og starfshlutfalli\; verktakar eiga ekki sjálfkrafa rét
+ t.\nHeimildir: https://www.vr.is/kjaramal/laun/orlofsuppbot/\nhttps://www.
+ vr.is/media/ms2pxdpe/launataxtar-almenn-leidsogn-2027.pdf#page=1\n\n──
+ ──────────────\nÚTSKÝRING – Hvað þýðir
+  þetta?\nOrlofsuppbót er kjarasamningsbundin greiðsla til launafólks\,
+  önnur en venjuleg orlofslaun.
+URL:https://www.vr.is/kjaramal/laun/orlofsuppbot/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:skattur-inneign-einstaklingar-2027@fjarmal.island-dagatal
@@ -3030,22 +4211,39 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:orlofsuppbot-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T094700Z
+UID:kaldvik-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
 SEQUENCE:0
-DTSTART;VALUE=DATE:20270601
-DTEND;VALUE=DATE:20270602
-SUMMARY:Orlofsuppbót
-DESCRIPTION:Samkvæmt kjarasamningum VR er almenn orlofsuppbót 2027 64.000
-  kr. fyrir fullan rétt. Greiðist í maí eða eigi síðar en 1. júní 
- samkvæmt samningi. Réttur og fjárhæð ráðast af gildandi kjarasamnin
- gi\, starfstíma og starfshlutfalli\; verktakar eiga ekki sjálfkrafa rét
- t.\nHeimildir: https://www.vr.is/kjaramal/laun/orlofsuppbot/\nhttps://www.
- vr.is/media/ms2pxdpe/launataxtar-almenn-leidsogn-2027.pdf#page=1\n\n──
- ──────────────\nÚTSKÝRING – Hvað þýðir
-  þetta?\nOrlofsuppbót er kjarasamningsbundin greiðsla til launafólks\,
-  önnur en venjuleg orlofslaun.
-URL:https://www.vr.is/kjaramal/laun/orlofsuppbot/
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:Kaldvík – Aðalfundur 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://view.news.eu.nasdaq.com/view?id=ba92f05558585850375a8
+ 5ebfbdd93ae5&lang=en&src=listed\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nAðalfundur er formlegu
+ r fundur hluthafa þar sem meðal annars er fjallað um ársreikning\, stj
+ órnarkjör og ráðstöfun hagnaðar. Fundardagur einn staðfestir ekki a
+ rðgreiðslu.
+URL:https://view.news.eu.nasdaq.com/view?id=ba92f05558585850375a85ebfbdd93a
+ e5&lang=en&src=listed
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-bop-2027-q1@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270603T090000Z
+SUMMARY:Seðlabankinn – Greiðslujöfnuður – 1. ársfj. 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: 1. ársfjórðungur 2027
+ .\nHeimild: https://cb.is/news-and-publications/events/event/balance-of-pa
+ yments-2027-09-02\n\n────────────────\nÚT
+ SKÝRING – Hvað þýðir þetta?\nGreiðslujöfnuður lýsir efnahagsle
+ gum viðskiptum Íslands við útlönd\, meðal annars vöru- og þjónust
+ uviðskiptum\, tekjum og fjármagnsflæði.
+URL:https://cb.is/news-and-publications/events/event/balance-of-payments-20
+ 27-09-02
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3088,6 +4286,24 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-pensions-2027-04@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270604T090000Z
+SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða – apríl 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: apríl 2027.\nHeimild: h
+ ttps://cb.is/news-and-publications/events/event/pension-funds-2027-05-05\n
+ \n────────────────\nÚTSKÝRING – Hvað 
+ þýðir þetta?\nTölfræði lífeyrissjóða lýsir stöðu og þróun s
+ jóðanna\, meðal annars eignum og fjárfestingum. Hún er ekki yfirlit y
+ fir réttindi einstakra sjóðfélaga.
+URL:https://cb.is/news-and-publications/events/event/pension-funds-2027-05-
+ 05
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hag-trade-2027-11@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -3103,6 +4319,26 @@ DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alvo-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Alvotech – Aðalfundur 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t. Fundarland: Lúxemborg.\nHeimild: https://www.alvotech.com/is/newsroom/
+ fjarhagsdagatal-alvotech-fyrir-arid-2027\n\n──────────
+ ──────\nÚTSKÝRING – Hvað þýðir þetta?\nAðalfundur er
+  formlegur fundur hluthafa þar sem meðal annars er fjallað um ársreikn
+ ing\, stjórnarkjör og ráðstöfun hagnaðar. Fundardagur einn staðfest
+ ir ekki arðgreiðslu.
+URL:https://www.alvotech.com/is/newsroom/fjarhagsdagatal-alvotech-fyrir-ari
+ d-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Lúxemborg
 END:VEVENT
 BEGIN:VEVENT
 UID:cbi-fsc-2027-2@fjarmal.island-dagatal
@@ -3142,6 +4378,23 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-fx-transactions-2027-05@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270615T090000Z
+SUMMARY:Seðlabankinn – Gjaldeyrisviðskipti – maí 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: maí 2027.\nHeimild: htt
+ ps://cb.is/news-and-publications/events/event/foreign-exchange-transaction
+ s-2027-12-15\n\n────────────────\nÚTSKÝR
+ ING – Hvað þýðir þetta?\nTölur um gjaldeyrisviðskipti varpa ljós
+ i á umsvif á gjaldeyrismarkaði og þróun viðskipta.
+URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
+ actions-2027-12-15
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hag-government-2027-q1@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -3172,6 +4425,23 @@ DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
   en segir ekki til um nákvæmt verð einstakrar eignar.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amrq-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Amaroq – Aðalfundur 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://www.amaroqminerals.com/investors/financial-calendar/\
+ n\n────────────────\nÚTSKÝRING – Hvað
+  þýðir þetta?\nAðalfundur er formlegur fundur hluthafa þar sem meða
+ l annars er fjallað um ársreikning\, stjórnarkjör og ráðstöfun hagn
+ aðar. Fundardagur einn staðfestir ekki arðgreiðslu.
+URL:https://www.amaroqminerals.com/investors/financial-calendar/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3260,6 +4530,23 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:islax-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Icelandic Salmon – Aðalfundur 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimildir: https://arnarlax.is/investors/\nhttps://newsweb.oslobors.no
+ /message/689044\n\n────────────────\nÚTSK
+ ÝRING – Hvað þýðir þetta?\nAðalfundur er formlegur fundur hluthaf
+ a þar sem meðal annars er fjallað um ársreikning\, stjórnarkjör og r
+ áðstöfun hagnaðar. Fundardagur einn staðfestir ekki arðgreiðslu.
+URL:https://arnarlax.is/investors/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hag-wages-2027-05@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -3276,6 +4563,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-monetary-statistics-2027-05@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270624T090000Z
+SUMMARY:Seðlabankinn – Peningamálatölfræði – maí 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: maí 2027.\nHeimild: htt
+ ps://cb.is/news-and-publications/events/event/monetary-statistics-2027-05-
+ 25\n\n────────────────\nÚTSKÝRING – Hv
+ að þýðir þetta?\nPeningamálatölfræði sýnir þróun peningamagns\
+ , innlána\, útlána og tengdra stærða í fjármálakerfinu.
+URL:https://cb.is/news-and-publications/events/event/monetary-statistics-20
+ 27-05-25
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hag-build-2027-06@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -3288,6 +4592,56 @@ DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
  naðar mælir breytingar á kostnaði við byggingarframkvæmdir samkvæmt
   skilgreindum grunni. Hún er notuð til að fylgjast með kostnaðarþró
  un og getur nýst við verðleiðréttingu samninga.
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-ppi-2027-05@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270624T090000Z
+SUMMARY:Hagstofan – Vísitala framleiðsluverðs – maí 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala framleiðsluv
+ erðs mælir verðbreytingar á afurðum framleiðenda og gefur vísbendin
+ gar um verðþróun á framleiðslustigi.
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-vat-turnover-2027-03-04@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270624T090000Z
+SUMMARY:Hagstofan – Velta skv. VSK – mars–apríl 2027
+DESCRIPTION:Fyrirhuguð birting kl. 09:00 samkvæmt opinberri birtingaráæ
+ tlun Hagstofu Íslands. Dagsetning er ekki föst og getur breyst.\nHeimild
+ ir: https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/\nhttps://www.
+ hagstofa.is/utgafur/frettasafn/reglur-um-birtingar/\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nVe
+ lta samkvæmt virðisaukaskattsskýrslum gefur vísbendingar um umsvif fyr
+ irtækja eftir atvinnugreinum. Hún er ekki sama stærð og hagnaður.
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-household-income-2027-q1@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270628T090000Z
+SUMMARY:Hagstofan – Tekjuskiptingaruppgjör heimilageirans – 1. ársfj.
+  2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst. Áætlun.\nHeimild: https://hagstofa.
+ is/utgafur/frettasafn/birtingaraaetlun/\n\n──────────
+ ──────\nÚTSKÝRING – Hvað þýðir þetta?\nTekjuskiptinga
+ ruppgjör heimilageirans lýsir tekjum\, tilfærslum og ráðstöfunartekj
+ um heimila í þjóðhagsreikningum.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -3361,6 +4715,24 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-pensions-2027-05@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270706T090000Z
+SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða – maí 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: maí 2027.\nHeimild: htt
+ ps://cb.is/news-and-publications/events/event/pension-funds-2027-05-05\n\n
+ ────────────────\nÚTSKÝRING – Hvað þ
+ ýðir þetta?\nTölfræði lífeyrissjóða lýsir stöðu og þróun sj
+ óðanna\, meðal annars eignum og fjárfestingum. Hún er ekki yfirlit yf
+ ir réttindi einstakra sjóðfélaga.
+URL:https://cb.is/news-and-publications/events/event/pension-funds-2027-05-
+ 05
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hag-trade-2027-13@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -3380,21 +4752,40 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sjova-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
 SUMMARY:Sjóvá – Uppgjör (2. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. AKKUR er einnig til hliðsjónar.\nHeimildir: ht
+ tps://www.mfn.se/one/a/sjova-almennar-tryggingar/sjova-fjarhagsdagatal-202
+ 7-59225dae.iframe\nhttps://www.akkur.net/is/dagatal\n\n──────
  ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
  rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
  ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
  ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
  eymis eftir því sem birt er.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+URL:https://www.mfn.se/one/a/sjova-almennar-tryggingar/sjova-fjarhagsdagata
+ l-2027-59225dae.iframe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-fx-transactions-2027-06@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270715T090000Z
+SUMMARY:Seðlabankinn – Gjaldeyrisviðskipti – júní 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: júní 2027.\nHeimild: h
+ ttps://cb.is/news-and-publications/events/event/foreign-exchange-transacti
+ ons-2027-12-15\n\n────────────────\nÚTSK
+ ÝRING – Hvað þýðir þetta?\nTölur um gjaldeyrisviðskipti varpa lj
+ ósi á umsvif á gjaldeyrismarkaði og þróun viðskipta.
+URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
+ actions-2027-12-15
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3538,6 +4929,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hag-ppi-2027-06@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270722T090000Z
+SUMMARY:Hagstofan – Vísitala framleiðsluverðs – júní 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala framleiðsluv
+ erðs mælir verðbreytingar á afurðum framleiðenda og gefur vísbendin
+ gar um verðþróun á framleiðslustigi.
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hag-wages-2027-06@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -3551,6 +4958,41 @@ DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
   verðbólgu gefur vísbendingu um þróun kaupmáttar.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-monetary-statistics-2027-06@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270723T090000Z
+SUMMARY:Seðlabankinn – Peningamálatölfræði – júní 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: júní 2027.\nHeimild: h
+ ttps://cb.is/news-and-publications/events/event/monetary-statistics-2027-0
+ 5-25\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nPeningamálatölfræði sýnir þróun peningamagn
+ s\, innlána\, útlána og tengdra stærða í fjármálakerfinu.
+URL:https://cb.is/news-and-publications/events/event/monetary-statistics-20
+ 27-05-25
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-company-registrations-bankruptcy-2027-q2@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270723T090000Z
+SUMMARY:Hagstofan – Nýskráningar og gjaldþrot fyrirtækja – 2. ársf
+ j. 2027
+DESCRIPTION:Fyrirhuguð birting kl. 09:00 samkvæmt opinberri birtingaráæ
+ tlun Hagstofu Íslands. Dagsetning er ekki föst og getur breyst.\nHeimild
+ ir: https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/\nhttps://www.
+ hagstofa.is/utgafur/frettasafn/reglur-um-birtingar/\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nN
+ ýskráningar fyrirtækja og gjaldþrot gefa vísbendingar um nýliðun og
+  fjárhagsvanda í atvinnulífinu.
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3595,21 +5037,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blue-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270729
 SUMMARY:Bláa Lónið – Uppgjör (2. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
- rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
- ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
- ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
- eymis eftir því sem birt er.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. AKKUR er einnig til hliðsjónar.\nHeimildir: ht
+ tps://www.blaalonidhf.is/en/investors/fjarhagsupplysingar\nhttps://www.akk
+ ur.net/is/dagatal\n\n────────────────\nÚT
+ SKÝRING – Hvað þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar
+  um afkomu og fjárhagsstöðu félagsins á tilteknu tímabili. Það hj
+ álpar til við að bera rekstur saman við fyrri tímabil og meta þróun
+  tekna\, hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
+URL:https://www.blaalonidhf.is/en/investors/fjarhagsupplysingar
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3684,6 +5126,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:landsbankinn-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Landsbankinn – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://www.landsbankinn.is/bankinn/fjarfestatengsl\n\n──
+ ──────────────\nÚTSKÝRING – Hvað þýðir
+  þetta?\nÁrshlutauppgjör lýsir rekstri og fjárhagsstöðu félags á 
+ tilteknu tímabili og auðveldar samanburð við fyrri tímabil.
+URL:https://www.landsbankinn.is/bankinn/fjarfestatengsl
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:nasdaq-closed-20270802@fjarmal.island-dagatal
 DTSTAMP:20261226T050915Z
 SEQUENCE:0
@@ -3698,22 +5156,43 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jbtmarel-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:JBT Marel – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Áætluð dagsetning samkvæmt fjárhagsdagatali útgefanda\, e
+ kki endanlega staðfest. Fyrirhuguð skil til bandaríska verðbréfaeftir
+ litsins: 4. ágúst 2027 (10-Q).\nHeimild: https://ir.jbtmarel.com/financi
+ al-information/expected-annual-financial-calendar\n\n───────
+ ─────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁrsh
+ lutauppgjör lýsir rekstri og fjárhagsstöðu félags á tilteknu tímab
+ ili og auðveldar samanburð við fyrri tímabil.
+URL:https://ir.jbtmarel.com/financial-information/expected-annual-financial
+ -calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ocs-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270804
 DTEND;VALUE=DATE:20270805
 SUMMARY:Oculis – Uppgjör (2. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
- rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
- ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
- ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
- eymis eftir því sem birt er.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. AKKUR er einnig til hliðsjónar.\nHeimildir: ht
+ tps://investors.oculis.com/events/event-details/q2-2027-earnings-release\n
+ https://www.akkur.net/is/dagatal\n\n────────────
+ ────\nÚTSKÝRING – Hvað þýðir þetta?\nÁrshlutauppgjör ve
+ itir upplýsingar um afkomu og fjárhagsstöðu félagsins á tilteknu tí
+ mabili. Það hjálpar til við að bera rekstur saman við fyrri tímabil
+  og meta þróun tekna\, hagnaðar\, skulda og sjóðstreymis eftir því 
+ sem birt er.
+URL:https://investors.oculis.com/events/event-details/q2-2027-earnings-rele
+ ase
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3735,6 +5214,24 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-pensions-2027-06@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270806T090000Z
+SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða – júní 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: júní 2027.\nHeimild: h
+ ttps://cb.is/news-and-publications/events/event/pension-funds-2027-05-05\n
+ \n────────────────\nÚTSKÝRING – Hvað 
+ þýðir þetta?\nTölfræði lífeyrissjóða lýsir stöðu og þróun s
+ jóðanna\, meðal annars eignum og fjárfestingum. Hún er ekki yfirlit y
+ fir réttindi einstakra sjóðfélaga.
+URL:https://cb.is/news-and-publications/events/event/pension-funds-2027-05-
+ 05
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hag-trade-2027-jun-jul@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -3753,22 +5250,40 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:kvika-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:Kvika banki – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t. Birting eftir lokun markaða.\nHeimild: https://mfn.se/one/a/kvika-bank
+ i/kvika-banki-hf-fjarhagsdagatal-2027-d3cc4951.iframe\n\n─────
+ ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
+ nÁrshlutauppgjör lýsir rekstri og fjárhagsstöðu félags á tilteknu 
+ tímabili og auðveldar samanburð við fyrri tímabil.
+URL:https://mfn.se/one/a/kvika-banki/kvika-banki-hf-fjarhagsdagatal-2027-d3
+ cc4951.iframe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:amrq-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270812
 DTEND;VALUE=DATE:20270813
 SUMMARY:Amaroq – Uppgjör (2. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
- rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
- ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
- ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
- eymis eftir því sem birt er.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. AKKUR er einnig til hliðsjónar.\nHeimildir: ht
+ tps://www.amaroqminerals.com/investors/financial-calendar/\nhttps://www.ak
+ kur.net/is/dagatal\n\n────────────────\nÚ
+ TSKÝRING – Hvað þýðir þetta?\nÁrshlutauppgjör veitir upplýsinga
+ r um afkomu og fjárhagsstöðu félagsins á tilteknu tímabili. Það hj
+ álpar til við að bera rekstur saman við fyrri tímabil og meta þróun
+  tekna\, hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
+URL:https://www.amaroqminerals.com/investors/financial-calendar/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3787,6 +5302,23 @@ DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
   fyrir skatta og kostnað.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-fx-transactions-2027-07@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270816T090000Z
+SUMMARY:Seðlabankinn – Gjaldeyrisviðskipti – júlí 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: júlí 2027.\nHeimild: h
+ ttps://cb.is/news-and-publications/events/event/foreign-exchange-transacti
+ ons-2027-12-15\n\n────────────────\nÚTSK
+ ÝRING – Hvað þýðir þetta?\nTölur um gjaldeyrisviðskipti varpa lj
+ ósi á umsvif á gjaldeyrismarkaði og þróun viðskipta.
+URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
+ actions-2027-12-15
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3826,40 +5358,42 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:alvo-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270818
 DTEND;VALUE=DATE:20270819
 SUMMARY:Alvotech – Uppgjör (2. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
- rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
- ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
- ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
- eymis eftir því sem birt er.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. Birting eftir lokun markaða í Bandaríkjunum. 
+ AKKUR er einnig til hliðsjónar.\nHeimildir: https://www.alvotech.com/is/
+ newsroom/fjarhagsdagatal-alvotech-fyrir-arid-2027\nhttps://www.akkur.net/i
+ s/dagatal\n\n────────────────\nÚTSKÝRING
+  – Hvað þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar um afko
+ mu og fjárhagsstöðu félagsins á tilteknu tímabili. Það hjálpar ti
+ l við að bera rekstur saman við fyrri tímabil og meta þróun tekna\, 
+ hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
+URL:https://www.alvotech.com/is/newsroom/fjarhagsdagatal-alvotech-fyrir-ari
+ d-2027
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:asar-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270818
 DTEND;VALUE=DATE:20270819
 SUMMARY:Ásar – Uppgjör (2. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
- rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
- ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
- ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
- eymis eftir því sem birt er.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. AKKUR er einnig til hliðsjónar.\nHeimildir: ht
+ tps://www.asar.is/fjarfestar\nhttps://www.akkur.net/is/dagatal\n\n──
+ ──────────────\nÚTSKÝRING – Hvað þýðir
+  þetta?\nÁrshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstö
+ ðu félagsins á tilteknu tímabili. Það hjálpar til við að bera rek
+ stur saman við fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda 
+ og sjóðstreymis eftir því sem birt er.
+URL:https://www.asar.is/fjarfestar
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3900,6 +5434,27 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:alvo-q2-2027-investor@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:Alvotech – Fjárfestakynning vegna uppgjörs 1. árshelmings 2027
+DESCRIPTION:Fjárfestakynning í beinu streymi samkvæmt fjárhagsdagatali 
+ Alvotech. Upplýsingar um aðgang og upptöku verða birtar í fjárhagsda
+ gatali félagsins fyrir fundinn\; dagsetning getur breyst.\nHeimildir: htt
+ ps://www.alvotech.com/is/newsroom/fjarhagsdagatal-alvotech-fyrir-arid-2027
+ \nhttps://www.alvotech.com/earnings-calendar\n\n────────
+ ────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ fjár
+ festakynningu fara stjórnendur yfir niðurstöður og horfur og svara eft
+ ir atvikum spurningum.
+URL:https://www.alvotech.com/is/newsroom/fjarhagsdagatal-alvotech-fyrir-ari
+ d-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Netviðburður
+END:VEVENT
+BEGIN:VEVENT
 UID:heimar-q2-2027@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:2
@@ -3933,6 +5488,24 @@ DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
  g eftirspurn\, eftir því hvaða gögn liggja fyrir hverju sinni.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nova-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:Nova – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://www.globenewswire.com/news-release/2026/12/29/3428119
+ /0/is/nova-kl%C3%BAbburinn-hf-fj%C3%A1rhagsdagatal-2027.html\n\n───
+ ─────────────\nÚTSKÝRING – Hvað þýðir þ
+ etta?\nÁrshlutauppgjör lýsir rekstri og fjárhagsstöðu félags á til
+ teknu tímabili og auðveldar samanburð við fyrri tímabil.
+URL:https://www.globenewswire.com/news-release/2026/12/29/3428119/0/is/nova
+ -kl%C3%BAbburinn-hf-fj%C3%A1rhagsdagatal-2027.html
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3986,6 +5559,22 @@ DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
  naðar mælir breytingar á kostnaði við byggingarframkvæmdir samkvæmt
   skilgreindum grunni. Hún er notuð til að fylgjast með kostnaðarþró
  un og getur nýst við verðleiðréttingu samninga.
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-ppi-2027-07@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270823T090000Z
+SUMMARY:Hagstofan – Vísitala framleiðsluverðs – júlí 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala framleiðsluv
+ erðs mælir verðbreytingar á afurðum framleiðenda og gefur vísbendin
+ gar um verðþróun á framleiðslustigi.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4046,6 +5635,23 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:islax-h1-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Icelandic Salmon – Uppgjör (1. árshelmingur 2027)
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimildir: https://arnarlax.is/investors/\nhttps://newsweb.oslobors.no
+ /message/689044\n\n────────────────\nÚTSK
+ ÝRING – Hvað þýðir þetta?\nÁrshlutauppgjör lýsir rekstri og fj
+ árhagsstöðu félags á tilteknu tímabili og auðveldar samanburð við
+  fyrri tímabil.
+URL:https://arnarlax.is/investors/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:syn-q2-2027@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:2
@@ -4066,6 +5672,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-monetary-statistics-2027-07@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270825T090000Z
+SUMMARY:Seðlabankinn – Peningamálatölfræði – júlí 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: júlí 2027.\nHeimild: h
+ ttps://cb.is/news-and-publications/events/event/monetary-statistics-2027-0
+ 5-25\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nPeningamálatölfræði sýnir þróun peningamagn
+ s\, innlána\, útlána og tengdra stærða í fjármálakerfinu.
+URL:https://cb.is/news-and-publications/events/event/monetary-statistics-20
+ 27-05-25
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hag-labor-2027-07@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -4079,6 +5702,23 @@ DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
  Þær gefa vísbendingar um stöðu og þróun vinnumarkaðarins.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-vat-turnover-2027-05-06@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270825T090000Z
+SUMMARY:Hagstofan – Velta skv. VSK – maí–júní 2027
+DESCRIPTION:Fyrirhuguð birting kl. 09:00 samkvæmt opinberri birtingaráæ
+ tlun Hagstofu Íslands. Dagsetning er ekki föst og getur breyst.\nHeimild
+ ir: https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/\nhttps://www.
+ hagstofa.is/utgafur/frettasafn/reglur-um-birtingar/\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nVe
+ lta samkvæmt virðisaukaskattsskýrslum gefur vísbendingar um umsvif fyr
+ irtækja eftir atvinnugreinum. Hún er ekki sama stærð og hagnaður.
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4101,40 +5741,77 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:icesea-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270827
 SUMMARY:Iceland Seafood – Uppgjör (2. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
- rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
- ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
- ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
- eymis eftir því sem birt er.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. AKKUR er einnig til hliðsjónar.\nHeimildir: ht
+ tps://icelandseafood.com/investors/\nhttps://www.akkur.net/is/dagatal\n\n
+ ────────────────\nÚTSKÝRING – Hvað þ
+ ýðir þetta?\nÁrshlutauppgjör veitir upplýsingar um afkomu og fjárha
+ gsstöðu félagsins á tilteknu tímabili. Það hjálpar til við að be
+ ra rekstur saman við fyrri tímabil og meta þróun tekna\, hagnaðar\, s
+ kulda og sjóðstreymis eftir því sem birt er.
+URL:https://icelandseafood.com/investors/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kaldvik-h1-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Kaldvík – Uppgjör (1. árshelmingur 2027)
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://view.news.eu.nasdaq.com/view?id=ba92f05558585850375a8
+ 5ebfbdd93ae5&lang=en&src=listed\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nÁrshlutauppgjör lýsi
+ r rekstri og fjárhagsstöðu félags á tilteknu tímabili og auðveldar 
+ samanburð við fyrri tímabil.
+URL:https://view.news.eu.nasdaq.com/view?id=ba92f05558585850375a85ebfbdd93a
+ e5&lang=en&src=listed
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:svn-q2-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270827
 SUMMARY:Síldarvinnslan – Uppgjör (2. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
- rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
- ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
- ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
- eymis eftir því sem birt er.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. AKKUR er einnig til hliðsjónar.\nHeimildir: ht
+ tps://view.news.eu.nasdaq.com/view?id=b2e0f6e3d5211abb0d305547f2a1050d7&la
+ ng=is\nhttps://www.akkur.net/is/dagatal\n\n──────────
+ ──────\nÚTSKÝRING – Hvað þýðir þetta?\nÁrshlutauppgj
+ ör veitir upplýsingar um afkomu og fjárhagsstöðu félagsins á tiltek
+ nu tímabili. Það hjálpar til við að bera rekstur saman við fyrri t
+ ímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstreymis eftir
+  því sem birt er.
+URL:https://view.news.eu.nasdaq.com/view?id=b2e0f6e3d5211abb0d305547f2a1050
+ d7&lang=is
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-goods-services-2027-q2@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270827T090000Z
+SUMMARY:Hagstofan – Vöru- og þjónustuviðskipti – 2. ársfj. 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst. Bráðabirgðatölur.\nHeimild: https
+ ://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nV
+ öru- og þjónustuviðskipti lýsa út- og innflutningi á vörum og þj
+ ónustu\; samanburður þeirra gefur upplýsingar um viðskiptajöfnuð þ
+ essara liða.
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4155,6 +5832,28 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:arsreikningar-skilafrestur-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T094700Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Skatturinn – Lokafrestur til skila ársreikninga
+DESCRIPTION:Miðað við almenna opinbera reglu: lokafrestur er 31. ágúst
+  2027 fyrir skilaskyld félög með reikningsár sem lauk 31. desember 202
+ 6. Skila þarf innan mánaðar frá samþykkt á aðalfundi\; sérreglur g
+ ilda m.a. um IFRS-félög\, örfélög sem nota Hnappinn og önnur reiknin
+ gsár. Dagsetning er leidd af almennri reglu og bíður árlegrar staðfes
+ tingar.\nHeimildir: https://www.skatturinn.is/fyrirtaekjaskra/arsreikninga
+ skra/skil-a-arsreikningum/\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nÁrsreikningur lýsir fjá
+ rhagsstöðu og afkomu fyrirtækis og er skilað til opinberrar birtingar 
+ í ársreikningaskrá. Þetta er ekki sami frestur og skil skattframtals.
+URL:https://www.skatturinn.is/fyrirtaekjaskra/arsreikningaskra/skil-a-arsre
+ ikningum/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hamp-q2-2027@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:2
@@ -4171,6 +5870,28 @@ DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  un tekna\, hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.globenewswire.com/news-release/2026/12/21/3425533/0/is/hamp
  i%C3%B0jan-hf-fj%C3%A1rhagsdagatal-2027.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skattur-kaerufrestur-einstaklingar-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Skatturinn – Kærufrestur vegna skattálagningar einstaklinga
+DESCRIPTION:Skatturinn tilgreinir 31. ágúst 2027 sem lokadag kærufrests 
+ vegna álagningar opinberra gjalda einstaklinga árið 2027 á tekjur árs
+ ins 2026\, þ.m.t. tryggingagjalds þar sem við á. Kæru má skila rafr
+ ænt á þjónustuvef Skattsins (skattur.is). Þetta er frestur einstaklin
+ ga\, ekki lögaðila.\nHeimild: https://www.skatturinn.is/einstaklingar/fr
+ amtal-og-alagning/alagningarsedill-og-forsendur/2027/\n\n─────
+ ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
+ nKærufrestur vegna skattálagningar er sá tími sem einstaklingur hefur 
+ til að óska formlega eftir endurskoðun á álagningu. Hann er hvorki fr
+ amtalsskilafrestur né gjalddagi skatts.
+URL:https://www.skatturinn.is/einstaklingar/framtal-og-alagning/alagningars
+ edill-og-forsendur/2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4210,25 +5931,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:arsreikningar-skilafrestur-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T094700Z
+UID:cbi-bop-2027-q2@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
 SEQUENCE:0
-DTSTART;VALUE=DATE:20270831
-DTEND;VALUE=DATE:20270901
-SUMMARY:Skatturinn – Lokafrestur til skila ársreikninga
-DESCRIPTION:Miðað við almenna opinbera reglu: lokafrestur er 31. ágúst
-  2027 fyrir skilaskyld félög með reikningsár sem lauk 31. desember 202
- 6. Skila þarf innan mánaðar frá samþykkt á aðalfundi\; sérreglur g
- ilda m.a. um IFRS-félög\, örfélög sem nota Hnappinn og önnur reiknin
- gsár. Dagsetning er leidd af almennri reglu og bíður árlegrar staðfes
- tingar.\nHeimildir: https://www.skatturinn.is/fyrirtaekjaskra/arsreikninga
- skra/skil-a-arsreikningum/\n\n──────────────
- ──\nÚTSKÝRING – Hvað þýðir þetta?\nÁrsreikningur lýsir fjá
- rhagsstöðu og afkomu fyrirtækis og er skilað til opinberrar birtingar 
- í ársreikningaskrá. Þetta er ekki sami frestur og skil skattframtals.
-URL:https://www.skatturinn.is/fyrirtaekjaskra/arsreikningaskra/skil-a-arsre
- ikningum/
-STATUS:TENTATIVE
+DTSTART:20270902T090000Z
+SUMMARY:Seðlabankinn – Greiðslujöfnuður – 2. ársfj. 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: 2. ársfjórðungur 2027
+ .\nHeimild: https://cb.is/news-and-publications/events/event/balance-of-pa
+ yments-2027-09-02\n\n────────────────\nÚT
+ SKÝRING – Hvað þýðir þetta?\nGreiðslujöfnuður lýsir efnahagsle
+ gum viðskiptum Íslands við útlönd\, meðal annars vöru- og þjónust
+ uviðskiptum\, tekjum og fjármagnsflæði.
+URL:https://cb.is/news-and-publications/events/event/balance-of-payments-20
+ 27-09-02
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4247,6 +5964,24 @@ DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-pensions-2027-07@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270903T090000Z
+SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða – júlí 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: júlí 2027.\nHeimild: h
+ ttps://cb.is/news-and-publications/events/event/pension-funds-2027-05-05\n
+ \n────────────────\nÚTSKÝRING – Hvað 
+ þýðir þetta?\nTölfræði lífeyrissjóða lýsir stöðu og þróun s
+ jóðanna\, meðal annars eignum og fjárfestingum. Hún er ekki yfirlit y
+ fir réttindi einstakra sjóðfélaga.
+URL:https://cb.is/news-and-publications/events/event/pension-funds-2027-05-
+ 05
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4283,6 +6018,23 @@ DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
   fyrir skatta og kostnað.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-fx-transactions-2027-08@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270915T090000Z
+SUMMARY:Seðlabankinn – Gjaldeyrisviðskipti – ágúst 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: ágúst 2027.\nHeimild: 
+ https://cb.is/news-and-publications/events/event/foreign-exchange-transact
+ ions-2027-12-15\n\n────────────────\nÚTSK
+ ÝRING – Hvað þýðir þetta?\nTölur um gjaldeyrisviðskipti varpa lj
+ ósi á umsvif á gjaldeyrismarkaði og þróun viðskipta.
+URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
+ actions-2027-12-15
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4466,6 +6218,23 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-monetary-statistics-2027-08@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270923T090000Z
+SUMMARY:Seðlabankinn – Peningamálatölfræði – ágúst 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: ágúst 2027.\nHeimild: 
+ https://cb.is/news-and-publications/events/event/monetary-statistics-2027-
+ 05-25\n\n────────────────\nÚTSKÝRING –
+  Hvað þýðir þetta?\nPeningamálatölfræði sýnir þróun peningamag
+ ns\, innlána\, útlána og tengdra stærða í fjármálakerfinu.
+URL:https://cb.is/news-and-publications/events/event/monetary-statistics-20
+ 27-05-25
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hag-build-2027-09@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -4478,6 +6247,22 @@ DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
  naðar mælir breytingar á kostnaði við byggingarframkvæmdir samkvæmt
   skilgreindum grunni. Hún er notuð til að fylgjast með kostnaðarþró
  un og getur nýst við verðleiðréttingu samninga.
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-ppi-2027-08@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270923T090000Z
+SUMMARY:Hagstofan – Vísitala framleiðsluverðs – ágúst 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala framleiðsluv
+ erðs mælir verðbreytingar á afurðum framleiðenda og gefur vísbendin
+ gar um verðþróun á framleiðslustigi.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4533,6 +6318,41 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-pensions-2027-08@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20271007T090000Z
+SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða – ágúst 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: ágúst 2027.\nHeimild: 
+ https://cb.is/news-and-publications/events/event/pension-funds-2027-05-05\
+ n\n────────────────\nÚTSKÝRING – Hvað
+  þýðir þetta?\nTölfræði lífeyrissjóða lýsir stöðu og þróun 
+ sjóðanna\, meðal annars eignum og fjárfestingum. Hún er ekki yfirlit 
+ yfir réttindi einstakra sjóðfélaga.
+URL:https://cb.is/news-and-publications/events/event/pension-funds-2027-05-
+ 05
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-household-income-2027-q2@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20271007T090000Z
+SUMMARY:Hagstofan – Tekjuskiptingaruppgjör heimilageirans – 2. ársfj.
+  2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst. Áætlun.\nHeimild: https://hagstofa.
+ is/utgafur/frettasafn/birtingaraaetlun/\n\n──────────
+ ──────\nÚTSKÝRING – Hvað þýðir þetta?\nTekjuskiptinga
+ ruppgjör heimilageirans lýsir tekjum\, tilfærslum og ráðstöfunartekj
+ um heimila í þjóðhagsreikningum.
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hag-trade-2027-17@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -4566,6 +6386,23 @@ DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-fx-transactions-2027-09@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20271015T090000Z
+SUMMARY:Seðlabankinn – Gjaldeyrisviðskipti – september 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: september 2027.\nHeimild
+ : https://cb.is/news-and-publications/events/event/foreign-exchange-transa
+ ctions-2027-12-15\n\n────────────────\nÚT
+ SKÝRING – Hvað þýðir þetta?\nTölur um gjaldeyrisviðskipti varpa 
+ ljósi á umsvif á gjaldeyrismarkaði og þróun viðskipta.
+URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
+ actions-2027-12-15
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4640,21 +6477,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sjova-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20271021
 DTEND;VALUE=DATE:20271022
 SUMMARY:Sjóvá – Uppgjör (3. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. AKKUR er einnig til hliðsjónar.\nHeimildir: ht
+ tps://www.mfn.se/one/a/sjova-almennar-tryggingar/sjova-fjarhagsdagatal-202
+ 7-59225dae.iframe\nhttps://www.akkur.net/is/dagatal\n\n──────
  ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
  rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
  ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
  ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
  eymis eftir því sem birt er.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+URL:https://www.mfn.se/one/a/sjova-almennar-tryggingar/sjova-fjarhagsdagata
+ l-2027-59225dae.iframe
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4709,22 +6548,73 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hag-company-registrations-bankruptcy-2027-q3@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20271022T090000Z
+SUMMARY:Hagstofan – Nýskráningar og gjaldþrot fyrirtækja – 3. ársf
+ j. 2027
+DESCRIPTION:Fyrirhuguð birting kl. 09:00 samkvæmt opinberri birtingaráæ
+ tlun Hagstofu Íslands. Dagsetning er ekki föst og getur breyst.\nHeimild
+ ir: https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/\nhttps://www.
+ hagstofa.is/utgafur/frettasafn/reglur-um-birtingar/\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nN
+ ýskráningar fyrirtækja og gjaldþrot gefa vísbendingar um nýliðun og
+  fjárhagsvanda í atvinnulífinu.
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-ppi-2027-09@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20271022T090000Z
+SUMMARY:Hagstofan – Vísitala framleiðsluverðs – september 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala framleiðsluv
+ erðs mælir verðbreytingar á afurðum framleiðenda og gefur vísbendin
+ gar um verðþróun á framleiðslustigi.
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-monetary-statistics-2027-09@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20271025T090000Z
+SUMMARY:Seðlabankinn – Peningamálatölfræði – september 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: september 2027.\nHeimild
+ : https://cb.is/news-and-publications/events/event/monetary-statistics-202
+ 7-05-25\n\n────────────────\nÚTSKÝRING 
+ – Hvað þýðir þetta?\nPeningamálatölfræði sýnir þróun peninga
+ magns\, innlána\, útlána og tengdra stærða í fjármálakerfinu.
+URL:https://cb.is/news-and-publications/events/event/monetary-statistics-20
+ 27-05-25
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:asar-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271027
 SUMMARY:Ásar – Uppgjör (3. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
- rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
- ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
- ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
- eymis eftir því sem birt er.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. AKKUR er einnig til hliðsjónar.\nHeimildir: ht
+ tps://www.asar.is/fjarfestar\nhttps://www.akkur.net/is/dagatal\n\n──
+ ──────────────\nÚTSKÝRING – Hvað þýðir
+  þetta?\nÁrshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstö
+ ðu félagsins á tilteknu tímabili. Það hjálpar til við að bera rek
+ stur saman við fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda 
+ og sjóðstreymis eftir því sem birt er.
+URL:https://www.asar.is/fjarfestar
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4749,21 +6639,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blue-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20271027
 DTEND;VALUE=DATE:20271028
 SUMMARY:Bláa Lónið – Uppgjör (3. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
- rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
- ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
- ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
- eymis eftir því sem birt er.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. AKKUR er einnig til hliðsjónar.\nHeimildir: ht
+ tps://www.blaalonidhf.is/en/investors/fjarhagsupplysingar\nhttps://www.akk
+ ur.net/is/dagatal\n\n────────────────\nÚT
+ SKÝRING – Hvað þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar
+  um afkomu og fjárhagsstöðu félagsins á tilteknu tímabili. Það hj
+ álpar til við að bera rekstur saman við fyrri tímabil og meta þróun
+  tekna\, hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
+URL:https://www.blaalonidhf.is/en/investors/fjarhagsupplysingar
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4800,6 +6690,23 @@ DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
  Þær gefa vísbendingar um stöðu og þróun vinnumarkaðarins.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-vat-turnover-2027-07-08@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20271027T090000Z
+SUMMARY:Hagstofan – Velta skv. VSK – júlí–ágúst 2027
+DESCRIPTION:Fyrirhuguð birting kl. 09:00 samkvæmt opinberri birtingaráæ
+ tlun Hagstofu Íslands. Dagsetning er ekki föst og getur breyst.\nHeimild
+ ir: https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/\nhttps://www.
+ hagstofa.is/utgafur/frettasafn/reglur-um-birtingar/\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nVe
+ lta samkvæmt virðisaukaskattsskýrslum gefur vísbendingar um umsvif fyr
+ irtækja eftir atvinnugreinum. Hún er ekki sama stærð og hagnaður.
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4854,6 +6761,40 @@ DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
   við að bera rekstur saman við fyrri tímabil og meta þróun tekna\, h
  agnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.islandsbanki.is/en/article/financial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:landsbankinn-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Landsbankinn – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://www.landsbankinn.is/bankinn/fjarfestatengsl\n\n──
+ ──────────────\nÚTSKÝRING – Hvað þýðir
+  þetta?\nÁrshlutauppgjör lýsir rekstri og fjárhagsstöðu félags á 
+ tilteknu tímabili og auðveldar samanburð við fyrri tímabil.
+URL:https://www.landsbankinn.is/bankinn/fjarfestatengsl
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nova-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Nova – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://www.globenewswire.com/news-release/2026/12/29/3428119
+ /0/is/nova-kl%C3%BAbburinn-hf-fj%C3%A1rhagsdagatal-2027.html\n\n───
+ ─────────────\nÚTSKÝRING – Hvað þýðir þ
+ etta?\nÁrshlutauppgjör lýsir rekstri og fjárhagsstöðu félags á til
+ teknu tímabili og auðveldar samanburð við fyrri tímabil.
+URL:https://www.globenewswire.com/news-release/2026/12/29/3428119/0/is/nova
+ -kl%C3%BAbburinn-hf-fj%C3%A1rhagsdagatal-2027.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4948,22 +6889,61 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:jbtmarel-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:JBT Marel – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Áætluð dagsetning samkvæmt fjárhagsdagatali útgefanda\, e
+ kki endanlega staðfest. Fyrirhuguð skil til bandaríska verðbréfaeftir
+ litsins: 3. nóvember 2027 (10-Q).\nHeimild: https://ir.jbtmarel.com/finan
+ cial-information/expected-annual-financial-calendar\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
+ rshlutauppgjör lýsir rekstri og fjárhagsstöðu félags á tilteknu tí
+ mabili og auðveldar samanburð við fyrri tímabil.
+URL:https://ir.jbtmarel.com/financial-information/expected-annual-financial
+ -calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kvika-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:Kvika banki – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t. Birting eftir lokun markaða.\nHeimild: https://mfn.se/one/a/kvika-bank
+ i/kvika-banki-hf-fjarhagsdagatal-2027-d3cc4951.iframe\n\n─────
+ ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
+ nÁrshlutauppgjör lýsir rekstri og fjárhagsstöðu félags á tilteknu 
+ tímabili og auðveldar samanburð við fyrri tímabil.
+URL:https://mfn.se/one/a/kvika-banki/kvika-banki-hf-fjarhagsdagatal-2027-d3
+ cc4951.iframe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ocs-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20271103
 DTEND;VALUE=DATE:20271104
 SUMMARY:Oculis – Uppgjör (3. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
- rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
- ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
- ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
- eymis eftir því sem birt er.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. AKKUR er einnig til hliðsjónar.\nHeimildir: ht
+ tps://investors.oculis.com/events/event-details/q3-2027-earnings-release\n
+ https://www.akkur.net/is/dagatal\n\n────────────
+ ────\nÚTSKÝRING – Hvað þýðir þetta?\nÁrshlutauppgjör ve
+ itir upplýsingar um afkomu og fjárhagsstöðu félagsins á tilteknu tí
+ mabili. Það hjálpar til við að bera rekstur saman við fyrri tímabil
+  og meta þróun tekna\, hagnaðar\, skulda og sjóðstreymis eftir því 
+ sem birt er.
+URL:https://investors.oculis.com/events/event-details/q3-2027-earnings-rele
+ ase
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5041,6 +7021,24 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-pensions-2027-09@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20271105T090000Z
+SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða – september 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: september 2027.\nHeimild
+ : https://cb.is/news-and-publications/events/event/pension-funds-2027-05-0
+ 5\n\n────────────────\nÚTSKÝRING – Hva
+ ð þýðir þetta?\nTölfræði lífeyrissjóða lýsir stöðu og þróu
+ n sjóðanna\, meðal annars eignum og fjárfestingum. Hún er ekki yfirli
+ t yfir réttindi einstakra sjóðfélaga.
+URL:https://cb.is/news-and-publications/events/event/pension-funds-2027-05-
+ 05
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hag-trade-2027-19@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -5079,41 +7077,100 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:alvo-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20271110
-DTEND;VALUE=DATE:20271111
-SUMMARY:Alvotech – Uppgjör (3. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
- rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
- ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
- ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
- eymis eftir því sem birt er.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+UID:islax-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:Icelandic Salmon – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimildir: https://arnarlax.is/investors/\nhttps://newsweb.oslobors.no
+ /message/689044\n\n────────────────\nÚTSK
+ ÝRING – Hvað þýðir þetta?\nÁrshlutauppgjör lýsir rekstri og fj
+ árhagsstöðu félags á tilteknu tímabili og auðveldar samanburð við
+  fyrri tímabil.
+URL:https://arnarlax.is/investors/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:alvo-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:Alvotech – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. Birting eftir lokun markaða í Bandaríkjunum. 
+ AKKUR er einnig til hliðsjónar.\nHeimildir: https://www.alvotech.com/is/
+ newsroom/fjarhagsdagatal-alvotech-fyrir-arid-2027\nhttps://www.akkur.net/i
+ s/dagatal\n\n────────────────\nÚTSKÝRING
+  – Hvað þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar um afko
+ mu og fjárhagsstöðu félagsins á tilteknu tímabili. Það hjálpar ti
+ l við að bera rekstur saman við fyrri tímabil og meta þróun tekna\, 
+ hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
+URL:https://www.alvotech.com/is/newsroom/fjarhagsdagatal-alvotech-fyrir-ari
+ d-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alvo-q3-2027-investor@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Alvotech – Fjárfestakynning vegna uppgjörs fyrstu níu mánaða
+  2027
+DESCRIPTION:Fjárfestakynning í beinu streymi samkvæmt fjárhagsdagatali 
+ Alvotech. Upplýsingar um aðgang og upptöku verða birtar í fjárhagsda
+ gatali félagsins fyrir fundinn\; dagsetning getur breyst.\nHeimildir: htt
+ ps://www.alvotech.com/is/newsroom/fjarhagsdagatal-alvotech-fyrir-arid-2027
+ \nhttps://www.alvotech.com/earnings-calendar\n\n────────
+ ────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ fjár
+ festakynningu fara stjórnendur yfir niðurstöður og horfur og svara eft
+ ir atvikum spurningum.
+URL:https://www.alvotech.com/is/newsroom/fjarhagsdagatal-alvotech-fyrir-ari
+ d-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Netviðburður
+END:VEVENT
+BEGIN:VEVENT
 UID:amrq-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20271111
 DTEND;VALUE=DATE:20271112
 SUMMARY:Amaroq – Uppgjör (3. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
- rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
- ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
- ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
- eymis eftir því sem birt er.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. AKKUR er einnig til hliðsjónar.\nHeimildir: ht
+ tps://www.amaroqminerals.com/investors/financial-calendar/\nhttps://www.ak
+ kur.net/is/dagatal\n\n────────────────\nÚ
+ TSKÝRING – Hvað þýðir þetta?\nÁrshlutauppgjör veitir upplýsinga
+ r um afkomu og fjárhagsstöðu félagsins á tilteknu tímabili. Það hj
+ álpar til við að bera rekstur saman við fyrri tímabil og meta þróun
+  tekna\, hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
+URL:https://www.amaroqminerals.com/investors/financial-calendar/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kaldvik-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Kaldvík – Rekstraruppfærsla 3. ársfj. 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://view.news.eu.nasdaq.com/view?id=ba92f05558585850375a8
+ 5ebfbdd93ae5&lang=en&src=listed\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nRekstraruppfærsla birt
+ ir valdar upplýsingar um framvindu rekstrar. Hún er ekki endilega fullb
+ úið fjárhagsuppgjör.
+URL:https://view.news.eu.nasdaq.com/view?id=ba92f05558585850375a85ebfbdd93a
+ e5&lang=en&src=listed
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5132,6 +7189,23 @@ DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
   fyrir skatta og kostnað.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-fx-transactions-2027-10@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20271115T090000Z
+SUMMARY:Seðlabankinn – Gjaldeyrisviðskipti – október 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: október 2027.\nHeimild:
+  https://cb.is/news-and-publications/events/event/foreign-exchange-transac
+ tions-2027-12-15\n\n────────────────\nÚTS
+ KÝRING – Hvað þýðir þetta?\nTölur um gjaldeyrisviðskipti varpa l
+ jósi á umsvif á gjaldeyrismarkaði og þróun viðskipta.
+URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
+ actions-2027-12-15
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5173,21 +7247,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:icesea-q3-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271118
 SUMMARY:Iceland Seafood – Uppgjör (3. ársfj. 2027)
-DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
- r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
- rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
- ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
- ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
- eymis eftir því sem birt er.
-URL:https://www.akkur.net/is/dagatal
-STATUS:TENTATIVE
+DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
+  Dagsetning getur breyst. AKKUR er einnig til hliðsjónar.\nHeimildir: ht
+ tps://icelandseafood.com/investors/\nhttps://www.akkur.net/is/dagatal\n\n
+ ────────────────\nÚTSKÝRING – Hvað þ
+ ýðir þetta?\nÁrshlutauppgjör veitir upplýsingar um afkomu og fjárha
+ gsstöðu félagsins á tilteknu tímabili. Það hjálpar til við að be
+ ra rekstur saman við fyrri tímabil og meta þróun tekna\, hagnaðar\, s
+ kulda og sjóðstreymis eftir því sem birt er.
+URL:https://icelandseafood.com/investors/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5264,6 +7338,24 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:svn-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:Síldarvinnslan – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://view.news.eu.nasdaq.com/view?id=b2e0f6e3d5211abb0d305
+ 547f2a1050d7&lang=is\n\n────────────────\n
+ ÚTSKÝRING – Hvað þýðir þetta?\nÁrshlutauppgjör lýsir rekstri o
+ g fjárhagsstöðu félags á tilteknu tímabili og auðveldar samanburð 
+ við fyrri tímabil.
+URL:https://view.news.eu.nasdaq.com/view?id=b2e0f6e3d5211abb0d305547f2a1050
+ d7&lang=is
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gdm-bond-2-2027-11@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -5299,6 +7391,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hag-ppi-2027-10@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20271123T090000Z
+SUMMARY:Hagstofan – Vísitala framleiðsluverðs – október 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala framleiðsluv
+ erðs mælir verðbreytingar á afurðum framleiðenda og gefur vísbendin
+ gar um verðþróun á framleiðslustigi.
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hag-wages-2027-10@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -5311,6 +7419,23 @@ DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
  reytingar á launum fyrir sambærilega vinnu yfir tíma. Samanburður við
   verðbólgu gefur vísbendingu um þróun kaupmáttar.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-monetary-statistics-2027-10@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20271124T090000Z
+SUMMARY:Seðlabankinn – Peningamálatölfræði – október 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: október 2027.\nHeimild:
+  https://cb.is/news-and-publications/events/event/monetary-statistics-2027
+ -05-25\n\n────────────────\nÚTSKÝRING 
+ – Hvað þýðir þetta?\nPeningamálatölfræði sýnir þróun peninga
+ magns\, innlána\, útlána og tengdra stærða í fjármálakerfinu.
+URL:https://cb.is/news-and-publications/events/event/monetary-statistics-20
+ 27-05-25
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -5343,6 +7468,23 @@ DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
  mælir breytingar á verði vöru og þjónustu sem heimili kaupa. Tólf m
  ánaða breyting vísitölunnar er algengur mælikvarði á verðbólgu\; 
  vísitalan hefur einnig áhrif á verðtryggðar fjárhæðir.
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hag-goods-services-2027-q3@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20271126T090000Z
+SUMMARY:Hagstofan – Vöru- og þjónustuviðskipti – 3. ársfj. 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst. Bráðabirgðatölur.\nHeimild: https
+ ://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nV
+ öru- og þjónustuviðskipti lýsa út- og innflutningi á vörum og þj
+ ónustu\; samanburður þeirra gefur upplýsingar um viðskiptajöfnuð þ
+ essara liða.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5383,6 +7525,24 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-bop-2027-q3@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20271202T090000Z
+SUMMARY:Seðlabankinn – Greiðslujöfnuður – 3. ársfj. 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: 3. ársfjórðungur 2027
+ .\nHeimild: https://cb.is/news-and-publications/events/event/balance-of-pa
+ yments-2027-09-02\n\n────────────────\nÚT
+ SKÝRING – Hvað þýðir þetta?\nGreiðslujöfnuður lýsir efnahagsle
+ gum viðskiptum Íslands við útlönd\, meðal annars vöru- og þjónust
+ uviðskiptum\, tekjum og fjármagnsflæði.
+URL:https://cb.is/news-and-publications/events/event/balance-of-payments-20
+ 27-09-02
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gdm-bond-1-2027-12@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -5398,6 +7558,24 @@ DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-pensions-2027-10@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20271206T090000Z
+SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða – október 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: október 2027.\nHeimild:
+  https://cb.is/news-and-publications/events/event/pension-funds-2027-05-05
+ \n\n────────────────\nÚTSKÝRING – Hva
+ ð þýðir þetta?\nTölfræði lífeyrissjóða lýsir stöðu og þróu
+ n sjóðanna\, meðal annars eignum og fjárfestingum. Hún er ekki yfirli
+ t yfir réttindi einstakra sjóðfélaga.
+URL:https://cb.is/news-and-publications/events/event/pension-funds-2027-05-
+ 05
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5493,6 +7671,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-fx-transactions-2027-11@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20271215T090000Z
+SUMMARY:Seðlabankinn – Gjaldeyrisviðskipti – nóvember 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: nóvember 2027.\nHeimild
+ : https://cb.is/news-and-publications/events/event/foreign-exchange-transa
+ ctions-2027-12-15\n\n────────────────\nÚT
+ SKÝRING – Hvað þýðir þetta?\nTölur um gjaldeyrisviðskipti varpa 
+ ljósi á umsvif á gjaldeyrismarkaði og þróun viðskipta.
+URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
+ actions-2027-12-15
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gdm-bond-2-2027-12@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -5527,6 +7722,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hag-household-income-2027-q3@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20271221T090000Z
+SUMMARY:Hagstofan – Tekjuskiptingaruppgjör heimilageirans – 3. ársfj.
+  2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst. Áætlun.\nHeimild: https://hagstofa.
+ is/utgafur/frettasafn/birtingaraaetlun/\n\n──────────
+ ──────\nÚTSKÝRING – Hvað þýðir þetta?\nTekjuskiptinga
+ ruppgjör heimilageirans lýsir tekjum\, tilfærslum og ráðstöfunartekj
+ um heimila í þjóðhagsreikningum.
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hms-price-2027-12@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -5541,6 +7753,23 @@ DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
   en segir ekki til um nákvæmt verð einstakrar eignar.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-monetary-statistics-2027-11@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20271222T090000Z
+SUMMARY:Seðlabankinn – Peningamálatölfræði – nóvember 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: nóvember 2027.\nHeimild
+ : https://cb.is/news-and-publications/events/event/monetary-statistics-202
+ 7-05-25\n\n────────────────\nÚTSKÝRING 
+ – Hvað þýðir þetta?\nPeningamálatölfræði sýnir þróun peninga
+ magns\, innlána\, útlána og tengdra stærða í fjármálakerfinu.
+URL:https://cb.is/news-and-publications/events/event/monetary-statistics-20
+ 27-05-25
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5594,6 +7823,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hag-ppi-2027-11@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20271222T090000Z
+SUMMARY:Hagstofan – Vísitala framleiðsluverðs – nóvember 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
+  kl. 09:00. Dagsetning getur breyst.\nHeimild: https://hagstofa.is/utgafur
+ /frettasafn/birtingaraaetlun/\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nVísitala framleiðsluv
+ erðs mælir verðbreytingar á afurðum framleiðenda og gefur vísbendin
+ gar um verðþróun á framleiðslustigi.
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hms-rent-2027-12@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -5629,6 +7874,23 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hag-vat-turnover-2027-09-10@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20271223T090000Z
+SUMMARY:Hagstofan – Velta skv. VSK – september–október 2027
+DESCRIPTION:Fyrirhuguð birting kl. 09:00 samkvæmt opinberri birtingaráæ
+ tlun Hagstofu Íslands. Dagsetning er ekki föst og getur breyst.\nHeimild
+ ir: https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/\nhttps://www.
+ hagstofa.is/utgafur/frettasafn/reglur-um-birtingar/\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nVe
+ lta samkvæmt virðisaukaskattsskýrslum gefur vísbendingar um umsvif fyr
+ irtækja eftir atvinnugreinum. Hún er ekki sama stærð og hagnaður.
+URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:nasdaq-closed-20271224@fjarmal.island-dagatal
 DTSTAMP:20261226T050915Z
 SEQUENCE:0
@@ -5653,6 +7915,58 @@ DESCRIPTION:Engin viðskipti á hlutabréfa- og skuldabréfamarkaði Nasdaq
   Iceland samkvæmt frídagadagatali.\nHeimild: https://www.nasdaq.com/euro
  pean-market-activity/trading-hours
 URL:https://www.nasdaq.com/european-market-activity/trading-hours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-pensions-2027-11@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20280107T090000Z
+SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða – nóvember 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: nóvember 2027.\nHeimild
+ : https://cb.is/news-and-publications/events/event/pension-funds-2027-05-0
+ 5\n\n────────────────\nÚTSKÝRING – Hva
+ ð þýðir þetta?\nTölfræði lífeyrissjóða lýsir stöðu og þróu
+ n sjóðanna\, meðal annars eignum og fjárfestingum. Hún er ekki yfirli
+ t yfir réttindi einstakra sjóðfélaga.
+URL:https://cb.is/news-and-publications/events/event/pension-funds-2027-05-
+ 05
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-fx-transactions-2027-12@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20280117T090000Z
+SUMMARY:Seðlabankinn – Gjaldeyrisviðskipti – desember 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: desember 2027.\nHeimild:
+  https://cb.is/news-and-publications/events/event/foreign-exchange-transac
+ tions-2027-12-15\n\n────────────────\nÚTS
+ KÝRING – Hvað þýðir þetta?\nTölur um gjaldeyrisviðskipti varpa l
+ jósi á umsvif á gjaldeyrismarkaði og þróun viðskipta.
+URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
+ actions-2027-12-15
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-monetary-statistics-2027-12@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20280125T090000Z
+SUMMARY:Seðlabankinn – Peningamálatölfræði – desember 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: desember 2027.\nHeimild:
+  https://cb.is/news-and-publications/events/event/monetary-statistics-2027
+ -05-25\n\n────────────────\nÚTSKÝRING 
+ – Hvað þýðir þetta?\nPeningamálatölfræði sýnir þróun peninga
+ magns\, innlána\, útlána og tengdra stærða í fjármálakerfinu.
+URL:https://cb.is/news-and-publications/events/event/monetary-statistics-20
+ 27-05-25
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -5697,6 +8011,43 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-pensions-2027-12@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20280204T090000Z
+SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða – desember 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: desember 2027.\nHeimild:
+  https://cb.is/news-and-publications/events/event/pension-funds-2027-05-05
+ \n\n────────────────\nÚTSKÝRING – Hva
+ ð þýðir þetta?\nTölfræði lífeyrissjóða lýsir stöðu og þróu
+ n sjóðanna\, meðal annars eignum og fjárfestingum. Hún er ekki yfirli
+ t yfir réttindi einstakra sjóðfélaga.
+URL:https://cb.is/news-and-publications/events/event/pension-funds-2027-05-
+ 05
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kvika-fy2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280209
+DTEND;VALUE=DATE:20280210
+SUMMARY:Kvika banki – Ársuppgjör 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t. Birting eftir lokun markaða.\nHeimild: https://mfn.se/one/a/kvika-bank
+ i/kvika-banki-hf-fjarhagsdagatal-2027-d3cc4951.iframe\n\n─────
+ ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
+ nÍ ársuppgjöri eru birtar upplýsingar um rekstur og fjárhagsstöðu f
+ élags á liðnu reikningsári\, þar á meðal afkomu\, eignir og skuldir
+ . Arðstillaga kann að fylgja en er ekki staðfest greiðsla.
+URL:https://mfn.se/one/a/kvika-banki/kvika-banki-hf-fjarhagsdagatal-2027-d3
+ cc4951.iframe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:heimar-q4-2027@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -5731,6 +8082,42 @@ DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  , eignir\, skuldir og eigið fé. Arðgreiðslutillaga kann að fylgja en 
  er ekki sjálfkrafa samþykkt.
 URL:https://www.icelandairgroup.com/investors/shareholders
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:landsbankinn-fy2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280210
+DTEND;VALUE=DATE:20280211
+SUMMARY:Landsbankinn – Ársuppgjör 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://www.landsbankinn.is/bankinn/fjarfestatengsl\n\n──
+ ──────────────\nÚTSKÝRING – Hvað þýðir
+  þetta?\nÍ ársuppgjöri eru birtar upplýsingar um rekstur og fjárhags
+ stöðu félags á liðnu reikningsári\, þar á meðal afkomu\, eignir o
+ g skuldir. Arðstillaga kann að fylgja en er ekki staðfest greiðsla.
+URL:https://www.landsbankinn.is/bankinn/fjarfestatengsl
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sjova-fy2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280210
+DTEND;VALUE=DATE:20280211
+SUMMARY:Sjóvá – Ársuppgjör 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://www.mfn.se/one/a/sjova-almennar-tryggingar/sjova-fjar
+ hagsdagatal-2027-59225dae.iframe\n\n────────────
+ ────\nÚTSKÝRING – Hvað þýðir þetta?\nÍ ársuppgjöri eru
+  birtar upplýsingar um rekstur og fjárhagsstöðu félags á liðnu reik
+ ningsári\, þar á meðal afkomu\, eignir og skuldir. Arðstillaga kann a
+ ð fylgja en er ekki staðfest greiðsla.
+URL:https://www.mfn.se/one/a/sjova-almennar-tryggingar/sjova-fjarhagsdagata
+ l-2027-59225dae.iframe
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -5775,6 +8162,75 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:asar-fy2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280215
+DTEND;VALUE=DATE:20280216
+SUMMARY:Ásar – Ársuppgjör 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://www.asar.is/fjarfestar\n\n─────────
+ ───────\nÚTSKÝRING – Hvað þýðir þetta?\nÍ ársuppg
+ jöri eru birtar upplýsingar um rekstur og fjárhagsstöðu félags á li
+ ðnu reikningsári\, þar á meðal afkomu\, eignir og skuldir. Arðstilla
+ ga kann að fylgja en er ekki staðfest greiðsla.
+URL:https://www.asar.is/fjarfestar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-fx-transactions-2028-01@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20280215T090000Z
+SUMMARY:Seðlabankinn – Gjaldeyrisviðskipti – janúar 2028
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: janúar 2028.\nHeimild: 
+ https://cb.is/news-and-publications/events/event/foreign-exchange-transact
+ ions-2027-12-15\n\n────────────────\nÚTSK
+ ÝRING – Hvað þýðir þetta?\nTölur um gjaldeyrisviðskipti varpa lj
+ ósi á umsvif á gjaldeyrismarkaði og þróun viðskipta.
+URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
+ actions-2027-12-15
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blue-fy2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280223
+DTEND;VALUE=DATE:20280224
+SUMMARY:Bláa Lónið – Ársuppgjör 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://www.blaalonidhf.is/en/investors/fjarhagsupplysingar\n
+ \n────────────────\nÚTSKÝRING – Hvað 
+ þýðir þetta?\nÍ ársuppgjöri eru birtar upplýsingar um rekstur og f
+ járhagsstöðu félags á liðnu reikningsári\, þar á meðal afkomu\, 
+ eignir og skuldir. Arðstillaga kann að fylgja en er ekki staðfest grei
+ ðsla.
+URL:https://www.blaalonidhf.is/en/investors/fjarhagsupplysingar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-monetary-statistics-2028-01@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20280223T090000Z
+SUMMARY:Seðlabankinn – Peningamálatölfræði – janúar 2028
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: janúar 2028.\nHeimild: 
+ https://cb.is/news-and-publications/events/event/monetary-statistics-2027-
+ 05-25\n\n────────────────\nÚTSKÝRING –
+  Hvað þýðir þetta?\nPeningamálatölfræði sýnir þróun peningamag
+ ns\, innlána\, útlána og tengdra stærða í fjármálakerfinu.
+URL:https://cb.is/news-and-publications/events/event/monetary-statistics-20
+ 27-05-25
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:brim-q4-2027@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -5790,6 +8246,24 @@ DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  eigið fé. Arðgreiðslutillaga kann að fylgja en er ekki sjálfkrafa sa
  mþykkt.
 URL:https://www.brim.is/en/investors
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kaldvik-q4-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280224
+DTEND;VALUE=DATE:20280225
+SUMMARY:Kaldvík – Rekstraruppfærsla 4. ársfj. 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://view.news.eu.nasdaq.com/view?id=ba92f05558585850375a8
+ 5ebfbdd93ae5&lang=en&src=listed\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nRekstraruppfærsla birt
+ ir valdar upplýsingar um framvindu rekstrar. Hún er ekki endilega fullb
+ úið fjárhagsuppgjör.
+URL:https://view.news.eu.nasdaq.com/view?id=ba92f05558585850375a85ebfbdd93a
+ e5&lang=en&src=listed
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -5811,6 +8285,25 @@ DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
   samþykkt.
 URL:https://www.globenewswire.com/news-release/2026/12/23/3426697/0/is/s%C3
  %BDn-hf-fj%C3%A1rhagsdagatal-2027.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nova-fy2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280301
+DTEND;VALUE=DATE:20280302
+SUMMARY:Nova – Ársuppgjör 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://www.globenewswire.com/news-release/2026/12/29/3428119
+ /0/is/nova-kl%C3%BAbburinn-hf-fj%C3%A1rhagsdagatal-2027.html\n\n───
+ ─────────────\nÚTSKÝRING – Hvað þýðir þ
+ etta?\nÍ ársuppgjöri eru birtar upplýsingar um rekstur og fjárhagsst
+ öðu félags á liðnu reikningsári\, þar á meðal afkomu\, eignir og 
+ skuldir. Arðstillaga kann að fylgja en er ekki staðfest greiðsla.
+URL:https://www.globenewswire.com/news-release/2026/12/29/3428119/0/is/nova
+ -kl%C3%BAbburinn-hf-fj%C3%A1rhagsdagatal-2027.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -5876,6 +8369,82 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:svn-fy2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280302
+DTEND;VALUE=DATE:20280303
+SUMMARY:Síldarvinnslan – Ársuppgjör 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://view.news.eu.nasdaq.com/view?id=b2e0f6e3d5211abb0d305
+ 547f2a1050d7&lang=is\n\n────────────────\n
+ ÚTSKÝRING – Hvað þýðir þetta?\nÍ ársuppgjöri eru birtar upplý
+ singar um rekstur og fjárhagsstöðu félags á liðnu reikningsári\, þ
+ ar á meðal afkomu\, eignir og skuldir. Arðstillaga kann að fylgja en e
+ r ekki staðfest greiðsla.
+URL:https://view.news.eu.nasdaq.com/view?id=b2e0f6e3d5211abb0d305547f2a1050
+ d7&lang=is
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alvo-fy2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280308
+DTEND;VALUE=DATE:20280309
+SUMMARY:Alvotech – Ársuppgjör 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t. Birting eftir lokun markaða í Bandaríkjunum.\nHeimild: https://www.a
+ lvotech.com/is/newsroom/fjarhagsdagatal-alvotech-fyrir-arid-2027\n\n──
+ ──────────────\nÚTSKÝRING – Hvað þýðir
+  þetta?\nÍ ársuppgjöri eru birtar upplýsingar um rekstur og fjárhags
+ stöðu félags á liðnu reikningsári\, þar á meðal afkomu\, eignir o
+ g skuldir. Arðstillaga kann að fylgja en er ekki staðfest greiðsla.
+URL:https://www.alvotech.com/is/newsroom/fjarhagsdagatal-alvotech-fyrir-ari
+ d-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alvo-fy2027-investor@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280309
+DTEND;VALUE=DATE:20280310
+SUMMARY:Alvotech – Fjárfestakynning vegna ársuppgjörs 2027
+DESCRIPTION:Fjárfestakynning í beinu streymi samkvæmt fjárhagsdagatali 
+ Alvotech. Upplýsingar um aðgang og upptöku verða birtar í fjárhagsda
+ gatali félagsins fyrir fundinn\; dagsetning getur breyst.\nHeimildir: htt
+ ps://www.alvotech.com/is/newsroom/fjarhagsdagatal-alvotech-fyrir-arid-2027
+ \nhttps://www.alvotech.com/earnings-calendar\n\n────────
+ ────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ fjár
+ festakynningu fara stjórnendur yfir niðurstöður og horfur og svara eft
+ ir atvikum spurningum.
+URL:https://www.alvotech.com/is/newsroom/fjarhagsdagatal-alvotech-fyrir-ari
+ d-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Netviðburður
+END:VEVENT
+BEGIN:VEVENT
+UID:asar-agm-2028@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280309
+DTEND;VALUE=DATE:20280310
+SUMMARY:Ásar – Aðalfundur 2028
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://www.asar.is/fjarfestar\n\n─────────
+ ───────\nÚTSKÝRING – Hvað þýðir þetta?\nAðalfundur
+  er formlegur fundur hluthafa þar sem meðal annars er fjallað um ársre
+ ikning\, stjórnarkjör og ráðstöfun hagnaðar. Fundardagur einn staðf
+ estir ekki arðgreiðslu.
+URL:https://www.asar.is/fjarfestar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:eik-agm-2028@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -5912,6 +8481,25 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:sjova-agm-2028@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280309
+DTEND;VALUE=DATE:20280310
+SUMMARY:Sjóvá – Aðalfundur 2028
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://www.mfn.se/one/a/sjova-almennar-tryggingar/sjova-fjar
+ hagsdagatal-2027-59225dae.iframe\n\n────────────
+ ────\nÚTSKÝRING – Hvað þýðir þetta?\nAðalfundur er forml
+ egur fundur hluthafa þar sem meðal annars er fjallað um ársreikning\, 
+ stjórnarkjör og ráðstöfun hagnaðar. Fundardagur einn staðfestir ekk
+ i arðgreiðslu.
+URL:https://www.mfn.se/one/a/sjova-almennar-tryggingar/sjova-fjarhagsdagata
+ l-2027-59225dae.iframe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:reitir-agm-2028@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -5928,6 +8516,23 @@ DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  ndarins\; fundardagurinn einn staðfestir ekki arðgreiðslu.
 URL:https://www.reitir.is/fjarfestar/fjarfestafrettir/2026/12/16/3422815/re
  itir-fj%C3%A1rhagsdagatal-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-fx-transactions-2028-02@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20280315T090000Z
+SUMMARY:Seðlabankinn – Gjaldeyrisviðskipti – febrúar 2028
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: febrúar 2028.\nHeimild:
+  https://cb.is/news-and-publications/events/event/foreign-exchange-transac
+ tions-2027-12-15\n\n────────────────\nÚTS
+ KÝRING – Hvað þýðir þetta?\nTölur um gjaldeyrisviðskipti varpa l
+ jósi á umsvif á gjaldeyrismarkaði og þróun viðskipta.
+URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
+ actions-2027-12-15
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -5989,6 +8594,43 @@ DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  skrá fundarins\; fundardagurinn einn staðfestir ekki arðgreiðslu.
 URL:https://www.globenewswire.com/news-release/2026/12/23/3426697/0/is/s%C3
  %BDn-hf-fj%C3%A1rhagsdagatal-2027.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nova-agm-2028@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280330
+DTEND;VALUE=DATE:20280331
+SUMMARY:Nova – Aðalfundur 2028
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://www.globenewswire.com/news-release/2026/12/29/3428119
+ /0/is/nova-kl%C3%BAbburinn-hf-fj%C3%A1rhagsdagatal-2027.html\n\n───
+ ─────────────\nÚTSKÝRING – Hvað þýðir þ
+ etta?\nAðalfundur er formlegur fundur hluthafa þar sem meðal annars er 
+ fjallað um ársreikning\, stjórnarkjör og ráðstöfun hagnaðar. Funda
+ rdagur einn staðfestir ekki arðgreiðslu.
+URL:https://www.globenewswire.com/news-release/2026/12/29/3428119/0/is/nova
+ -kl%C3%BAbburinn-hf-fj%C3%A1rhagsdagatal-2027.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kaldvik-annual-report-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280427
+DTEND;VALUE=DATE:20280428
+SUMMARY:Kaldvík – Ársskýrsla 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://view.news.eu.nasdaq.com/view?id=ba92f05558585850375a8
+ 5ebfbdd93ae5&lang=en&src=listed\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nÁrsskýrsla er yfirlit
+  yfir starfsemi\, rekstur og fjárhagsstöðu félags á liðnu reiknings
+ ári.
+URL:https://view.news.eu.nasdaq.com/view?id=ba92f05558585850375a85ebfbdd93a
+ e5&lang=en&src=listed
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

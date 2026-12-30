@@ -368,6 +368,27 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hms-assessed-value-2028-publication@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:HMS – Áætluð birting fasteignamats 2028
+DESCRIPTION:HMS tilgreinir í fasteignamatsskýrslu 2027 að fasteignamat n
+ æsta árs sé birt 31. maí ár hvert. Dagsetning 31. maí 2027 er því 
+ leidd af opinberri árlegri reglu og er óstaðfest fyrir birtingu fasteig
+ namats 2028 sérstaklega. Nákvæm dagsetning kynningar eða fundar verðu
+ r staðfest síðar\; hér er ekki boðaður fundur.\nHeimild: https://hms
+ .is/skyrslur/fasteignamatsskyrsla-2027\n\n──────────
+ ──────\nÚTSKÝRING – Hvað þýðir þetta?\nFasteignamat e
+ r opinbert mat á verðmæti fasteigna sem er m.a. notað við álagningu 
+ fasteignagjalda. Birting nýs mats og gildistaka þess eru aðskildir atbu
+ rðir.
+URL:https://hms.is/skyrslur/fasteignamatsskyrsla-2027
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hms-price-2027-06@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1

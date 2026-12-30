@@ -26,17 +26,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cbi-pensions-2026-11@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
 DTSTART:20270108T090000Z
 SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða
-DESCRIPTION:Fyrirhuguð mánaðarleg birting tölfræði lífeyrissjóða.\
- nHeimild: https://cb.is/statistics/monetary-statistics/\n\n─────
- ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
- nTölfræði lífeyrissjóða veitir yfirlit yfir stöðu og þróun sjó
- ðanna\, svo sem eignir og samsetningu fjárfestinga eftir því sem birt 
- er. Hún er ekki yfirlit yfir réttindi einstakra sjóðfélaga.
-URL:https://cb.is/statistics/monetary-statistics/
+DESCRIPTION:Birting tölfræði lífeyrissjóða. Tímabil: nóvember 2026.
+  Birting samkvæmt opinberri birtingaráætlun Seðlabanka Íslands kl. 09
+ :00. Dagsetning getur breyst.\nHeimildir: https://cb.is/news-and-publicati
+ ons/events/event/pension-funds-2027-05-05\nhttps://cb.is/statistics/moneta
+ ry-statistics/\n\n────────────────\nÚTSK
+ ÝRING – Hvað þýðir þetta?\nTölfræði lífeyrissjóða veitir yfi
+ rlit yfir stöðu og þróun sjóðanna\, svo sem eignir og samsetningu fj
+ árfestinga eftir því sem birt er. Hún er ekki yfirlit yfir réttindi e
+ instakra sjóðfélaga.
+URL:https://cb.is/news-and-publications/events/event/pension-funds-2027-05-
+ 05
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -94,6 +98,26 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-pensions-2026-12@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
+DTSTART:20270204T090000Z
+SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða
+DESCRIPTION:Birting tölfræði lífeyrissjóða. Tímabil: desember 2026. 
+ Birting samkvæmt opinberri birtingaráætlun Seðlabanka Íslands kl. 09:
+ 00. Dagsetning getur breyst.\nHeimildir: https://cb.is/news-and-publicatio
+ ns/events/event/pension-funds-2027-05-05\nhttps://cb.is/statistics/statist
+ ics-release-calendar/?index=12\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nTölfræði lífeyrissj
+ óða veitir yfirlit yfir stöðu og þróun sjóðanna\, svo sem eignir o
+ g samsetningu fjárfestinga eftir því sem birt er. Hún er ekki yfirlit 
+ yfir réttindi einstakra sjóðfélaga.
+URL:https://cb.is/news-and-publications/events/event/pension-funds-2027-05-
+ 05
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gdm-bond-1-2027-02@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -109,23 +133,6 @@ DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:cbi-pensions-2026-12@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
-DTSTART:20270208T090000Z
-SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða
-DESCRIPTION:Fyrirhuguð birting tölfræði lífeyrissjóða fyrir desember
-  2026.\nHeimild: https://cb.is/statistics/statistics-release-calendar/?ind
- ex=12\n\n────────────────\nÚTSKÝRING –
-  Hvað þýðir þetta?\nTölfræði lífeyrissjóða veitir yfirlit yfir 
- stöðu og þróun sjóðanna\, svo sem eignir og samsetningu fjárfesting
- a eftir því sem birt er. Hún er ekki yfirlit yfir réttindi einstakra s
- jóðfélaga.
-URL:https://cb.is/statistics/statistics-release-calendar/?index=12
-STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -201,6 +208,24 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-pensions-2027-01@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270305T090000Z
+SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða – janúar 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: janúar 2027.\nHeimild: 
+ https://cb.is/news-and-publications/events/event/pension-funds-2027-05-05\
+ n\n────────────────\nÚTSKÝRING – Hvað
+  þýðir þetta?\nTölfræði lífeyrissjóða lýsir stöðu og þróun 
+ sjóðanna\, meðal annars eignum og fjárfestingum. Hún er ekki yfirlit 
+ yfir réttindi einstakra sjóðfélaga.
+URL:https://cb.is/news-and-publications/events/event/pension-funds-2027-05-
+ 05
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gdm-bill-2027-03@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -270,6 +295,24 @@ DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-pensions-2027-02@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270409T090000Z
+SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða – febrúar 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: febrúar 2027.\nHeimild:
+  https://cb.is/news-and-publications/events/event/pension-funds-2027-05-05
+ \n\n────────────────\nÚTSKÝRING – Hva
+ ð þýðir þetta?\nTölfræði lífeyrissjóða lýsir stöðu og þróu
+ n sjóðanna\, meðal annars eignum og fjárfestingum. Hún er ekki yfirli
+ t yfir réttindi einstakra sjóðfélaga.
+URL:https://cb.is/news-and-publications/events/event/pension-funds-2027-05-
+ 05
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -345,6 +388,24 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-pensions-2027-03@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270505T090000Z
+SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða – mars 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: mars 2027.\nHeimild: htt
+ ps://cb.is/news-and-publications/events/event/pension-funds-2027-05-05\n\n
+ ────────────────\nÚTSKÝRING – Hvað þ
+ ýðir þetta?\nTölfræði lífeyrissjóða lýsir stöðu og þróun sj
+ óðanna\, meðal annars eignum og fjárfestingum. Hún er ekki yfirlit yf
+ ir réttindi einstakra sjóðfélaga.
+URL:https://cb.is/news-and-publications/events/event/pension-funds-2027-05-
+ 05
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gdm-bill-2027-05@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -414,6 +475,24 @@ DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-pensions-2027-04@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270604T090000Z
+SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða – apríl 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: apríl 2027.\nHeimild: h
+ ttps://cb.is/news-and-publications/events/event/pension-funds-2027-05-05\n
+ \n────────────────\nÚTSKÝRING – Hvað 
+ þýðir þetta?\nTölfræði lífeyrissjóða lýsir stöðu og þróun s
+ jóðanna\, meðal annars eignum og fjárfestingum. Hún er ekki yfirlit y
+ fir réttindi einstakra sjóðfélaga.
+URL:https://cb.is/news-and-publications/events/event/pension-funds-2027-05-
+ 05
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -489,6 +568,24 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-pensions-2027-05@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270706T090000Z
+SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða – maí 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: maí 2027.\nHeimild: htt
+ ps://cb.is/news-and-publications/events/event/pension-funds-2027-05-05\n\n
+ ────────────────\nÚTSKÝRING – Hvað þ
+ ýðir þetta?\nTölfræði lífeyrissjóða lýsir stöðu og þróun sj
+ óðanna\, meðal annars eignum og fjárfestingum. Hún er ekki yfirlit yf
+ ir réttindi einstakra sjóðfélaga.
+URL:https://cb.is/news-and-publications/events/event/pension-funds-2027-05-
+ 05
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gdm-bond-2-2027-07@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -540,6 +637,24 @@ DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-pensions-2027-06@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270806T090000Z
+SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða – júní 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: júní 2027.\nHeimild: h
+ ttps://cb.is/news-and-publications/events/event/pension-funds-2027-05-05\n
+ \n────────────────\nÚTSKÝRING – Hvað 
+ þýðir þetta?\nTölfræði lífeyrissjóða lýsir stöðu og þróun s
+ jóðanna\, meðal annars eignum og fjárfestingum. Hún er ekki yfirlit y
+ fir réttindi einstakra sjóðfélaga.
+URL:https://cb.is/news-and-publications/events/event/pension-funds-2027-05-
+ 05
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -597,6 +712,24 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-pensions-2027-07@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270903T090000Z
+SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða – júlí 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: júlí 2027.\nHeimild: h
+ ttps://cb.is/news-and-publications/events/event/pension-funds-2027-05-05\n
+ \n────────────────\nÚTSKÝRING – Hvað 
+ þýðir þetta?\nTölfræði lífeyrissjóða lýsir stöðu og þróun s
+ jóðanna\, meðal annars eignum og fjárfestingum. Hún er ekki yfirlit y
+ fir réttindi einstakra sjóðfélaga.
+URL:https://cb.is/news-and-publications/events/event/pension-funds-2027-05-
+ 05
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gdm-bill-2027-09@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -630,6 +763,24 @@ DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-pensions-2027-08@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20271007T090000Z
+SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða – ágúst 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: ágúst 2027.\nHeimild: 
+ https://cb.is/news-and-publications/events/event/pension-funds-2027-05-05\
+ n\n────────────────\nÚTSKÝRING – Hvað
+  þýðir þetta?\nTölfræði lífeyrissjóða lýsir stöðu og þróun 
+ sjóðanna\, meðal annars eignum og fjárfestingum. Hún er ekki yfirlit 
+ yfir réttindi einstakra sjóðfélaga.
+URL:https://cb.is/news-and-publications/events/event/pension-funds-2027-05-
+ 05
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -705,6 +856,24 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-pensions-2027-09@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20271105T090000Z
+SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða – september 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: september 2027.\nHeimild
+ : https://cb.is/news-and-publications/events/event/pension-funds-2027-05-0
+ 5\n\n────────────────\nÚTSKÝRING – Hva
+ ð þýðir þetta?\nTölfræði lífeyrissjóða lýsir stöðu og þróu
+ n sjóðanna\, meðal annars eignum og fjárfestingum. Hún er ekki yfirli
+ t yfir réttindi einstakra sjóðfélaga.
+URL:https://cb.is/news-and-publications/events/event/pension-funds-2027-05-
+ 05
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gdm-bill-2027-11@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -759,6 +928,24 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-pensions-2027-10@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20271206T090000Z
+SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða – október 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: október 2027.\nHeimild:
+  https://cb.is/news-and-publications/events/event/pension-funds-2027-05-05
+ \n\n────────────────\nÚTSKÝRING – Hva
+ ð þýðir þetta?\nTölfræði lífeyrissjóða lýsir stöðu og þróu
+ n sjóðanna\, meðal annars eignum og fjárfestingum. Hún er ekki yfirli
+ t yfir réttindi einstakra sjóðfélaga.
+URL:https://cb.is/news-and-publications/events/event/pension-funds-2027-05-
+ 05
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gdm-bill-2027-12@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -792,6 +979,42 @@ DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
  tirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-pensions-2027-11@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20280107T090000Z
+SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða – nóvember 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: nóvember 2027.\nHeimild
+ : https://cb.is/news-and-publications/events/event/pension-funds-2027-05-0
+ 5\n\n────────────────\nÚTSKÝRING – Hva
+ ð þýðir þetta?\nTölfræði lífeyrissjóða lýsir stöðu og þróu
+ n sjóðanna\, meðal annars eignum og fjárfestingum. Hún er ekki yfirli
+ t yfir réttindi einstakra sjóðfélaga.
+URL:https://cb.is/news-and-publications/events/event/pension-funds-2027-05-
+ 05
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-pensions-2027-12@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20280204T090000Z
+SUMMARY:Seðlabankinn – Tölfræði lífeyrissjóða – desember 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: desember 2027.\nHeimild:
+  https://cb.is/news-and-publications/events/event/pension-funds-2027-05-05
+ \n\n────────────────\nÚTSKÝRING – Hva
+ ð þýðir þetta?\nTölfræði lífeyrissjóða lýsir stöðu og þróu
+ n sjóðanna\, meðal annars eignum og fjárfestingum. Hún er ekki yfirli
+ t yfir réttindi einstakra sjóðfélaga.
+URL:https://cb.is/news-and-publications/events/event/pension-funds-2027-05-
+ 05
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

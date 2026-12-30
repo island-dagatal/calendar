@@ -7,6 +7,26 @@ X-WR-CALNAME:Fjármála- og atvinnulífsviðburðir
 X-WR-TIMEZONE:Atlantic/Reykjavik
 X-APPLE-CALENDAR-COLOR:#D35B63
 BEGIN:VEVENT
+UID:skattadagur-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270114T083000Z
+DTEND:20270114T100000Z
+SUMMARY:Skattadagurinn 2027
+DESCRIPTION:Árlegur viðburður Deloitte\, Viðskiptaráðs og Samtaka atv
+ innulífsins. Dagskrá kl. 08:30–10:00\; morgunverður frá kl. 08:00. A
+ ðgangseyrir 3.900 kr. Skráning hjá Deloitte.\nHeimildir: https://www.de
+ loitte.com/is/is/events/skattadagur.html\nhttps://vi.is/frettir/skattadagu
+ rinn-2027-frett\nhttps://sa.is/starfsemin/vidburdir/skattadagurinn-2027\n\
+ n────────────────\nÚTSKÝRING – Hvað 
+ þýðir þetta?\nSkattadagurinn er vettvangur umræðu um skattamál og 
+ áhrif þeirra á atvinnulíf og efnahag.
+URL:https://www.deloitte.com/is/is/events/skattadagur.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Harpa\, Norðurljós\, Austurbakki 2\, 101 Reykjavík\, Ísland
+END:VEVENT
+BEGIN:VEVENT
 UID:festa-janradstefna-2027@fjarmal.island-dagatal
 DTSTAMP:20261226T081824Z
 SEQUENCE:0
@@ -104,27 +124,6 @@ TRANSP:TRANSPARENT
 LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
 END:VEVENT
 BEGIN:VEVENT
-UID:uppbrot-svth-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T081824Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270311
-DTEND;VALUE=DATE:20270312
-SUMMARY:UPPBROT SVÞ – Ráðstefna verslunar og þjónustu
-DESCRIPTION:SVÞ hefur auglýst UPPBROT 11. mars í Smárabíói á opinber
- um LinkedIn-reikningi samtakanna. Áhersla á gervigreind\, starfsfólk\, 
- færni\, þjónustu og rekstur. Tími og skráning ekki staðfest.\nHeimil
- dir: https://is.linkedin.com/company/svth\nhttps://svth.is/opid-fyrir-tiln
- efningar-fyrir-uppbrot-svth-2027/\nhttps://convention.smarabio.is/\n\n─
- ───────────────\nÚTSKÝRING – Hvað þý
- ðir þetta?\nRáðstefnan varðar breytingar í verslun og þjónustu\, 
- þar á meðal rekstrarhagkvæmni\, tækninýjungar og hæfni starfsfólks
- .
-URL:https://is.linkedin.com/company/svth
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-LOCATION:Smárabíó\, Hagasmári 1\, 201 Kópavogur\, Ísland
-END:VEVENT
-BEGIN:VEVENT
 UID:fka-synileikadagur-2027@fjarmal.island-dagatal
 DTSTAMP:20261226T081824Z
 SEQUENCE:0
@@ -146,6 +145,27 @@ TRANSP:TRANSPARENT
 LOCATION:Arion banki\, Borgartún 19\, 105 Reykjavík\, Ísland
 END:VEVENT
 BEGIN:VEVENT
+UID:uppbrot-svth-2027@fjarmal.island-dagatal
+DTSTAMP:20261226T081824Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:UPPBROT SVÞ – Ráðstefna verslunar og þjónustu
+DESCRIPTION:SVÞ hefur auglýst UPPBROT 11. mars í Smárabíói á opinber
+ um LinkedIn-reikningi samtakanna. Áhersla á gervigreind\, starfsfólk\, 
+ færni\, þjónustu og rekstur. Tími og skráning ekki staðfest.\nHeimil
+ dir: https://is.linkedin.com/company/svth\nhttps://svth.is/opid-fyrir-tiln
+ efningar-fyrir-uppbrot-svth-2027/\nhttps://convention.smarabio.is/\n\n─
+ ───────────────\nÚTSKÝRING – Hvað þý
+ ðir þetta?\nRáðstefnan varðar breytingar í verslun og þjónustu\, 
+ þar á meðal rekstrarhagkvæmni\, tækninýjungar og hæfni starfsfólks
+ .
+URL:https://is.linkedin.com/company/svth
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Smárabíó\, Hagasmári 1\, 201 Kópavogur\, Ísland
+END:VEVENT
+BEGIN:VEVENT
 UID:bunadarthing-2027@fjarmal.island-dagatal
 DTSTAMP:20261226T081824Z
 SEQUENCE:0
@@ -165,6 +185,27 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 LOCATION:Hótel Reykjavík Askja\, Nauthólsvegur 52\, 102 Reykjavík\, Ís
  land
+END:VEVENT
+BEGIN:VEVENT
+UID:wellbeing-economy-forum-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270417
+SUMMARY:Wellbeing Economy Forum 2027
+DESCRIPTION:Alþjóðleg ráðstefna um velsældarhagkerfi 15.–16. apríl
+  í Hörpu. Skipuleggjandinn er Embætti landlæknis\; viðburðir fyrir r
+ áðstefnu 14. apríl. Þema ársins fjallar um tengsl fólks\, stefnumót
+ unar og umhverfis. Skráning opin\; þátttökugjald 14.900 kr. til 1. feb
+ rúar 2027\, 19.900 kr. frá 2. febrúar.\nHeimildir: https://www.wellbein
+ geconomyforum.com/\nhttps://www.wellbeingeconomyforum.com/registration\n\n
+ ────────────────\nÚTSKÝRING – Hvað þ
+ ýðir þetta?\nVelsældarhagkerfi leggur áherslu á velsæld fólks og s
+ jálfbærni samhliða efnahagslegum mælikvörðum.
+URL:https://www.wellbeingeconomyforum.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
 END:VEVENT
 BEGIN:VEVENT
 UID:iceland-innovation-week-2027@fjarmal.island-dagatal

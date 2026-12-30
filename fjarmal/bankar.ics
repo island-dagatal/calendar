@@ -7,6 +7,57 @@ X-WR-CALNAME:Bankar og Seðlabanki
 X-WR-TIMEZONE:Atlantic/Reykjavik
 X-APPLE-CALENDAR-COLOR:#3584DF
 BEGIN:VEVENT
+UID:cbi-fx-transactions-2026-12@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270115T090000Z
+SUMMARY:Seðlabankinn – Gjaldeyrisviðskipti – desember 2026
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: desember 2026.\nHeimild:
+  https://cb.is/news-and-publications/events/event/foreign-exchange-transac
+ tions-2027-12-15\n\n────────────────\nÚTS
+ KÝRING – Hvað þýðir þetta?\nTölur um gjaldeyrisviðskipti varpa l
+ jósi á umsvif á gjaldeyrismarkaði og þróun viðskipta.
+URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
+ actions-2027-12-15
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-monetary-statistics-2026-12@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270125T090000Z
+SUMMARY:Seðlabankinn – Peningamálatölfræði – desember 2026
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: desember 2026.\nHeimild:
+  https://cb.is/news-and-publications/events/event/monetary-statistics-2027
+ -05-25\n\n────────────────\nÚTSKÝRING 
+ – Hvað þýðir þetta?\nPeningamálatölfræði sýnir þróun peninga
+ magns\, innlána\, útlána og tengdra stærða í fjármálakerfinu.
+URL:https://cb.is/news-and-publications/events/event/monetary-statistics-20
+ 27-05-25
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-market-expectations-20270127@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270127T090000Z
+SUMMARY:Seðlabankinn – Könnun á væntingum markaðsaðila
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst.\nHeimild: https://cb.is/page/31404
+ 082-5d78-4d37-a785-9ea3752d2cb4\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nKönnun á væntingum m
+ arkaðsaðila mælir mat svarenda á meðal annars verðbólgu og vöxtum.
+  Svörin eru væntingar\, ekki niðurstöður eða ákvarðanir Seðlabank
+ ans.
+URL:https://cb.is/page/31404082-5d78-4d37-a785-9ea3752d2cb4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cbi-mpc-2027-1@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -102,20 +153,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kvika-q4-2026@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:2
+DTSTAMP:20261230T144418Z
+SEQUENCE:3
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Kvika banki – Uppgjör (4. ársfj. 2026)
-DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
- etur breyst.\nHeimild: https://kvika.is/en/fjarfestaupplysingar/?category=
- Financial+Calendar\n\n────────────────\nÚ
- TSKÝRING – Hvað þýðir þetta?\nÍ ársuppgjöri eru birtar fjárhag
- supplýsingar um liðið reikningsár\, eftir atvikum ásamt niðurstöðu
-  fjórða ársfjórðungs. Þar má meðal annars meta tekjur\, afkomu\, e
- ignir\, skuldir og eigið fé. Arðgreiðslutillaga kann að fylgja en er 
- ekki sjálfkrafa samþykkt.
-URL:https://kvika.is/en/fjarfestaupplysingar/?category=Financial+Calendar
+DESCRIPTION:Birting ársuppgjörs 2026 og uppgjörs fjórða ársfjórðung
+ s 10. febrúar 2027\, eftir lokun markaða. Dagsetning getur breyst.\nHeim
+ ildir: https://mfn.se/one/a/kvika-banki/kvika-banki-hf-fjarhagsdagatal-202
+ 7-d3cc4951.iframe\nhttps://kvika.is/en/fjarfestaupplysingar/?category=Fina
+ ncial+Calendar\n\n────────────────\nÚTSK
+ ÝRING – Hvað þýðir þetta?\nÍ ársuppgjöri eru birtar fjárhagsup
+ plýsingar um liðið reikningsár\, eftir atvikum ásamt niðurstöðu fj
+ órða ársfjórðungs. Þar má meðal annars meta tekjur\, afkomu\, eign
+ ir\, skuldir og eigið fé. Arðgreiðslutillaga kann að fylgja en er ekk
+ i sjálfkrafa samþykkt.
+URL:https://mfn.se/one/a/kvika-banki/kvika-banki-hf-fjarhagsdagatal-2027-d3
+ cc4951.iframe
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -139,6 +193,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-fx-transactions-2027-01@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270215T090000Z
+SUMMARY:Seðlabankinn – Gjaldeyrisviðskipti – janúar 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: janúar 2027.\nHeimild: 
+ https://cb.is/news-and-publications/events/event/foreign-exchange-transact
+ ions-2027-12-15\n\n────────────────\nÚTSK
+ ÝRING – Hvað þýðir þetta?\nTölur um gjaldeyrisviðskipti varpa lj
+ ósi á umsvif á gjaldeyrismarkaði og þróun viðskipta.
+URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
+ actions-2027-12-15
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:arion-annual-report-2026@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -153,6 +224,23 @@ DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
  ýsingar fjalla meðal annars um umhverfis-\, félags- og stjórnarhætti.
 URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
  inancial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-monetary-statistics-2027-01@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270224T090000Z
+SUMMARY:Seðlabankinn – Peningamálatölfræði – janúar 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: janúar 2027.\nHeimild: 
+ https://cb.is/news-and-publications/events/event/monetary-statistics-2027-
+ 05-25\n\n────────────────\nÚTSKÝRING –
+  Hvað þýðir þetta?\nPeningamálatölfræði sýnir þróun peningamag
+ ns\, innlána\, útlána og tengdra stærða í fjármálakerfinu.
+URL:https://cb.is/news-and-publications/events/event/monetary-statistics-20
+ 27-05-25
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -176,22 +264,95 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-bop-2026-q4@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270304T090000Z
+SUMMARY:Seðlabankinn – Greiðslujöfnuður – 4. ársfj. 2026
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: 4. ársfjórðungur 2026
+ .\nHeimild: https://cb.is/news-and-publications/events/event/balance-of-pa
+ yments-2027-09-02\n\n────────────────\nÚT
+ SKÝRING – Hvað þýðir þetta?\nGreiðslujöfnuður lýsir efnahagsle
+ gum viðskiptum Íslands við útlönd\, meðal annars vöru- og þjónust
+ uviðskiptum\, tekjum og fjármagnsflæði.
+URL:https://cb.is/news-and-publications/events/event/balance-of-payments-20
+ 27-09-02
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:arion-agm-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270310
-DTEND;VALUE=DATE:20270311
+DTSTAMP:20261230T144418Z
+SEQUENCE:2
+DTSTART:20270310T160000Z
 SUMMARY:Arion banki – Aðalfundur
-DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
- nHeimild: https://www.arionbanki.is/en/investor-relations/financial-inform
- ation/financial-calendar\n\n───────────────
+DESCRIPTION:Aðalfundur bankans verður haldinn 10. mars 2027 kl. 16:00 að
+  íslenskum tíma samkvæmt tilkynningu tilnefningarnefndar. Dagsetning ge
+ tur breyst.\nHeimildir: https://www.arionbanki.is/en/investor-relations/in
+ vestor-info/stock-exchange-press-releases/dd4a33c3-954d-41f3-bb98-e832e535
+ 490a\nhttps://www.arionbanki.is/en/investor-relations/financial-informatio
+ n/financial-calendar\n\n────────────────\n
+ ÚTSKÝRING – Hvað þýðir þetta?\nAðalfundur er formlegur fundur hl
+ uthafa þar sem meðal annars er fjallað um ársreikning\, stjórnarkjör
+  og ráðstöfun hagnaðar. Ef lagt er til að greiða arð er hann afgrei
+ ddur samkvæmt dagskrá fundarins\; fundardagurinn einn staðfestir ekki a
+ rðgreiðslu.
+URL:https://www.arionbanki.is/en/investor-relations/investor-info/stock-exc
+ hange-press-releases/dd4a33c3-954d-41f3-bb98-e832e535490a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-fx-transactions-2027-02@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270315T090000Z
+SUMMARY:Seðlabankinn – Gjaldeyrisviðskipti – febrúar 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: febrúar 2027.\nHeimild:
+  https://cb.is/news-and-publications/events/event/foreign-exchange-transac
+ tions-2027-12-15\n\n────────────────\nÚTS
+ KÝRING – Hvað þýðir þetta?\nTölur um gjaldeyrisviðskipti varpa l
+ jósi á umsvif á gjaldeyrismarkaði og þróun viðskipta.
+URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
+ actions-2027-12-15
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kvika-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Kvika banki – Aðalfundur 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://mfn.se/one/a/kvika-banki/kvika-banki-hf-fjarhagsdagat
+ al-2027-d3cc4951.iframe\n\n───────────────
  ─\nÚTSKÝRING – Hvað þýðir þetta?\nAðalfundur er formlegur fund
  ur hluthafa þar sem meðal annars er fjallað um ársreikning\, stjórnar
- kjör og ráðstöfun hagnaðar. Ef lagt er til að greiða arð er hann a
- fgreiddur samkvæmt dagskrá fundarins\; fundardagurinn einn staðfestir e
- kki arðgreiðslu.
-URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
- inancial-calendar
+ kjör og ráðstöfun hagnaðar. Fundardagur einn staðfestir ekki arðgre
+ iðslu.
+URL:https://mfn.se/one/a/kvika-banki/kvika-banki-hf-fjarhagsdagatal-2027-d3
+ cc4951.iframe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:landsbankinn-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Landsbankinn – Aðalfundur 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://www.landsbankinn.is/bankinn/fjarfestatengsl\n\n──
+ ──────────────\nÚTSKÝRING – Hvað þýðir
+  þetta?\nAðalfundur er formlegur fundur hluthafa þar sem meðal annars 
+ er fjallað um ársreikning\, stjórnarkjör og ráðstöfun hagnaðar. Fu
+ ndardagur einn staðfestir ekki arðgreiðslu.
+URL:https://www.landsbankinn.is/bankinn/fjarfestatengsl
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -215,6 +376,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-monetary-statistics-2027-02@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270324T090000Z
+SUMMARY:Seðlabankinn – Peningamálatölfræði – febrúar 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: febrúar 2027.\nHeimild:
+  https://cb.is/news-and-publications/events/event/monetary-statistics-2027
+ -05-25\n\n────────────────\nÚTSKÝRING 
+ – Hvað þýðir þetta?\nPeningamálatölfræði sýnir þróun peninga
+ magns\, innlána\, útlána og tengdra stærða í fjármálakerfinu.
+URL:https://cb.is/news-and-publications/events/event/monetary-statistics-20
+ 27-05-25
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cbi-mpc-2027-2@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -234,6 +412,40 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-fx-transactions-2027-03@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270415T090000Z
+SUMMARY:Seðlabankinn – Gjaldeyrisviðskipti – mars 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: mars 2027.\nHeimild: htt
+ ps://cb.is/news-and-publications/events/event/foreign-exchange-transaction
+ s-2027-12-15\n\n────────────────\nÚTSKÝR
+ ING – Hvað þýðir þetta?\nTölur um gjaldeyrisviðskipti varpa ljós
+ i á umsvif á gjaldeyrismarkaði og þróun viðskipta.
+URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
+ actions-2027-12-15
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-monetary-statistics-2027-03@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270426T090000Z
+SUMMARY:Seðlabankinn – Peningamálatölfræði – mars 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: mars 2027.\nHeimild: htt
+ ps://cb.is/news-and-publications/events/event/monetary-statistics-2027-05-
+ 25\n\n────────────────\nÚTSKÝRING – Hv
+ að þýðir þetta?\nPeningamálatölfræði sýnir þróun peningamagns\
+ , innlána\, útlána og tengdra stærða í fjármálakerfinu.
+URL:https://cb.is/news-and-publications/events/event/monetary-statistics-20
+ 27-05-25
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:isb-q1-2027@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:2
@@ -248,6 +460,22 @@ DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Dagsetning g
   við að bera rekstur saman við fyrri tímabil og meta þróun tekna\, h
  agnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.islandsbanki.is/en/article/financial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:landsbankinn-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Landsbankinn – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://www.landsbankinn.is/bankinn/fjarfestatengsl\n\n──
+ ──────────────\nÚTSKÝRING – Hvað þýðir
+  þetta?\nÁrshlutauppgjör lýsir rekstri og fjárhagsstöðu félags á 
+ tilteknu tímabili og auðveldar samanburð við fyrri tímabil.
+URL:https://www.landsbankinn.is/bankinn/fjarfestatengsl
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -290,6 +518,24 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:kvika-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Kvika banki – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t. Birting eftir lokun markaða.\nHeimild: https://mfn.se/one/a/kvika-bank
+ i/kvika-banki-hf-fjarhagsdagatal-2027-d3cc4951.iframe\n\n─────
+ ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
+ nÁrshlutauppgjör lýsir rekstri og fjárhagsstöðu félags á tilteknu 
+ tímabili og auðveldar samanburð við fyrri tímabil.
+URL:https://mfn.se/one/a/kvika-banki/kvika-banki-hf-fjarhagsdagatal-2027-d3
+ cc4951.iframe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:arion-q1-2027-investor@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -305,6 +551,40 @@ DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali bankans\; getur breyst.\
  pgjör.
 URL:https://www.arionbanki.is/en/investor-relations/financial-information/f
  inancial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-market-expectations-20270512@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270512T090000Z
+SUMMARY:Seðlabankinn – Könnun á væntingum markaðsaðila
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst.\nHeimild: https://cb.is/page/31404
+ 082-5d78-4d37-a785-9ea3752d2cb4\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nKönnun á væntingum m
+ arkaðsaðila mælir mat svarenda á meðal annars verðbólgu og vöxtum.
+  Svörin eru væntingar\, ekki niðurstöður eða ákvarðanir Seðlabank
+ ans.
+URL:https://cb.is/page/31404082-5d78-4d37-a785-9ea3752d2cb4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-fx-transactions-2027-04@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270518T090000Z
+SUMMARY:Seðlabankinn – Gjaldeyrisviðskipti – apríl 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: apríl 2027.\nHeimild: h
+ ttps://cb.is/news-and-publications/events/event/foreign-exchange-transacti
+ ons-2027-12-15\n\n────────────────\nÚTSK
+ ÝRING – Hvað þýðir þetta?\nTölur um gjaldeyrisviðskipti varpa lj
+ ósi á umsvif á gjaldeyrismarkaði og þróun viðskipta.
+URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
+ actions-2027-12-15
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -328,6 +608,41 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-monetary-statistics-2027-04@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270525T090000Z
+SUMMARY:Seðlabankinn – Peningamálatölfræði – apríl 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: apríl 2027.\nHeimild: h
+ ttps://cb.is/news-and-publications/events/event/monetary-statistics-2027-0
+ 5-25\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nPeningamálatölfræði sýnir þróun peningamagn
+ s\, innlána\, útlána og tengdra stærða í fjármálakerfinu.
+URL:https://cb.is/news-and-publications/events/event/monetary-statistics-20
+ 27-05-25
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-bop-2027-q1@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270603T090000Z
+SUMMARY:Seðlabankinn – Greiðslujöfnuður – 1. ársfj. 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: 1. ársfjórðungur 2027
+ .\nHeimild: https://cb.is/news-and-publications/events/event/balance-of-pa
+ yments-2027-09-02\n\n────────────────\nÚT
+ SKÝRING – Hvað þýðir þetta?\nGreiðslujöfnuður lýsir efnahagsle
+ gum viðskiptum Íslands við útlönd\, meðal annars vöru- og þjónust
+ uviðskiptum\, tekjum og fjármagnsflæði.
+URL:https://cb.is/news-and-publications/events/event/balance-of-payments-20
+ 27-09-02
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cbi-fsc-2027-2@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -343,6 +658,74 @@ DESCRIPTION:Fyrirhuguð birting yfirlýsingar fjármálastöðugleikanefnda
  svo sem sveiflujöfnunarauka.
 URL:https://cb.is/news-and-publications/events/event/statement-of-the-finan
  cial-stability-committee-2027-06-09
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-fx-transactions-2027-05@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270615T090000Z
+SUMMARY:Seðlabankinn – Gjaldeyrisviðskipti – maí 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: maí 2027.\nHeimild: htt
+ ps://cb.is/news-and-publications/events/event/foreign-exchange-transaction
+ s-2027-12-15\n\n────────────────\nÚTSKÝR
+ ING – Hvað þýðir þetta?\nTölur um gjaldeyrisviðskipti varpa ljós
+ i á umsvif á gjaldeyrismarkaði og þróun viðskipta.
+URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
+ actions-2027-12-15
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-monetary-statistics-2027-05@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270624T090000Z
+SUMMARY:Seðlabankinn – Peningamálatölfræði – maí 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: maí 2027.\nHeimild: htt
+ ps://cb.is/news-and-publications/events/event/monetary-statistics-2027-05-
+ 25\n\n────────────────\nÚTSKÝRING – Hv
+ að þýðir þetta?\nPeningamálatölfræði sýnir þróun peningamagns\
+ , innlána\, útlána og tengdra stærða í fjármálakerfinu.
+URL:https://cb.is/news-and-publications/events/event/monetary-statistics-20
+ 27-05-25
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-fx-transactions-2027-06@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270715T090000Z
+SUMMARY:Seðlabankinn – Gjaldeyrisviðskipti – júní 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: júní 2027.\nHeimild: h
+ ttps://cb.is/news-and-publications/events/event/foreign-exchange-transacti
+ ons-2027-12-15\n\n────────────────\nÚTSK
+ ÝRING – Hvað þýðir þetta?\nTölur um gjaldeyrisviðskipti varpa lj
+ ósi á umsvif á gjaldeyrismarkaði og þróun viðskipta.
+URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
+ actions-2027-12-15
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-monetary-statistics-2027-06@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270723T090000Z
+SUMMARY:Seðlabankinn – Peningamálatölfræði – júní 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: júní 2027.\nHeimild: h
+ ttps://cb.is/news-and-publications/events/event/monetary-statistics-2027-0
+ 5-25\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nPeningamálatölfræði sýnir þróun peningamagn
+ s\, innlána\, útlána og tengdra stærða í fjármálakerfinu.
+URL:https://cb.is/news-and-publications/events/event/monetary-statistics-20
+ 27-05-25
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -422,6 +805,57 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:landsbankinn-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Landsbankinn – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://www.landsbankinn.is/bankinn/fjarfestatengsl\n\n──
+ ──────────────\nÚTSKÝRING – Hvað þýðir
+  þetta?\nÁrshlutauppgjör lýsir rekstri og fjárhagsstöðu félags á 
+ tilteknu tímabili og auðveldar samanburð við fyrri tímabil.
+URL:https://www.landsbankinn.is/bankinn/fjarfestatengsl
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kvika-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:Kvika banki – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t. Birting eftir lokun markaða.\nHeimild: https://mfn.se/one/a/kvika-bank
+ i/kvika-banki-hf-fjarhagsdagatal-2027-d3cc4951.iframe\n\n─────
+ ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
+ nÁrshlutauppgjör lýsir rekstri og fjárhagsstöðu félags á tilteknu 
+ tímabili og auðveldar samanburð við fyrri tímabil.
+URL:https://mfn.se/one/a/kvika-banki/kvika-banki-hf-fjarhagsdagatal-2027-d3
+ cc4951.iframe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-fx-transactions-2027-07@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270816T090000Z
+SUMMARY:Seðlabankinn – Gjaldeyrisviðskipti – júlí 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: júlí 2027.\nHeimild: h
+ ttps://cb.is/news-and-publications/events/event/foreign-exchange-transacti
+ ons-2027-12-15\n\n────────────────\nÚTSK
+ ÝRING – Hvað þýðir þetta?\nTölur um gjaldeyrisviðskipti varpa lj
+ ósi á umsvif á gjaldeyrismarkaði og þróun viðskipta.
+URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
+ actions-2027-12-15
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cbi-mpc-2027-4@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -442,6 +876,58 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-monetary-statistics-2027-07@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270825T090000Z
+SUMMARY:Seðlabankinn – Peningamálatölfræði – júlí 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: júlí 2027.\nHeimild: h
+ ttps://cb.is/news-and-publications/events/event/monetary-statistics-2027-0
+ 5-25\n\n────────────────\nÚTSKÝRING – 
+ Hvað þýðir þetta?\nPeningamálatölfræði sýnir þróun peningamagn
+ s\, innlána\, útlána og tengdra stærða í fjármálakerfinu.
+URL:https://cb.is/news-and-publications/events/event/monetary-statistics-20
+ 27-05-25
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-bop-2027-q2@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270902T090000Z
+SUMMARY:Seðlabankinn – Greiðslujöfnuður – 2. ársfj. 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: 2. ársfjórðungur 2027
+ .\nHeimild: https://cb.is/news-and-publications/events/event/balance-of-pa
+ yments-2027-09-02\n\n────────────────\nÚT
+ SKÝRING – Hvað þýðir þetta?\nGreiðslujöfnuður lýsir efnahagsle
+ gum viðskiptum Íslands við útlönd\, meðal annars vöru- og þjónust
+ uviðskiptum\, tekjum og fjármagnsflæði.
+URL:https://cb.is/news-and-publications/events/event/balance-of-payments-20
+ 27-09-02
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-fx-transactions-2027-08@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270915T090000Z
+SUMMARY:Seðlabankinn – Gjaldeyrisviðskipti – ágúst 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: ágúst 2027.\nHeimild: 
+ https://cb.is/news-and-publications/events/event/foreign-exchange-transact
+ ions-2027-12-15\n\n────────────────\nÚTSK
+ ÝRING – Hvað þýðir þetta?\nTölur um gjaldeyrisviðskipti varpa lj
+ ósi á umsvif á gjaldeyrismarkaði og þróun viðskipta.
+URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
+ actions-2027-12-15
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cbi-fsc-2027-3@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -458,6 +944,57 @@ DESCRIPTION:Fyrirhuguð birting yfirlýsingar fjármálastöðugleikanefnda
  svo sem sveiflujöfnunarauka.
 URL:https://cb.is/news-and-publications/events/event/statement-of-the-finan
  cial-stability-committee-2027-03-17
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-monetary-statistics-2027-08@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20270923T090000Z
+SUMMARY:Seðlabankinn – Peningamálatölfræði – ágúst 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: ágúst 2027.\nHeimild: 
+ https://cb.is/news-and-publications/events/event/monetary-statistics-2027-
+ 05-25\n\n────────────────\nÚTSKÝRING –
+  Hvað þýðir þetta?\nPeningamálatölfræði sýnir þróun peningamag
+ ns\, innlána\, útlána og tengdra stærða í fjármálakerfinu.
+URL:https://cb.is/news-and-publications/events/event/monetary-statistics-20
+ 27-05-25
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-fx-transactions-2027-09@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20271015T090000Z
+SUMMARY:Seðlabankinn – Gjaldeyrisviðskipti – september 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: september 2027.\nHeimild
+ : https://cb.is/news-and-publications/events/event/foreign-exchange-transa
+ ctions-2027-12-15\n\n────────────────\nÚT
+ SKÝRING – Hvað þýðir þetta?\nTölur um gjaldeyrisviðskipti varpa 
+ ljósi á umsvif á gjaldeyrismarkaði og þróun viðskipta.
+URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
+ actions-2027-12-15
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-monetary-statistics-2027-09@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20271025T090000Z
+SUMMARY:Seðlabankinn – Peningamálatölfræði – september 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: september 2027.\nHeimild
+ : https://cb.is/news-and-publications/events/event/monetary-statistics-202
+ 7-05-25\n\n────────────────\nÚTSKÝRING 
+ – Hvað þýðir þetta?\nPeningamálatölfræði sýnir þróun peninga
+ magns\, innlána\, útlána og tengdra stærða í fjármálakerfinu.
+URL:https://cb.is/news-and-publications/events/event/monetary-statistics-20
+ 27-05-25
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -519,6 +1056,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:landsbankinn-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Landsbankinn – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://www.landsbankinn.is/bankinn/fjarfestatengsl\n\n──
+ ──────────────\nÚTSKÝRING – Hvað þýðir
+  þetta?\nÁrshlutauppgjör lýsir rekstri og fjárhagsstöðu félags á 
+ tilteknu tímabili og auðveldar samanburð við fyrri tímabil.
+URL:https://www.landsbankinn.is/bankinn/fjarfestatengsl
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:isb-q3-2027-investor@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -533,6 +1086,41 @@ DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  tvikum spurningum. Þar má fá nánara samhengi við birt fjárhagsuppgj
  ör.
 URL:https://www.islandsbanki.is/en/article/financial-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kvika-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:Kvika banki – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t. Birting eftir lokun markaða.\nHeimild: https://mfn.se/one/a/kvika-bank
+ i/kvika-banki-hf-fjarhagsdagatal-2027-d3cc4951.iframe\n\n─────
+ ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
+ nÁrshlutauppgjör lýsir rekstri og fjárhagsstöðu félags á tilteknu 
+ tímabili og auðveldar samanburð við fyrri tímabil.
+URL:https://mfn.se/one/a/kvika-banki/kvika-banki-hf-fjarhagsdagatal-2027-d3
+ cc4951.iframe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-fx-transactions-2027-10@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20271115T090000Z
+SUMMARY:Seðlabankinn – Gjaldeyrisviðskipti – október 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: október 2027.\nHeimild:
+  https://cb.is/news-and-publications/events/event/foreign-exchange-transac
+ tions-2027-12-15\n\n────────────────\nÚTS
+ KÝRING – Hvað þýðir þetta?\nTölur um gjaldeyrisviðskipti varpa l
+ jósi á umsvif á gjaldeyrismarkaði og þróun viðskipta.
+URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
+ actions-2027-12-15
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -557,6 +1145,41 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbi-monetary-statistics-2027-10@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20271124T090000Z
+SUMMARY:Seðlabankinn – Peningamálatölfræði – október 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: október 2027.\nHeimild:
+  https://cb.is/news-and-publications/events/event/monetary-statistics-2027
+ -05-25\n\n────────────────\nÚTSKÝRING 
+ – Hvað þýðir þetta?\nPeningamálatölfræði sýnir þróun peninga
+ magns\, innlána\, útlána og tengdra stærða í fjármálakerfinu.
+URL:https://cb.is/news-and-publications/events/event/monetary-statistics-20
+ 27-05-25
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-bop-2027-q3@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20271202T090000Z
+SUMMARY:Seðlabankinn – Greiðslujöfnuður – 3. ársfj. 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: 3. ársfjórðungur 2027
+ .\nHeimild: https://cb.is/news-and-publications/events/event/balance-of-pa
+ yments-2027-09-02\n\n────────────────\nÚT
+ SKÝRING – Hvað þýðir þetta?\nGreiðslujöfnuður lýsir efnahagsle
+ gum viðskiptum Íslands við útlönd\, meðal annars vöru- og þjónust
+ uviðskiptum\, tekjum og fjármagnsflæði.
+URL:https://cb.is/news-and-publications/events/event/balance-of-payments-20
+ 27-09-02
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cbi-fsc-2027-4@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -573,6 +1196,161 @@ DESCRIPTION:Fyrirhuguð birting yfirlýsingar fjármálastöðugleikanefnda
  svo sem sveiflujöfnunarauka.
 URL:https://cb.is/news-and-publications/events/event/statement-of-the-finan
  cial-stability-committee-2027-03-17
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-fx-transactions-2027-11@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20271215T090000Z
+SUMMARY:Seðlabankinn – Gjaldeyrisviðskipti – nóvember 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: nóvember 2027.\nHeimild
+ : https://cb.is/news-and-publications/events/event/foreign-exchange-transa
+ ctions-2027-12-15\n\n────────────────\nÚT
+ SKÝRING – Hvað þýðir þetta?\nTölur um gjaldeyrisviðskipti varpa 
+ ljósi á umsvif á gjaldeyrismarkaði og þróun viðskipta.
+URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
+ actions-2027-12-15
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-monetary-statistics-2027-11@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20271222T090000Z
+SUMMARY:Seðlabankinn – Peningamálatölfræði – nóvember 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: nóvember 2027.\nHeimild
+ : https://cb.is/news-and-publications/events/event/monetary-statistics-202
+ 7-05-25\n\n────────────────\nÚTSKÝRING 
+ – Hvað þýðir þetta?\nPeningamálatölfræði sýnir þróun peninga
+ magns\, innlána\, útlána og tengdra stærða í fjármálakerfinu.
+URL:https://cb.is/news-and-publications/events/event/monetary-statistics-20
+ 27-05-25
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-fx-transactions-2027-12@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20280117T090000Z
+SUMMARY:Seðlabankinn – Gjaldeyrisviðskipti – desember 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: desember 2027.\nHeimild:
+  https://cb.is/news-and-publications/events/event/foreign-exchange-transac
+ tions-2027-12-15\n\n────────────────\nÚTS
+ KÝRING – Hvað þýðir þetta?\nTölur um gjaldeyrisviðskipti varpa l
+ jósi á umsvif á gjaldeyrismarkaði og þróun viðskipta.
+URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
+ actions-2027-12-15
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-monetary-statistics-2027-12@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20280125T090000Z
+SUMMARY:Seðlabankinn – Peningamálatölfræði – desember 2027
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: desember 2027.\nHeimild:
+  https://cb.is/news-and-publications/events/event/monetary-statistics-2027
+ -05-25\n\n────────────────\nÚTSKÝRING 
+ – Hvað þýðir þetta?\nPeningamálatölfræði sýnir þróun peninga
+ magns\, innlána\, útlána og tengdra stærða í fjármálakerfinu.
+URL:https://cb.is/news-and-publications/events/event/monetary-statistics-20
+ 27-05-25
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kvika-fy2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280209
+DTEND;VALUE=DATE:20280210
+SUMMARY:Kvika banki – Ársuppgjör 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t. Birting eftir lokun markaða.\nHeimild: https://mfn.se/one/a/kvika-bank
+ i/kvika-banki-hf-fjarhagsdagatal-2027-d3cc4951.iframe\n\n─────
+ ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
+ nÍ ársuppgjöri eru birtar upplýsingar um rekstur og fjárhagsstöðu f
+ élags á liðnu reikningsári\, þar á meðal afkomu\, eignir og skuldir
+ . Arðstillaga kann að fylgja en er ekki staðfest greiðsla.
+URL:https://mfn.se/one/a/kvika-banki/kvika-banki-hf-fjarhagsdagatal-2027-d3
+ cc4951.iframe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:landsbankinn-fy2027@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280210
+DTEND;VALUE=DATE:20280211
+SUMMARY:Landsbankinn – Ársuppgjör 2027
+DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
+ t.\nHeimild: https://www.landsbankinn.is/bankinn/fjarfestatengsl\n\n──
+ ──────────────\nÚTSKÝRING – Hvað þýðir
+  þetta?\nÍ ársuppgjöri eru birtar upplýsingar um rekstur og fjárhags
+ stöðu félags á liðnu reikningsári\, þar á meðal afkomu\, eignir o
+ g skuldir. Arðstillaga kann að fylgja en er ekki staðfest greiðsla.
+URL:https://www.landsbankinn.is/bankinn/fjarfestatengsl
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-fx-transactions-2028-01@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20280215T090000Z
+SUMMARY:Seðlabankinn – Gjaldeyrisviðskipti – janúar 2028
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: janúar 2028.\nHeimild: 
+ https://cb.is/news-and-publications/events/event/foreign-exchange-transact
+ ions-2027-12-15\n\n────────────────\nÚTSK
+ ÝRING – Hvað þýðir þetta?\nTölur um gjaldeyrisviðskipti varpa lj
+ ósi á umsvif á gjaldeyrismarkaði og þróun viðskipta.
+URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
+ actions-2027-12-15
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-monetary-statistics-2028-01@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20280223T090000Z
+SUMMARY:Seðlabankinn – Peningamálatölfræði – janúar 2028
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: janúar 2028.\nHeimild: 
+ https://cb.is/news-and-publications/events/event/monetary-statistics-2027-
+ 05-25\n\n────────────────\nÚTSKÝRING –
+  Hvað þýðir þetta?\nPeningamálatölfræði sýnir þróun peningamag
+ ns\, innlána\, útlána og tengdra stærða í fjármálakerfinu.
+URL:https://cb.is/news-and-publications/events/event/monetary-statistics-20
+ 27-05-25
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbi-fx-transactions-2028-02@fjarmal.island-dagatal
+DTSTAMP:20261230T144418Z
+SEQUENCE:0
+DTSTART:20280315T090000Z
+SUMMARY:Seðlabankinn – Gjaldeyrisviðskipti – febrúar 2028
+DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
+ nds kl. 09:00. Dagsetning getur breyst. Tímabil: febrúar 2028.\nHeimild:
+  https://cb.is/news-and-publications/events/event/foreign-exchange-transac
+ tions-2027-12-15\n\n────────────────\nÚTS
+ KÝRING – Hvað þýðir þetta?\nTölur um gjaldeyrisviðskipti varpa l
+ jósi á umsvif á gjaldeyrismarkaði og þróun viðskipta.
+URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
+ actions-2027-12-15
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
