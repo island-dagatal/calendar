@@ -32,6 +32,16 @@ TRANSP:TRANSPARENT
 URL:https://vetrarhatid.is/
 END:VEVENT
 BEGIN:VEVENT
+UID:mottumars-2026-en@island-dagatal
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+SUMMARY:Mottumars – Mustache March
+DESCRIPTION:Start of Mottumars (Mustache March).
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:Skírdagur-2026-en@island-dagatal
 DTSTAMP:20260711T013613Z
 DTSTART;VALUE=DATE:20260402
@@ -539,8 +549,9 @@ URL:https://gjugg.is/event/thorrablot-113-30-januar-2027/69de2431-a95f-4b6f
 END:VEVENT
 BEGIN:VEVENT
 UID:vetrarhatid-2027-en@island-dagatal
-DTSTAMP:20261213T032800Z
-DTSTART;VALUE=DATE:20270204
+DTSTAMP:20270101T115842Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270208
 SUMMARY:Winter Lights Festival
 DESCRIPTION:Festival of lights featuring Museum Night\, Pool Night and a li
@@ -605,6 +616,16 @@ DESCRIPTION:The first day of Góa according to the old Icelandic calendar.
 LOCATION:Iceland
 TRANSP:TRANSPARENT
 URL:https://reykjavik.is/hatidir-og-tyllidagar
+END:VEVENT
+BEGIN:VEVENT
+UID:mottumars-2027-en@island-dagatal
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Mottumars – Mustache March
+DESCRIPTION:Start of Mottumars (Mustache March).
+LOCATION:Iceland
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:skattur-framtal-einstaklingar-2027-en@island-dagatal
@@ -880,12 +901,14 @@ URL:https://www.reykjavik.is/menningarnott
 END:VEVENT
 BEGIN:VEVENT
 UID:reykjavik-marathon-2027-en@island-dagatal
-DTSTAMP:20261213T032800Z
+DTSTAMP:20270101T115842Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270821
 DTEND;VALUE=DATE:20270822
 SUMMARY:Íslandsbanki Reykjavík Marathon
-DESCRIPTION:Marathon\, half marathon\, 10 km race and fun run.
-LOCATION:Reykjavík
+DESCRIPTION:Marathon\, half marathon\, 10 km race and fun run.\nStart and f
+ inish area: https://www.rmi.is/en/finish-and-start-area
+LOCATION:Sæmundargata (start)\, Geirsgata (finish)\, Reykjavík\, Iceland
 TRANSP:TRANSPARENT
 URL:https://www.rmi.is/en/registration
 END:VEVENT
@@ -1038,6 +1061,16 @@ DTSTART;VALUE=DATE:20280101
 DTEND;VALUE=DATE:20280102
 SUMMARY:New Year's Day
 DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mottumars-2028-en@island-dagatal
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20280301
+DTEND;VALUE=DATE:20280302
+SUMMARY:Mottumars – Mustache March
+DESCRIPTION:Start of Mottumars (Mustache March).
 LOCATION:Iceland
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1213,6 +1246,16 @@ LOCATION:Iceland
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mottumars-2029-en@island-dagatal
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20290301
+DTEND;VALUE=DATE:20290302
+SUMMARY:Mottumars – Mustache March
+DESCRIPTION:Start of Mottumars (Mustache March).
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:Skírdagur-2029-en@island-dagatal
 DTSTAMP:20260711T013613Z
 DTSTART;VALUE=DATE:20290329
@@ -1380,6 +1423,16 @@ DTSTART;VALUE=DATE:20300101
 DTEND;VALUE=DATE:20300102
 SUMMARY:New Year's Day
 DESCRIPTION:Public holiday in Iceland.
+LOCATION:Iceland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mottumars-2030-en@island-dagatal
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20300301
+DTEND;VALUE=DATE:20300302
+SUMMARY:Mottumars – Mustache March
+DESCRIPTION:Start of Mottumars (Mustache March).
 LOCATION:Iceland
 TRANSP:TRANSPARENT
 END:VEVENT

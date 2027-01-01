@@ -549,8 +549,9 @@ URL:https://gjugg.is/event/thorrablot-113-30-januar-2027/69de2431-a95f-4b6f
 END:VEVENT
 BEGIN:VEVENT
 UID:vetrarhatid-2027@island-dagatal
-DTSTAMP:20261213T032800Z
-DTSTART;VALUE=DATE:20270204
+DTSTAMP:20270101T115842Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270208
 SUMMARY:Vetrarhátíð
 DESCRIPTION:Ljósahátíð með Safnanótt\, Sundlauganótt og ljósaslóð
@@ -899,12 +900,14 @@ URL:https://www.reykjavik.is/menningarnott
 END:VEVENT
 BEGIN:VEVENT
 UID:reykjavik-marathon-2027@island-dagatal
-DTSTAMP:20261213T032800Z
+DTSTAMP:20270101T115842Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270821
 DTEND;VALUE=DATE:20270822
 SUMMARY:Reykjavíkurmaraþon Íslandsbanka
-DESCRIPTION:Maraþon\, hálfmaraþon\, 10 km hlaup og skemmtiskokk.
-LOCATION:Reykjavík
+DESCRIPTION:Maraþon\, hálfmaraþon\, 10 km hlaup og skemmtiskokk.\nUpphaf
+ s- og marksvæði: https://www.rmi.is/en/finish-and-start-area
+LOCATION:Sæmundargata (upphaf)\, Geirsgata (mark)\, Reykjavík\, Ísland
 TRANSP:TRANSPARENT
 URL:https://www.rmi.is/en/registration
 END:VEVENT
