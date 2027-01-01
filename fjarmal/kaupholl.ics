@@ -69,8 +69,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kaldvik-egm-20261231@fjarmal.island-dagatal
-DTSTAMP:20261230T144418Z
-SEQUENCE:0
+DTSTAMP:20270101T144332Z
+SEQUENCE:1
 DTSTART:20261231T080000Z
 SUMMARY:Kaldvík – Aukahluthafafundur
 DESCRIPTION:Aukahluthafundur 31. desember 2026 kl. 09:00 að miðevrópskum
@@ -78,12 +78,18 @@ DESCRIPTION:Aukahluthafundur 31. desember 2026 kl. 09:00 að miðevrópskum
  r m.a. samþykki fyrir útgáfu 1.233.124.300 nýrra hluta í skilyrtu lok
  uðu útboði og tillaga um heimild til viðbótarútboðs á allt að 42\
  ,5 milljónum hluta. Skráningar- og umboðseyðublað og leiðbeiningar f
- yrir hluthafa í fundargögnum félagsins.\nHeimildir: https://www.kaldvik
- .is/is/investors/aukahluthafafundur-31-desember-2026\nhttps://www.kaldvik.
- is/is/news/aukahluthafafundur-31-desember-2026\nhttps://oam.is/view/477664
- ?lang=en\n\n────────────────\nÚTSKÝRING 
- – Hvað þýðir þetta?\nAukahluthafafundur er formlegur hluthafafundur
-  utan reglulegs aðalfundar til að fjalla um þau mál sem boðuð eru.
+ yrir hluthafa í fundargögnum félagsins.\n\nNiðurstaða 31. desember 20
+ 26: Fundurinn samþykkti allar tillögur stjórnar á dagskrá\, þ.m.t. 
+ útgáfu nýrra hluta gegn reiðufé og með umbreytingu skulda í hlutaf
+ é\, auk heimildar til mögulegs viðbótarútboðs. Einnig var samþykkt 
+ kjör nýrra stjórnarmanna og breyting á samþykktum félagsins.\nHeimil
+ dir: https://www.kaldvik.is/is/investors/aukahluthafafundur-31-desember-20
+ 26\nhttps://www.kaldvik.is/is/news/aukahluthafafundur-31-desember-2026\nht
+ tps://oam.is/view/477664?lang=en\nhttps://view.news.eu.nasdaq.com/view?id=
+ b5c807d309db6b693509c1b7c20024699&lang=en&src=listed\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nAu
+ kahluthafafundur er formlegur hluthafafundur utan reglulegs aðalfundar ti
+ l að fjalla um þau mál sem boðuð eru.
 URL:https://www.kaldvik.is/is/investors/aukahluthafafundur-31-desember-2026
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -105,22 +111,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kaldvik-private-placement-settlement-20270105@fjarmal.island-dagatal
-DTSTAMP:20261230T144418Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-SUMMARY:Kaldvík – Áætlað uppgjör hlutafjárútboðs
-DESCRIPTION:Í tilkynningu 16. desember 2026 er gert ráð fyrir afhendingu
-  og greiðslu nýrra hluta í lokuðu útboði um 5. janúar 2027\, með f
- yrirvara um skilyrði útboðsins\, samþykki aukahluthafafundar og aðrar
-  nauðsynlegar ráðstafanir. Útboðsgengi 1\,00 NOK á hlut\; hlutar veg
- na skuldabreytingar Austur eru undanskildir þessu uppgjöri. Dagsetning e
- r áætluð\, ekki endanlega staðfest.\nHeimildir: https://view.news.eu.n
- asdaq.com/view?id=baac45d874b9645236cc25f10b4cdef79&lang=en&src=listed\nht
- tps://oam.is/view/477664?lang=en\n\n────────────
- ────\nÚTSKÝRING – Hvað þýðir þetta?\nUppgjör hlutafjár
- útboðs er afhending nýrra hluta gegn greiðslu samkvæmt skilmálum út
- boðs. Lokað útboð er ekki almenn áskrift.
+DTSTAMP:20270101T144332Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Kaldvík – Áætluð afhending hluta í lokuðu útboði
+DESCRIPTION:Í nýjustu tilkynningu 31. desember 2026 er gert ráð fyrir a
+ fhendingu nýrra hluta um 4. janúar 2027\, með fyrirvara um skráningu h
+ lutafjárhækkunar hjá norsku fyrirtækjaskránni. Aukahluthafafundur sam
+ þykkti útgáfuna 31. desember. Í fyrri tilkynningu 16. desember 2026 va
+ r afhending gegn greiðslu áætluð um 5. janúar 2027 og hlutar vegna sk
+ uldabreytingar Austur undanskildir því greiðsluuppgjöri. Nýja afhendi
+ ngardagsetningin er áætluð\; endanlegur greiðslu- eða uppgjörsdagur 
+ er ekki sérstaklega staðfestur í nýjustu tilkynningu. Útboðsgengi 1\
+ ,00 NOK á hlut.\nHeimildir: https://view.news.eu.nasdaq.com/view?id=baac4
+ 5d874b9645236cc25f10b4cdef79&lang=en&src=listed\nhttps://oam.is/view/47766
+ 4?lang=en\nhttps://view.news.eu.nasdaq.com/view?id=b5c807d309db6b693509c1b
+ 7c20024699&lang=en&src=listed\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nUppgjör hlutafjárútb
+ oðs er afhending nýrra hluta gegn greiðslu samkvæmt skilmálum útboð
+ s. Lokað útboð er ekki almenn áskrift.
 URL:https://view.news.eu.nasdaq.com/view?id=baac45d874b9645236cc25f10b4cdef
  79&lang=en&src=listed
 STATUS:TENTATIVE
@@ -306,20 +316,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:skel-h2-2026@fjarmal.island-dagatal
-DTSTAMP:20261230T144418Z
-SEQUENCE:2
+DTSTAMP:20270101T144332Z
+SEQUENCE:3
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
-SUMMARY:Skel – Uppgjör (2. árshelmingur 2026)
+SUMMARY:Skel – Ársuppgjör og uppgjör 2. árshelmings 2026
 DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
   Dagsetning getur breyst. Birting eftir lokun markaðar. AKKUR er einnig t
- il hliðsjónar.\nHeimildir: https://skel.is/fjarfestar/fjarhagsdagatal\nh
- ttps://www.akkur.net/is/dagatal\n\n─────────────
- ───\nÚTSKÝRING – Hvað þýðir þetta?\nÁrshlutauppgjör veiti
- r upplýsingar um afkomu og fjárhagsstöðu félagsins á tilteknu tímab
- ili. Það hjálpar til við að bera rekstur saman við fyrri tímabil og
-  meta þróun tekna\, hagnaðar\, skulda og sjóðstreymis eftir því sem
-  birt er.
+ il hliðsjónar.\n\nÍ opinberu fjárhagsdagatalinu kemur fram að bæði 
+ ársuppgjör 2026 og uppgjör seinni hluta ársins verði birt sama dag.\n
+ Heimildir: https://skel.is/fjarfestar/fjarhagsdagatal\nhttps://www.akkur.n
+ et/is/dagatal\n\n────────────────\nÚTSKÝ
+ RING – Hvað þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar um 
+ afkomu og fjárhagsstöðu félagsins á tilteknu tímabili. Það hjálpa
+ r til við að bera rekstur saman við fyrri tímabil og meta þróun tekn
+ a\, hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://skel.is/fjarfestar/fjarhagsdagatal
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -907,6 +918,25 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:isf-fy2026@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Ísfélag – Ársuppgjör 2026
+DESCRIPTION:Dagsetning samkvæmt opinberu fjárhagsdagatali útgefanda\; ge
+ tur breyst.\nHeimild: https://view.news.eu.nasdaq.com/view?id=ba9a8bc3d059
+ 3c5cd1f2804188ea5f1ae&lang=is&src=listed\n\n──────────
+ ──────\nÚTSKÝRING – Hvað þýðir þetta?\nÍ ársuppgjö
+ ri eru birtar upplýsingar um rekstur og fjárhagsstöðu félags á liðn
+ u reikningsári. Arðstillaga kann að fylgja en er ekki staðfest greiðs
+ la.
+URL:https://view.news.eu.nasdaq.com/view?id=ba9a8bc3d0593c5cd1f2804188ea5f1
+ ae&lang=is&src=listed
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:kald-agm-2027@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -1120,6 +1150,25 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:isf-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Ísfélag – Aðalfundur 2027
+DESCRIPTION:Dagsetning samkvæmt opinberu fjárhagsdagatali útgefanda\; ge
+ tur breyst.\nHeimild: https://view.news.eu.nasdaq.com/view?id=ba9a8bc3d059
+ 3c5cd1f2804188ea5f1ae&lang=is&src=listed\n\n──────────
+ ──────\nÚTSKÝRING – Hvað þýðir þetta?\nAðalfundur er
+  formlegur fundur hluthafa þar sem meðal annars er fjallað um ársreikn
+ ing\, stjórnarkjör og ráðstöfun hagnaðar. Fundardagur einn staðfest
+ ir ekki arðgreiðslu.
+URL:https://view.news.eu.nasdaq.com/view?id=ba9a8bc3d0593c5cd1f2804188ea5f1
+ ae&lang=is&src=listed
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:bera-q4-2026-27@fjarmal.island-dagatal
 DTSTAMP:20261230T144418Z
 SEQUENCE:2
@@ -1208,6 +1257,22 @@ DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
  álpar til við að bera rekstur saman við fyrri tímabil og meta þróun
   tekna\, hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.blaalonidhf.is/en/investors/fjarhagsupplysingar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skagi-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Skagi – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Dagsetning samkvæmt opinberu fjárhagsdagatali útgefanda\; ge
+ tur breyst.\nHeimild: https://skagi.is/fjarhagsdagatal\n\n─────
+ ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
+ nÁrshlutauppgjör lýsir rekstri og fjárhagsstöðu félags á tilteknu 
+ tímabili og auðveldar samanburð við fyrri tímabil.
+URL:https://skagi.is/fjarhagsdagatal
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1482,18 +1547,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kald-q1-2027-trading@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20270101T144332Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:Kaldalón – Rekstraruppfærsla (1. ársfj. 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nRe
- kstraruppfærsla veitir upplýsingar um framvindu rekstrar og valda rekstr
- arvísa. Hún er ekki endilega fullbúinn árshlutareikningur og getur haf
- t takmarkaðra umfang en hefðbundið fjárhagsuppgjör.
+ tgefanda.\n\nÚtgefandi hefur birt tilkynningu um fjárhagsdagatal 2027 og
+  tilgreinir birtingu eftir lokun markaða. Viðhengið með nákvæmum dag
+ setningum var ekki aðgengilegt við yfirferð\; dagsetningin er áfram ó
+ staðfest í frumheimild.\nHeimildir: https://www.akkur.net/is/dagatal\nht
+ tps://view.news.eu.nasdaq.com/view?id=b90e33014fa02ab97d3e3aa09eebd0790&la
+ ng=en&src=listed\n\n────────────────\nÚTS
+ KÝRING – Hvað þýðir þetta?\nRekstraruppfærsla veitir upplýsingar
+  um framvindu rekstrar og valda rekstrarvísa. Hún er ekki endilega fullb
+ úinn árshlutareikningur og getur haft takmarkaðra umfang en hefðbundi
+ ð fjárhagsuppgjör.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -1700,6 +1770,24 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:isf-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Ísfélag – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Dagsetning samkvæmt opinberu fjárhagsdagatali útgefanda\; ge
+ tur breyst.\nHeimild: https://view.news.eu.nasdaq.com/view?id=ba9a8bc3d059
+ 3c5cd1f2804188ea5f1ae&lang=is&src=listed\n\n──────────
+ ──────\nÚTSKÝRING – Hvað þýðir þetta?\nÁrshlutauppgj
+ ör lýsir rekstri og fjárhagsstöðu félags á tilteknu tímabili og au
+ ðveldar samanburð við fyrri tímabil.
+URL:https://view.news.eu.nasdaq.com/view?id=ba9a8bc3d0593c5cd1f2804188ea5f1
+ ae&lang=is&src=listed
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:kaldvik-q1-2027@fjarmal.island-dagatal
 DTSTAMP:20261230T144418Z
 SEQUENCE:0
@@ -1847,6 +1935,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:skagi-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Skagi – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Dagsetning samkvæmt opinberu fjárhagsdagatali útgefanda\; ge
+ tur breyst.\nHeimild: https://skagi.is/fjarhagsdagatal\n\n─────
+ ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
+ nÁrshlutauppgjör lýsir rekstri og fjárhagsstöðu félags á tilteknu 
+ tímabili og auðveldar samanburð við fyrri tímabil.
+URL:https://skagi.is/fjarhagsdagatal
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:iceair-q2-2027@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:2
@@ -1973,6 +2077,23 @@ DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
  álpar til við að bera rekstur saman við fyrri tímabil og meta þróun
   tekna\, hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.amaroqminerals.com/investors/financial-calendar/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skel-h1-2027@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Skel – Uppgjör (1. árshelmingur 2027)
+DESCRIPTION:Dagsetning samkvæmt opinberu fjárhagsdagatali útgefanda\; ge
+ tur breyst. Birting eftir lokun markaða.\nHeimild: https://skel.is/fjarfe
+ star/fjarhagsdagatal\n\n────────────────\n
+ ÚTSKÝRING – Hvað þýðir þetta?\nÁrshlutauppgjör lýsir rekstri o
+ g fjárhagsstöðu félags á tilteknu tímabili og auðveldar samanburð 
+ við fyrri tímabil.
+URL:https://skel.is/fjarfestar/fjarhagsdagatal
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2133,19 +2254,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kald-h1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20270101T144332Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270824
 DTEND;VALUE=DATE:20270825
 SUMMARY:Kaldalón – Uppgjör (1. árshelmingur 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
- rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
- ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
- ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
- eymis eftir því sem birt er.
+ tgefanda.\n\nÚtgefandi hefur birt tilkynningu um fjárhagsdagatal 2027 og
+  tilgreinir birtingu eftir lokun markaða. Viðhengið með nákvæmum dag
+ setningum var ekki aðgengilegt við yfirferð\; dagsetningin er áfram ó
+ staðfest í frumheimild.\nHeimildir: https://www.akkur.net/is/dagatal\nht
+ tps://view.news.eu.nasdaq.com/view?id=b90e33014fa02ab97d3e3aa09eebd0790&la
+ ng=en&src=listed\n\n────────────────\nÚTS
+ KÝRING – Hvað þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar 
+ um afkomu og fjárhagsstöðu félagsins á tilteknu tímabili. Það hjá
+ lpar til við að bera rekstur saman við fyrri tímabil og meta þróun t
+ ekna\, hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -2225,6 +2350,24 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:isf-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Ísfélag – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Dagsetning samkvæmt opinberu fjárhagsdagatali útgefanda\; ge
+ tur breyst.\nHeimild: https://view.news.eu.nasdaq.com/view?id=ba9a8bc3d059
+ 3c5cd1f2804188ea5f1ae&lang=is&src=listed\n\n──────────
+ ──────\nÚTSKÝRING – Hvað þýðir þetta?\nÁrshlutauppgj
+ ör lýsir rekstri og fjárhagsstöðu félags á tilteknu tímabili og au
+ ðveldar samanburð við fyrri tímabil.
+URL:https://view.news.eu.nasdaq.com/view?id=ba9a8bc3d0593c5cd1f2804188ea5f1
+ ae&lang=is&src=listed
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:kaldvik-h1-2027@fjarmal.island-dagatal
 DTSTAMP:20261230T144418Z
 SEQUENCE:0
@@ -2280,6 +2423,22 @@ DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  un tekna\, hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.globenewswire.com/news-release/2026/12/21/3425533/0/is/hamp
  i%C3%B0jan-hf-fj%C3%A1rhagsdagatal-2027.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skagi-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Skagi – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Dagsetning samkvæmt opinberu fjárhagsdagatali útgefanda\; ge
+ tur breyst.\nHeimild: https://skagi.is/fjarhagsdagatal\n\n─────
+ ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
+ nÁrshlutauppgjör lýsir rekstri og fjárhagsstöðu félags á tilteknu 
+ tímabili og auðveldar samanburð við fyrri tímabil.
+URL:https://skagi.is/fjarhagsdagatal
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2516,18 +2675,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kald-q3-2027-trading@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20270101T144332Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20271105
 DTEND;VALUE=DATE:20271106
 SUMMARY:Kaldalón – Rekstraruppfærsla (3. ársfj. 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nRe
- kstraruppfærsla veitir upplýsingar um framvindu rekstrar og valda rekstr
- arvísa. Hún er ekki endilega fullbúinn árshlutareikningur og getur haf
- t takmarkaðra umfang en hefðbundið fjárhagsuppgjör.
+ tgefanda.\n\nÚtgefandi hefur birt tilkynningu um fjárhagsdagatal 2027 og
+  tilgreinir birtingu eftir lokun markaða. Viðhengið með nákvæmum dag
+ setningum var ekki aðgengilegt við yfirferð\; dagsetningin er áfram ó
+ staðfest í frumheimild.\nHeimildir: https://www.akkur.net/is/dagatal\nht
+ tps://view.news.eu.nasdaq.com/view?id=b90e33014fa02ab97d3e3aa09eebd0790&la
+ ng=en&src=listed\n\n────────────────\nÚTS
+ KÝRING – Hvað þýðir þetta?\nRekstraruppfærsla veitir upplýsingar
+  um framvindu rekstrar og valda rekstrarvísa. Hún er ekki endilega fullb
+ úinn árshlutareikningur og getur haft takmarkaðra umfang en hefðbundi
+ ð fjárhagsuppgjör.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -2725,6 +2889,24 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:isf-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Ísfélag – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Dagsetning samkvæmt opinberu fjárhagsdagatali útgefanda\; ge
+ tur breyst.\nHeimild: https://view.news.eu.nasdaq.com/view?id=ba9a8bc3d059
+ 3c5cd1f2804188ea5f1ae&lang=is&src=listed\n\n──────────
+ ──────\nÚTSKÝRING – Hvað þýðir þetta?\nÁrshlutauppgj
+ ör lýsir rekstri og fjárhagsstöðu félags á tilteknu tímabili og au
+ ðveldar samanburð við fyrri tímabil.
+URL:https://view.news.eu.nasdaq.com/view?id=ba9a8bc3d0593c5cd1f2804188ea5f1
+ ae&lang=is&src=listed
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:nasdaq-closed-20271224@fjarmal.island-dagatal
 DTSTAMP:20261226T050915Z
 SEQUENCE:0
@@ -2850,6 +3032,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:skel-fy2027@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280210
+DTEND;VALUE=DATE:20280211
+SUMMARY:Skel – Ársuppgjör og uppgjör 2. árshelmings 2027
+DESCRIPTION:Dagsetning samkvæmt opinberu fjárhagsdagatali útgefanda\; ge
+ tur breyst. Birting eftir lokun markaða.\nHeimild: https://skel.is/fjarfe
+ star/fjarhagsdagatal\n\n────────────────\n
+ ÚTSKÝRING – Hvað þýðir þetta?\nÍ ársuppgjöri eru birtar upplý
+ singar um rekstur og fjárhagsstöðu félags á liðnu reikningsári. Ar
+ ðstillaga kann að fylgja en er ekki staðfest greiðsla.
+URL:https://skel.is/fjarfestar/fjarhagsdagatal
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:eik-q4-2027@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -2903,6 +3102,43 @@ DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda\; getur breys
  ðnu reikningsári\, þar á meðal afkomu\, eignir og skuldir. Arðstilla
  ga kann að fylgja en er ekki staðfest greiðsla.
 URL:https://www.asar.is/fjarfestar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kald-fy2027@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280215
+DTEND;VALUE=DATE:20280216
+SUMMARY:Kaldalón – Ársuppgjör 2027
+DESCRIPTION:Áætluð dagsetning samkvæmt AKKUR\, sem vísar í fjárhagsd
+ agatal Kaldalóns. Útgefandi segir að fjárhagsupplýsingar verði birta
+ r eftir lokun markaða. Nákvæm dagsetning í viðhengi útgefanda hefur 
+ ekki fengist staðfest við yfirferð.\nHeimildir: https://www.akkur.net/i
+ s/dagatal\nhttps://view.news.eu.nasdaq.com/view?id=b90e33014fa02ab97d3e3aa
+ 09eebd0790&lang=en&src=listed\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nÍ ársuppgjöri eru bi
+ rtar upplýsingar um rekstur og fjárhagsstöðu félags á liðnu reiknin
+ gsári. Arðstillaga kann að fylgja en er ekki staðfest greiðsla.
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skagi-fy2027@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280216
+DTEND;VALUE=DATE:20280217
+SUMMARY:Skagi – Ársuppgjör 2027
+DESCRIPTION:Dagsetning samkvæmt opinberu fjárhagsdagatali útgefanda\; ge
+ tur breyst.\nHeimild: https://skagi.is/fjarhagsdagatal\n\n─────
+ ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
+ nÍ ársuppgjöri eru birtar upplýsingar um rekstur og fjárhagsstöðu f
+ élags á liðnu reikningsári. Arðstillaga kann að fylgja en er ekki st
+ aðfest greiðsla.
+URL:https://skagi.is/fjarhagsdagatal
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3194,6 +3430,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:skel-agm-2028@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280309
+DTEND;VALUE=DATE:20280310
+SUMMARY:Skel – Aðalfundur 2028
+DESCRIPTION:Dagsetning samkvæmt opinberu fjárhagsdagatali útgefanda\; ge
+ tur breyst.\nHeimild: https://skel.is/fjarfestar/fjarhagsdagatal\n\n──
+ ──────────────\nÚTSKÝRING – Hvað þýðir
+  þetta?\nAðalfundur er formlegur fundur hluthafa þar sem meðal annars 
+ er fjallað um ársreikning\, stjórnarkjör og ráðstöfun hagnaðar. Fu
+ ndardagur einn staðfestir ekki arðgreiðslu.
+URL:https://skel.is/fjarfestar/fjarhagsdagatal
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:reitir-agm-2028@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -3210,6 +3463,23 @@ DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  ndarins\; fundardagurinn einn staðfestir ekki arðgreiðslu.
 URL:https://www.reitir.is/fjarfestar/fjarfestafrettir/2026/12/16/3422815/re
  itir-fj%C3%A1rhagsdagatal-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skagi-agm-2028@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280315
+DTEND;VALUE=DATE:20280316
+SUMMARY:Skagi – Aðalfundur 2028
+DESCRIPTION:Dagsetning samkvæmt opinberu fjárhagsdagatali útgefanda\; ge
+ tur breyst.\nHeimild: https://skagi.is/fjarhagsdagatal\n\n─────
+ ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
+ nAðalfundur er formlegur fundur hluthafa þar sem meðal annars er fjalla
+ ð um ársreikning\, stjórnarkjör og ráðstöfun hagnaðar. Fundardagur
+  einn staðfestir ekki arðgreiðslu.
+URL:https://skagi.is/fjarhagsdagatal
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

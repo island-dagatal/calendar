@@ -8,18 +8,24 @@ X-WR-TIMEZONE:Atlantic/Reykjavik
 X-APPLE-CALENDAR-COLOR:#27A1AE
 BEGIN:VEVENT
 UID:gdm-bond-1-2027-01@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20270101T144332Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
- r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar\n\n────────────────\
- nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
- fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
- lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
- tirspurn og ávöxtunarkröfu.
+ r útboð. Getur breyst.\n\nÁrsfjórðungsáætlun 30. desember 2026: Á
+ ætlað er að bjóða ríkisbréf til sölu fyrir 50–80 ma.kr. á fjór
+ ðungnum\, m.a. fyrirhugaða nýja flokka með gjalddaga 2030 og 2031 og f
+ rekari útgáfu RIKS 39 1115. Skiptiútboð RIKB 27 0415 halda áfram. Fj
+ árhæðin er fyrir fjórðunginn\, ekki þetta tiltekna útboð\; flokkar
+  og skilmálar tilkynntir tveimur virkum dögum fyrir útboð.\nHeimildir:
+  https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar\nhttps://www
+ .lanamal.is/asset/14028/1.arsfj.aaetlun-2027.pdf\n\n───────
+ ─────────\nÚTSKÝRING – Hvað þýðir þetta?\nRíki
+ sbréf eru skuldabréf útgefin af ríkissjóði. Í útboði geta hæfir 
+ markaðsaðilar lagt fram tilboð samkvæmt útboðsskilmálum. Niðurstö
+ ður gefa upplýsingar um eftirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -80,19 +86,46 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:rikv-27-0120-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:RIKV 27 0120 – Gjalddagi ríkisvíxils
+DESCRIPTION:Samningsbundinn gjalddagi 20.1.2027 samkvæmt Lánamálum ríki
+ sins. ISIN: IS0000039501. Útistandandi nafnverð 31. október 2026: 37\,6
+  ma.kr.\nHeimildir: https://lanamal.is/asset/14011/market-information-nove
+ mber-2026.pdf\nhttps://lanamal.is/EN/treasury-securities/treasury-bills/na
+ nar/12261/treasury-bill-auction-announcement-rikv-27-0120-rikv-27-0721\nht
+ tps://www.lanamal.is/EN/treasury-securities/treasury-bills/nanar/12272/auc
+ tion-result-of-treasury-bills-rikv-27-0120-rikv-27-0721\n\n─────
+ ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
+ nÁ gjalddaga ríkisvíxils kemur nafnverð víxilsins til greiðslu samkv
+ æmt skilmálum hans.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gdm-bond-2-2027-01@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20270101T144332Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
- r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar\n\n────────────────\
- nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
- fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
- lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
- tirspurn og ávöxtunarkröfu.
+ r útboð. Getur breyst.\n\nÁrsfjórðungsáætlun 30. desember 2026: Á
+ ætlað er að bjóða ríkisbréf til sölu fyrir 50–80 ma.kr. á fjór
+ ðungnum\, m.a. fyrirhugaða nýja flokka með gjalddaga 2030 og 2031 og f
+ rekari útgáfu RIKS 39 1115. Skiptiútboð RIKB 27 0415 halda áfram. Fj
+ árhæðin er fyrir fjórðunginn\, ekki þetta tiltekna útboð\; flokkar
+  og skilmálar tilkynntir tveimur virkum dögum fyrir útboð.\nHeimildir:
+  https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar\nhttps://www
+ .lanamal.is/asset/14028/1.arsfj.aaetlun-2027.pdf\n\n───────
+ ─────────\nÚTSKÝRING – Hvað þýðir þetta?\nRíki
+ sbréf eru skuldabréf útgefin af ríkissjóði. Í útboði geta hæfir 
+ markaðsaðilar lagt fram tilboð samkvæmt útboðsskilmálum. Niðurstö
+ ður gefa upplýsingar um eftirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -119,18 +152,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-1-2027-02@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20270101T144332Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
- r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar\n\n────────────────\
- nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
- fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
- lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
- tirspurn og ávöxtunarkröfu.
+ r útboð. Getur breyst.\n\nÁrsfjórðungsáætlun 30. desember 2026: Á
+ ætlað er að bjóða ríkisbréf til sölu fyrir 50–80 ma.kr. á fjór
+ ðungnum\, m.a. fyrirhugaða nýja flokka með gjalddaga 2030 og 2031 og f
+ rekari útgáfu RIKS 39 1115. Skiptiútboð RIKB 27 0415 halda áfram. Fj
+ árhæðin er fyrir fjórðunginn\, ekki þetta tiltekna útboð\; flokkar
+  og skilmálar tilkynntir tveimur virkum dögum fyrir útboð.\nHeimildir:
+  https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar\nhttps://www
+ .lanamal.is/asset/14028/1.arsfj.aaetlun-2027.pdf\n\n───────
+ ─────────\nÚTSKÝRING – Hvað þýðir þetta?\nRíki
+ sbréf eru skuldabréf útgefin af ríkissjóði. Í útboði geta hæfir 
+ markaðsaðilar lagt fram tilboð samkvæmt útboðsskilmálum. Niðurstö
+ ður gefa upplýsingar um eftirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -173,36 +212,48 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-2-2027-02@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20270101T144332Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
- r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar\n\n────────────────\
- nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
- fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
- lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
- tirspurn og ávöxtunarkröfu.
+ r útboð. Getur breyst.\n\nÁrsfjórðungsáætlun 30. desember 2026: Á
+ ætlað er að bjóða ríkisbréf til sölu fyrir 50–80 ma.kr. á fjór
+ ðungnum\, m.a. fyrirhugaða nýja flokka með gjalddaga 2030 og 2031 og f
+ rekari útgáfu RIKS 39 1115. Skiptiútboð RIKB 27 0415 halda áfram. Fj
+ árhæðin er fyrir fjórðunginn\, ekki þetta tiltekna útboð\; flokkar
+  og skilmálar tilkynntir tveimur virkum dögum fyrir útboð.\nHeimildir:
+  https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar\nhttps://www
+ .lanamal.is/asset/14028/1.arsfj.aaetlun-2027.pdf\n\n───────
+ ─────────\nÚTSKÝRING – Hvað þýðir þetta?\nRíki
+ sbréf eru skuldabréf útgefin af ríkissjóði. Í útboði geta hæfir 
+ markaðsaðilar lagt fram tilboð samkvæmt útboðsskilmálum. Niðurstö
+ ður gefa upplýsingar um eftirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-1-2027-03@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20270101T144332Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
- r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar\n\n────────────────\
- nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
- fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
- lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
- tirspurn og ávöxtunarkröfu.
+ r útboð. Getur breyst.\n\nÁrsfjórðungsáætlun 30. desember 2026: Á
+ ætlað er að bjóða ríkisbréf til sölu fyrir 50–80 ma.kr. á fjór
+ ðungnum\, m.a. fyrirhugaða nýja flokka með gjalddaga 2030 og 2031 og f
+ rekari útgáfu RIKS 39 1115. Skiptiútboð RIKB 27 0415 halda áfram. Fj
+ árhæðin er fyrir fjórðunginn\, ekki þetta tiltekna útboð\; flokkar
+  og skilmálar tilkynntir tveimur virkum dögum fyrir útboð.\nHeimildir:
+  https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar\nhttps://www
+ .lanamal.is/asset/14028/1.arsfj.aaetlun-2027.pdf\n\n───────
+ ─────────\nÚTSKÝRING – Hvað þýðir þetta?\nRíki
+ sbréf eru skuldabréf útgefin af ríkissjóði. Í útboði geta hæfir 
+ markaðsaðilar lagt fram tilboð samkvæmt útboðsskilmálum. Niðurstö
+ ður gefa upplýsingar um eftirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -263,18 +314,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-2-2027-03@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20270101T144332Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
- r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar\n\n────────────────\
- nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
- fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
- lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
- tirspurn og ávöxtunarkröfu.
+ r útboð. Getur breyst.\n\nÁrsfjórðungsáætlun 30. desember 2026: Á
+ ætlað er að bjóða ríkisbréf til sölu fyrir 50–80 ma.kr. á fjór
+ ðungnum\, m.a. fyrirhugaða nýja flokka með gjalddaga 2030 og 2031 og f
+ rekari útgáfu RIKS 39 1115. Skiptiútboð RIKB 27 0415 halda áfram. Fj
+ árhæðin er fyrir fjórðunginn\, ekki þetta tiltekna útboð\; flokkar
+  og skilmálar tilkynntir tveimur virkum dögum fyrir útboð.\nHeimildir:
+  https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar\nhttps://www
+ .lanamal.is/asset/14028/1.arsfj.aaetlun-2027.pdf\n\n───────
+ ─────────\nÚTSKÝRING – Hvað þýðir þetta?\nRíki
+ sbréf eru skuldabréf útgefin af ríkissjóði. Í útboði geta hæfir 
+ markaðsaðilar lagt fram tilboð samkvæmt útboðsskilmálum. Niðurstö
+ ður gefa upplýsingar um eftirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -335,17 +392,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-rikb-27-0415-maturity@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20270101T144332Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:RIKB 27 0415 – Gjalddagi ríkisbréfs
-DESCRIPTION:Gjalddagi og lokagreiðsla samkvæmt útgáfulýsingu.\nHeimild
- : https://www.lanamal.is/asset/13558/description-of-treasury-bond-rikb-27-
- 0415.pdf\n\n────────────────\nÚTSKÝRING 
- – Hvað þýðir þetta?\nGjalddagi er sá dagur þegar höfuðstóll sk
- uldabréfsins kemur til greiðslu samkvæmt skilmálum þess\, ásamt öð
- rum greiðslum ef við á.
+DESCRIPTION:Gjalddagi og lokagreiðsla samkvæmt útgáfulýsingu.\n\nSamkv
+ æmt ársáætlun sem birt var 30. desember 2026 er nafnvirði flokksins 1
+ 08\,9 ma.kr. og stefnt að áframhaldandi skiptiútboðum á fyrsta ársfj
+ órðungi.\nHeimildir: https://www.lanamal.is/asset/13558/description-of-t
+ reasury-bond-rikb-27-0415.pdf\nhttps://www.lanamal.is/asset/14029/arsaaetl
+ un-2027.pdf\nhttps://www.lanamal.is/asset/14028/1.arsfj.aaetlun-2027.pdf\n
+ \n────────────────\nÚTSKÝRING – Hvað 
+ þýðir þetta?\nGjalddagi er sá dagur þegar höfuðstóll skuldabréfs
+ ins kemur til greiðslu samkvæmt skilmálum þess\, ásamt öðrum greið
+ slum ef við á.
 URL:https://www.lanamal.is/asset/13558/description-of-treasury-bond-rikb-27
  -0415.pdf
 STATUS:CONFIRMED
@@ -550,6 +611,26 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:gdm-eur-xs2852055651-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Ríkissjóður – Gjalddagi evruskuldabréfs 3\,4% (2027)
+DESCRIPTION:Samningsbundinn gjalddagi 28.6.2027 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Skuldabréf ríkissjóðs í EU
+ R\, ISIN: XS2852055651. Fastir vextir 3\,4%. Í ársáætlun 2027 kemur fr
+ am að útgáfan á gjalddaga í júní nemi 50 milljónum evra.\nHeimildi
+ r: https://lanamal.is/asset/14011/market-information-november-2026.pdf\nht
+ tps://www.lanamal.is/asset/14029/arsaaetlun-2027.pdf\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nGj
+ alddagi er sá dagur þegar höfuðstóll skuldabréfsins kemur til greið
+ slu samkvæmt skilmálum þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gdm-bond-1-2027-07@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -619,6 +700,27 @@ DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
   fyrir skatta og kostnað.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rikv-27-0721-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:RIKV 27 0721 – Gjalddagi ríkisvíxils
+DESCRIPTION:Samningsbundinn gjalddagi 21.7.2027 samkvæmt Lánamálum ríki
+ sins. ISIN: IS0000039741. Útistandandi nafnverð 31. október 2026: 12\,2
+  ma.kr.\nHeimildir: https://lanamal.is/asset/14011/market-information-nove
+ mber-2026.pdf\nhttps://lanamal.is/EN/treasury-securities/treasury-bills/na
+ nar/12261/treasury-bill-auction-announcement-rikv-27-0120-rikv-27-0721\nht
+ tps://www.lanamal.is/EN/treasury-securities/treasury-bills/nanar/12272/auc
+ tion-result-of-treasury-bills-rikv-27-0120-rikv-27-0721\n\n─────
+ ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
+ nÁ gjalddaga ríkisvíxils kemur nafnverð víxilsins til greiðslu samkv
+ æmt skilmálum hans.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1014,6 +1116,420 @@ DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
  t yfir réttindi einstakra sjóðfélaga.
 URL:https://cb.is/news-and-publications/events/event/pension-funds-2027-05-
  05
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-eur-xs2293755125-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280415
+DTEND;VALUE=DATE:20280416
+SUMMARY:Ríkissjóður – Gjalddagi evruskuldabréfs 0\,0% (2028)
+DESCRIPTION:Samningsbundinn gjalddagi 15.4.2028 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Skuldabréf ríkissjóðs í EU
+ R\, ISIN: XS2293755125. Fastir vextir 0\,0%.\nHeimild: https://lanamal.is/
+ asset/14011/market-information-november-2026.pdf\n\n───────
+ ─────────\nÚTSKÝRING – Hvað þýðir þetta?\nGjald
+ dagi er sá dagur þegar höfuðstóll skuldabréfsins kemur til greiðslu
+  samkvæmt skilmálum þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-rikb-28-1115-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20281115
+DTEND;VALUE=DATE:20281116
+SUMMARY:RIKB 28 1115 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 15.11.2028 samkvæmt markaðsupplýsi
+ ngum Lánamála ríkisins (nóvember 2026). Óverðtryggt ríkisbréf í I
+ SK\, fastir vextir 5\,00%. ISIN: IS0000028249. Greiðslufyrirkomulag fer e
+ ftir skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market
+ -information-november-2026.pdf\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur 
+ þegar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmá
+ lum þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-rikb-29-0416-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20290416
+DTEND;VALUE=DATE:20290417
+SUMMARY:RIKB 29 0416 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 16.4.2029 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Óverðtryggt ríkisbréf í IS
+ K\, fastir vextir 7\,75%. ISIN: IS0000039121. Greiðslufyrirkomulag fer ef
+ tir skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-
+ information-november-2026.pdf\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur 
+ þegar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmá
+ lum þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-riks-29-0917-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20290917
+DTEND;VALUE=DATE:20290918
+SUMMARY:RIKS 29 0917 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 17.9.2029 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Verðtryggt ríkisbréf í ISK\
+ , fastir vextir 3\,50%. ISIN: IS0000037711. Greiðslufyrirkomulag fer efti
+ r skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-in
+ formation-november-2026.pdf\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur þe
+ gar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmálum
+  þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-eur-xs3081371554-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20300527
+DTEND;VALUE=DATE:20300528
+SUMMARY:Ríkissjóður – Gjalddagi evruskuldabréfs 2\,625% (2030)
+DESCRIPTION:Samningsbundinn gjalddagi 27.5.2030 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Skuldabréf ríkissjóðs í EU
+ R\, ISIN: XS3081371554. Fastir vextir 2\,625%.\nHeimild: https://lanamal.i
+ s/asset/14011/market-information-november-2026.pdf\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nGj
+ alddagi er sá dagur þegar höfuðstóll skuldabréfsins kemur til greið
+ slu samkvæmt skilmálum þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-riks-30-0701-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20300701
+DTEND;VALUE=DATE:20300702
+SUMMARY:RIKS 30 0701 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 1.7.2030 samkvæmt markaðsupplýsing
+ um Lánamála ríkisins (nóvember 2026). Verðtryggt ríkisbréf í ISK\,
+  fastir vextir 3\,25%. ISIN: IS0000020576. Greiðslufyrirkomulag fer eftir
+  skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-inf
+ ormation-november-2026.pdf\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur þe
+ gar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmálum
+  þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-rikb-31-0124-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20310124
+DTEND;VALUE=DATE:20310125
+SUMMARY:RIKB 31 0124 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 24.1.2031 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Óverðtryggt ríkisbréf í IS
+ K\, fastir vextir 6\,50%. ISIN: IS0000020386. Greiðslufyrirkomulag fer ef
+ tir skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-
+ information-november-2026.pdf\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur 
+ þegar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmá
+ lum þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-eur-xs3388350434-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20310527
+DTEND;VALUE=DATE:20310528
+SUMMARY:Ríkissjóður – Gjalddagi evruskuldabréfs 3\,25% (2031)
+DESCRIPTION:Samningsbundinn gjalddagi 27.5.2031 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Skuldabréf ríkissjóðs í EU
+ R\, ISIN: XS3388350434. Fastir vextir 3\,25%.\nHeimild: https://lanamal.is
+ /asset/14011/market-information-november-2026.pdf\n\n───────
+ ─────────\nÚTSKÝRING – Hvað þýðir þetta?\nGjald
+ dagi er sá dagur þegar höfuðstóll skuldabréfsins kemur til greiðslu
+  samkvæmt skilmálum þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-rikb-32-1015-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20321015
+DTEND;VALUE=DATE:20321016
+SUMMARY:RIKB 32 1015 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 15.10.2032 samkvæmt markaðsupplýsi
+ ngum Lánamála ríkisins (nóvember 2026). Óverðtryggt ríkisbréf í I
+ SK\, fastir vextir 7\,00%. ISIN: IS0000037752. Greiðslufyrirkomulag fer e
+ ftir skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market
+ -information-november-2026.pdf\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur 
+ þegar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmá
+ lum þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-riks-33-0321-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20330321
+DTEND;VALUE=DATE:20330322
+SUMMARY:RIKS 33 0321 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 21.3.2033 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Verðtryggt ríkisbréf í ISK\
+ , fastir vextir 3\,00%. ISIN: IS0000021251. Greiðslufyrirkomulag fer efti
+ r skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-in
+ formation-november-2026.pdf\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur þe
+ gar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmálum
+  þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-eur-xs2788435050-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20340321
+DTEND;VALUE=DATE:20340322
+SUMMARY:Ríkissjóður – Gjalddagi evruskuldabréfs 3\,5% (2034)
+DESCRIPTION:Samningsbundinn gjalddagi 21.3.2034 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Skuldabréf ríkissjóðs í EU
+ R\, ISIN: XS2788435050. Fastir vextir 3\,5%.\nHeimild: https://lanamal.is/
+ asset/14011/market-information-november-2026.pdf\n\n───────
+ ─────────\nÚTSKÝRING – Hvað þýðir þetta?\nGjald
+ dagi er sá dagur þegar höfuðstóll skuldabréfsins kemur til greiðslu
+  samkvæmt skilmálum þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-riks-34-1016-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20341016
+DTEND;VALUE=DATE:20341017
+SUMMARY:RIKS 34 1016 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 16.10.2034 samkvæmt markaðsupplýsi
+ ngum Lánamála ríkisins (nóvember 2026). Verðtryggt ríkisbréf í ISK
+ \, fastir vextir 3\,50%. ISIN: IS0000037737. Greiðslufyrirkomulag fer eft
+ ir skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-i
+ nformation-november-2026.pdf\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur þe
+ gar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmálum
+  þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-rikb-35-0917-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20350917
+DTEND;VALUE=DATE:20350918
+SUMMARY:RIKB 35 0917 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 17.9.2035 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Óverðtryggt ríkisbréf í IS
+ K\, fastir vextir 7\,00%. ISIN: IS0000035574. Greiðslufyrirkomulag fer ef
+ tir skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-
+ information-november-2026.pdf\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur 
+ þegar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmá
+ lum þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-riks-36-0815-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20360815
+DTEND;VALUE=DATE:20360816
+SUMMARY:RIKS 36 0815 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 15.8.2036 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Verðtryggt ríkisbréf í ISK\
+ , fastir vextir 3\,50%. ISIN: IS0000037729. Greiðslufyrirkomulag fer efti
+ r skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-in
+ formation-november-2026.pdf\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur þe
+ gar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmálum
+  þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-riks-37-0115-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20370115
+DTEND;VALUE=DATE:20370116
+SUMMARY:RIKS 37 0115 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 15.1.2037 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Verðtryggt ríkisbréf í ISK\
+ , fastir vextir 1\,00%. ISIN: IS0000033793. Greiðslufyrirkomulag fer efti
+ r skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-in
+ formation-november-2026.pdf\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur þe
+ gar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmálum
+  þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-rikb-38-0215-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20380215
+DTEND;VALUE=DATE:20380216
+SUMMARY:RIKB 38 0215 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 15.2.2038 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Óverðtryggt ríkisbréf í IS
+ K\, fastir vextir 6\,50%. ISIN: IS0000037265. Greiðslufyrirkomulag fer ef
+ tir skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-
+ information-november-2026.pdf\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur 
+ þegar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmá
+ lum þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-riks-39-1115-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20391115
+DTEND;VALUE=DATE:20391116
+SUMMARY:RIKS 39 1115 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 15.11.2039 samkvæmt markaðsupplýsi
+ ngum Lánamála ríkisins (nóvember 2026). Verðtryggt ríkisbréf í ISK
+ \, fastir vextir 3\,50%. ISIN: IS0000037745. Greiðslufyrirkomulag fer eft
+ ir skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-i
+ nformation-november-2026.pdf\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur þe
+ gar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmálum
+  þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-riks-41-0815-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20410815
+DTEND;VALUE=DATE:20410816
+SUMMARY:RIKS 41 0815 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 15.8.2041 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Verðtryggt ríkisbréf í ISK\
+ , fastir vextir 3\,50%. ISIN: IS0000037760. Greiðslufyrirkomulag fer efti
+ r skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-in
+ formation-november-2026.pdf\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur þe
+ gar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmálum
+  þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-rikb-42-0217-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20420217
+DTEND;VALUE=DATE:20420218
+SUMMARY:RIKB 42 0217 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 17.2.2042 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Óverðtryggt ríkisbréf í IS
+ K\, fastir vextir 4\,50%. ISIN: IS0000033884. Greiðslufyrirkomulag fer ef
+ tir skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-
+ information-november-2026.pdf\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur 
+ þegar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmá
+ lum þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-riks-44-1017-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20441017
+DTEND;VALUE=DATE:20441018
+SUMMARY:RIKS 44 1017 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 17.10.2044 samkvæmt markaðsupplýsi
+ ngum Lánamála ríkisins (nóvember 2026). Verðtryggt ríkisbréf í ISK
+ \, fastir vextir 3\,50%. ISIN: IS0000037778. Greiðslufyrirkomulag fer eft
+ ir skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-i
+ nformation-november-2026.pdf\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur þe
+ gar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmálum
+  þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-riks-47-1115-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20471115
+DTEND;VALUE=DATE:20471116
+SUMMARY:RIKS 47 1115 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 15.11.2047 samkvæmt markaðsupplýsi
+ ngum Lánamála ríkisins (nóvember 2026). Verðtryggt ríkisbréf í ISK
+ \, fastir vextir 3\,50%. ISIN: IS0000037786. Greiðslufyrirkomulag fer eft
+ ir skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-i
+ nformation-november-2026.pdf\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur þe
+ gar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmálum
+  þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-riks-50-0915-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20500915
+DTEND;VALUE=DATE:20500916
+SUMMARY:RIKS 50 0915 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 15.9.2050 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Verðtryggt ríkisbréf í ISK\
+ , fastir vextir 3\,50%. ISIN: IS0000037794. Greiðslufyrirkomulag fer efti
+ r skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-in
+ formation-november-2026.pdf\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur þe
+ gar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmálum
+  þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

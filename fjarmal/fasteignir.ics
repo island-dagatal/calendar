@@ -23,6 +23,40 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hms-hlutdeildarlan-2026@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:HMS – Hlutdeildarlán á árinu 2026
+DESCRIPTION:Birting á vegum HMS samkvæmt opinberri útgáfuáætlun. Nák
+ væmur birtingartími hefur ekki verið tilgreindur.\nHeimild: https://hms
+ .is/utgafuaaetlun\n\n────────────────\nÚT
+ SKÝRING – Hvað þýðir þetta?\nHlutdeildarlán eru stuðningsúrræ
+ ði við kaup á íbúðarhúsnæði fyrir þá sem uppfylla skilyrði. HM
+ S birtir upplýsingar um notkun úrræðisins.
+URL:https://hms.is/utgafuaaetlun
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-skraning-loda-2026@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:HMS – Skráning lóða árið 2026
+DESCRIPTION:Birting á vegum HMS samkvæmt opinberri útgáfuáætlun. Nák
+ væmur birtingartími hefur ekki verið tilgreindur.\nHeimild: https://hms
+ .is/utgafuaaetlun\n\n────────────────\nÚT
+ SKÝRING – Hvað þýðir þetta?\nSkráning lóða í fasteignaskrá ve
+ itir upplýsingar um lóðir og skráningu þeirra\, sem nýtast við yfir
+ sýn yfir fasteignamarkað og uppbyggingu.
+URL:https://hms.is/utgafuaaetlun
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hms-price-2027-01@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1

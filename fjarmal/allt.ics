@@ -85,8 +85,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kaldvik-egm-20261231@fjarmal.island-dagatal
-DTSTAMP:20261230T144418Z
-SEQUENCE:0
+DTSTAMP:20270101T144332Z
+SEQUENCE:1
 DTSTART:20261231T080000Z
 SUMMARY:Kaldvík – Aukahluthafafundur
 DESCRIPTION:Aukahluthafundur 31. desember 2026 kl. 09:00 að miðevrópskum
@@ -94,12 +94,18 @@ DESCRIPTION:Aukahluthafundur 31. desember 2026 kl. 09:00 að miðevrópskum
  r m.a. samþykki fyrir útgáfu 1.233.124.300 nýrra hluta í skilyrtu lok
  uðu útboði og tillaga um heimild til viðbótarútboðs á allt að 42\
  ,5 milljónum hluta. Skráningar- og umboðseyðublað og leiðbeiningar f
- yrir hluthafa í fundargögnum félagsins.\nHeimildir: https://www.kaldvik
- .is/is/investors/aukahluthafafundur-31-desember-2026\nhttps://www.kaldvik.
- is/is/news/aukahluthafafundur-31-desember-2026\nhttps://oam.is/view/477664
- ?lang=en\n\n────────────────\nÚTSKÝRING 
- – Hvað þýðir þetta?\nAukahluthafafundur er formlegur hluthafafundur
-  utan reglulegs aðalfundar til að fjalla um þau mál sem boðuð eru.
+ yrir hluthafa í fundargögnum félagsins.\n\nNiðurstaða 31. desember 20
+ 26: Fundurinn samþykkti allar tillögur stjórnar á dagskrá\, þ.m.t. 
+ útgáfu nýrra hluta gegn reiðufé og með umbreytingu skulda í hlutaf
+ é\, auk heimildar til mögulegs viðbótarútboðs. Einnig var samþykkt 
+ kjör nýrra stjórnarmanna og breyting á samþykktum félagsins.\nHeimil
+ dir: https://www.kaldvik.is/is/investors/aukahluthafafundur-31-desember-20
+ 26\nhttps://www.kaldvik.is/is/news/aukahluthafafundur-31-desember-2026\nht
+ tps://oam.is/view/477664?lang=en\nhttps://view.news.eu.nasdaq.com/view?id=
+ b5c807d309db6b693509c1b7c20024699&lang=en&src=listed\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nAu
+ kahluthafafundur er formlegur hluthafafundur utan reglulegs aðalfundar ti
+ l að fjalla um þau mál sem boðuð eru.
 URL:https://www.kaldvik.is/is/investors/aukahluthafafundur-31-desember-2026
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -121,41 +127,85 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kaldvik-private-placement-settlement-20270105@fjarmal.island-dagatal
-DTSTAMP:20261230T144418Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-SUMMARY:Kaldvík – Áætlað uppgjör hlutafjárútboðs
-DESCRIPTION:Í tilkynningu 16. desember 2026 er gert ráð fyrir afhendingu
-  og greiðslu nýrra hluta í lokuðu útboði um 5. janúar 2027\, með f
- yrirvara um skilyrði útboðsins\, samþykki aukahluthafafundar og aðrar
-  nauðsynlegar ráðstafanir. Útboðsgengi 1\,00 NOK á hlut\; hlutar veg
- na skuldabreytingar Austur eru undanskildir þessu uppgjöri. Dagsetning e
- r áætluð\, ekki endanlega staðfest.\nHeimildir: https://view.news.eu.n
- asdaq.com/view?id=baac45d874b9645236cc25f10b4cdef79&lang=en&src=listed\nht
- tps://oam.is/view/477664?lang=en\n\n────────────
- ────\nÚTSKÝRING – Hvað þýðir þetta?\nUppgjör hlutafjár
- útboðs er afhending nýrra hluta gegn greiðslu samkvæmt skilmálum út
- boðs. Lokað útboð er ekki almenn áskrift.
+DTSTAMP:20270101T144332Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Kaldvík – Áætluð afhending hluta í lokuðu útboði
+DESCRIPTION:Í nýjustu tilkynningu 31. desember 2026 er gert ráð fyrir a
+ fhendingu nýrra hluta um 4. janúar 2027\, með fyrirvara um skráningu h
+ lutafjárhækkunar hjá norsku fyrirtækjaskránni. Aukahluthafafundur sam
+ þykkti útgáfuna 31. desember. Í fyrri tilkynningu 16. desember 2026 va
+ r afhending gegn greiðslu áætluð um 5. janúar 2027 og hlutar vegna sk
+ uldabreytingar Austur undanskildir því greiðsluuppgjöri. Nýja afhendi
+ ngardagsetningin er áætluð\; endanlegur greiðslu- eða uppgjörsdagur 
+ er ekki sérstaklega staðfestur í nýjustu tilkynningu. Útboðsgengi 1\
+ ,00 NOK á hlut.\nHeimildir: https://view.news.eu.nasdaq.com/view?id=baac4
+ 5d874b9645236cc25f10b4cdef79&lang=en&src=listed\nhttps://oam.is/view/47766
+ 4?lang=en\nhttps://view.news.eu.nasdaq.com/view?id=b5c807d309db6b693509c1b
+ 7c20024699&lang=en&src=listed\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nUppgjör hlutafjárútb
+ oðs er afhending nýrra hluta gegn greiðslu samkvæmt skilmálum útboð
+ s. Lokað útboð er ekki almenn áskrift.
 URL:https://view.news.eu.nasdaq.com/view?id=baac45d874b9645236cc25f10b4cdef
  79&lang=en&src=listed
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hms-hlutdeildarlan-2026@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:HMS – Hlutdeildarlán á árinu 2026
+DESCRIPTION:Birting á vegum HMS samkvæmt opinberri útgáfuáætlun. Nák
+ væmur birtingartími hefur ekki verið tilgreindur.\nHeimild: https://hms
+ .is/utgafuaaetlun\n\n────────────────\nÚT
+ SKÝRING – Hvað þýðir þetta?\nHlutdeildarlán eru stuðningsúrræ
+ ði við kaup á íbúðarhúsnæði fyrir þá sem uppfylla skilyrði. HM
+ S birtir upplýsingar um notkun úrræðisins.
+URL:https://hms.is/utgafuaaetlun
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hms-skraning-loda-2026@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:HMS – Skráning lóða árið 2026
+DESCRIPTION:Birting á vegum HMS samkvæmt opinberri útgáfuáætlun. Nák
+ væmur birtingartími hefur ekki verið tilgreindur.\nHeimild: https://hms
+ .is/utgafuaaetlun\n\n────────────────\nÚT
+ SKÝRING – Hvað þýðir þetta?\nSkráning lóða í fasteignaskrá ve
+ itir upplýsingar um lóðir og skráningu þeirra\, sem nýtast við yfir
+ sýn yfir fasteignamarkað og uppbyggingu.
+URL:https://hms.is/utgafuaaetlun
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gdm-bond-1-2027-01@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20270101T144332Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
- r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar\n\n────────────────\
- nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
- fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
- lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
- tirspurn og ávöxtunarkröfu.
+ r útboð. Getur breyst.\n\nÁrsfjórðungsáætlun 30. desember 2026: Á
+ ætlað er að bjóða ríkisbréf til sölu fyrir 50–80 ma.kr. á fjór
+ ðungnum\, m.a. fyrirhugaða nýja flokka með gjalddaga 2030 og 2031 og f
+ rekari útgáfu RIKS 39 1115. Skiptiútboð RIKB 27 0415 halda áfram. Fj
+ árhæðin er fyrir fjórðunginn\, ekki þetta tiltekna útboð\; flokkar
+  og skilmálar tilkynntir tveimur virkum dögum fyrir útboð.\nHeimildir:
+  https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar\nhttps://www
+ .lanamal.is/asset/14028/1.arsfj.aaetlun-2027.pdf\n\n───────
+ ─────────\nÚTSKÝRING – Hvað þýðir þetta?\nRíki
+ sbréf eru skuldabréf útgefin af ríkissjóði. Í útboði geta hæfir 
+ markaðsaðilar lagt fram tilboð samkvæmt útboðsskilmálum. Niðurstö
+ ður gefa upplýsingar um eftirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -306,6 +356,27 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:rikv-27-0120-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:RIKV 27 0120 – Gjalddagi ríkisvíxils
+DESCRIPTION:Samningsbundinn gjalddagi 20.1.2027 samkvæmt Lánamálum ríki
+ sins. ISIN: IS0000039501. Útistandandi nafnverð 31. október 2026: 37\,6
+  ma.kr.\nHeimildir: https://lanamal.is/asset/14011/market-information-nove
+ mber-2026.pdf\nhttps://lanamal.is/EN/treasury-securities/treasury-bills/na
+ nar/12261/treasury-bill-auction-announcement-rikv-27-0120-rikv-27-0721\nht
+ tps://www.lanamal.is/EN/treasury-securities/treasury-bills/nanar/12272/auc
+ tion-result-of-treasury-bills-rikv-27-0120-rikv-27-0721\n\n─────
+ ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
+ nÁ gjalddaga ríkisvíxils kemur nafnverð víxilsins til greiðslu samkv
+ æmt skilmálum hans.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hms-rent-2027-01@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -342,18 +413,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-2-2027-01@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20270101T144332Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
- r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar\n\n────────────────\
- nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
- fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
- lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
- tirspurn og ávöxtunarkröfu.
+ r útboð. Getur breyst.\n\nÁrsfjórðungsáætlun 30. desember 2026: Á
+ ætlað er að bjóða ríkisbréf til sölu fyrir 50–80 ma.kr. á fjór
+ ðungnum\, m.a. fyrirhugaða nýja flokka með gjalddaga 2030 og 2031 og f
+ rekari útgáfu RIKS 39 1115. Skiptiútboð RIKB 27 0415 halda áfram. Fj
+ árhæðin er fyrir fjórðunginn\, ekki þetta tiltekna útboð\; flokkar
+  og skilmálar tilkynntir tveimur virkum dögum fyrir útboð.\nHeimildir:
+  https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar\nhttps://www
+ .lanamal.is/asset/14028/1.arsfj.aaetlun-2027.pdf\n\n───────
+ ─────────\nÚTSKÝRING – Hvað þýðir þetta?\nRíki
+ sbréf eru skuldabréf útgefin af ríkissjóði. Í útboði geta hæfir 
+ markaðsaðilar lagt fram tilboð samkvæmt útboðsskilmálum. Niðurstö
+ ður gefa upplýsingar um eftirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -686,18 +763,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-1-2027-02@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20270101T144332Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
- r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar\n\n────────────────\
- nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
- fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
- lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
- tirspurn og ávöxtunarkröfu.
+ r útboð. Getur breyst.\n\nÁrsfjórðungsáætlun 30. desember 2026: Á
+ ætlað er að bjóða ríkisbréf til sölu fyrir 50–80 ma.kr. á fjór
+ ðungnum\, m.a. fyrirhugaða nýja flokka með gjalddaga 2030 og 2031 og f
+ rekari útgáfu RIKS 39 1115. Skiptiútboð RIKB 27 0415 halda áfram. Fj
+ árhæðin er fyrir fjórðunginn\, ekki þetta tiltekna útboð\; flokkar
+  og skilmálar tilkynntir tveimur virkum dögum fyrir útboð.\nHeimildir:
+  https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar\nhttps://www
+ .lanamal.is/asset/14028/1.arsfj.aaetlun-2027.pdf\n\n───────
+ ─────────\nÚTSKÝRING – Hvað þýðir þetta?\nRíki
+ sbréf eru skuldabréf útgefin af ríkissjóði. Í útboði geta hæfir 
+ markaðsaðilar lagt fram tilboð samkvæmt útboðsskilmálum. Niðurstö
+ ður gefa upplýsingar um eftirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -923,20 +1006,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:skel-h2-2026@fjarmal.island-dagatal
-DTSTAMP:20261230T144418Z
-SEQUENCE:2
+DTSTAMP:20270101T144332Z
+SEQUENCE:3
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
-SUMMARY:Skel – Uppgjör (2. árshelmingur 2026)
+SUMMARY:Skel – Ársuppgjör og uppgjör 2. árshelmings 2026
 DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
   Dagsetning getur breyst. Birting eftir lokun markaðar. AKKUR er einnig t
- il hliðsjónar.\nHeimildir: https://skel.is/fjarfestar/fjarhagsdagatal\nh
- ttps://www.akkur.net/is/dagatal\n\n─────────────
- ───\nÚTSKÝRING – Hvað þýðir þetta?\nÁrshlutauppgjör veiti
- r upplýsingar um afkomu og fjárhagsstöðu félagsins á tilteknu tímab
- ili. Það hjálpar til við að bera rekstur saman við fyrri tímabil og
-  meta þróun tekna\, hagnaðar\, skulda og sjóðstreymis eftir því sem
-  birt er.
+ il hliðsjónar.\n\nÍ opinberu fjárhagsdagatalinu kemur fram að bæði 
+ ársuppgjör 2026 og uppgjör seinni hluta ársins verði birt sama dag.\n
+ Heimildir: https://skel.is/fjarfestar/fjarhagsdagatal\nhttps://www.akkur.n
+ et/is/dagatal\n\n────────────────\nÚTSKÝ
+ RING – Hvað þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar um 
+ afkomu og fjárhagsstöðu félagsins á tilteknu tímabili. Það hjálpa
+ r til við að bera rekstur saman við fyrri tímabil og meta þróun tekn
+ a\, hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://skel.is/fjarfestar/fjarhagsdagatal
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1216,18 +1300,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-2-2027-02@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20270101T144332Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
- r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar\n\n────────────────\
- nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
- fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
- lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
- tirspurn og ávöxtunarkröfu.
+ r útboð. Getur breyst.\n\nÁrsfjórðungsáætlun 30. desember 2026: Á
+ ætlað er að bjóða ríkisbréf til sölu fyrir 50–80 ma.kr. á fjór
+ ðungnum\, m.a. fyrirhugaða nýja flokka með gjalddaga 2030 og 2031 og f
+ rekari útgáfu RIKS 39 1115. Skiptiútboð RIKB 27 0415 halda áfram. Fj
+ árhæðin er fyrir fjórðunginn\, ekki þetta tiltekna útboð\; flokkar
+  og skilmálar tilkynntir tveimur virkum dögum fyrir útboð.\nHeimildir:
+  https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar\nhttps://www
+ .lanamal.is/asset/14028/1.arsfj.aaetlun-2027.pdf\n\n───────
+ ─────────\nÚTSKÝRING – Hvað þýðir þetta?\nRíki
+ sbréf eru skuldabréf útgefin af ríkissjóði. Í útboði geta hæfir 
+ markaðsaðilar lagt fram tilboð samkvæmt útboðsskilmálum. Niðurstö
+ ður gefa upplýsingar um eftirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -1682,18 +1772,24 @@ LOCATION:Harpa\, Austurbakki 2\, 101 Reykjavík\, Ísland
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-1-2027-03@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20270101T144332Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
- r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar\n\n────────────────\
- nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
- fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
- lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
- tirspurn og ávöxtunarkröfu.
+ r útboð. Getur breyst.\n\nÁrsfjórðungsáætlun 30. desember 2026: Á
+ ætlað er að bjóða ríkisbréf til sölu fyrir 50–80 ma.kr. á fjór
+ ðungnum\, m.a. fyrirhugaða nýja flokka með gjalddaga 2030 og 2031 og f
+ rekari útgáfu RIKS 39 1115. Skiptiútboð RIKB 27 0415 halda áfram. Fj
+ árhæðin er fyrir fjórðunginn\, ekki þetta tiltekna útboð\; flokkar
+  og skilmálar tilkynntir tveimur virkum dögum fyrir útboð.\nHeimildir:
+  https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar\nhttps://www
+ .lanamal.is/asset/14028/1.arsfj.aaetlun-2027.pdf\n\n───────
+ ─────────\nÚTSKÝRING – Hvað þýðir þetta?\nRíki
+ sbréf eru skuldabréf útgefin af ríkissjóði. Í útboði geta hæfir 
+ markaðsaðilar lagt fram tilboð samkvæmt útboðsskilmálum. Niðurstö
+ ður gefa upplýsingar um eftirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -2240,6 +2336,25 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:isf-fy2026@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Ísfélag – Ársuppgjör 2026
+DESCRIPTION:Dagsetning samkvæmt opinberu fjárhagsdagatali útgefanda\; ge
+ tur breyst.\nHeimild: https://view.news.eu.nasdaq.com/view?id=ba9a8bc3d059
+ 3c5cd1f2804188ea5f1ae&lang=is&src=listed\n\n──────────
+ ──────\nÚTSKÝRING – Hvað þýðir þetta?\nÍ ársuppgjö
+ ri eru birtar upplýsingar um rekstur og fjárhagsstöðu félags á liðn
+ u reikningsári. Arðstillaga kann að fylgja en er ekki staðfest greiðs
+ la.
+URL:https://view.news.eu.nasdaq.com/view?id=ba9a8bc3d0593c5cd1f2804188ea5f1
+ ae&lang=is&src=listed
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:kald-agm-2027@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -2280,18 +2395,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-bond-2-2027-03@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20270101T144332Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Lánamál ríkisins – Útboð ríkisbréfa
 DESCRIPTION:Fyrirhuguð dagsetning\; útboðstilkynning birt á Nasdaq fyri
- r útboð. Getur breyst.\nHeimild: https://www.lanamal.is/EN/news/gdm-cale
- ndar/auction-calendar\n\n────────────────\
- nÚTSKÝRING – Hvað þýðir þetta?\nRíkisbréf eru skuldabréf útge
- fin af ríkissjóði. Í útboði geta hæfir markaðsaðilar lagt fram ti
- lboð samkvæmt útboðsskilmálum. Niðurstöður gefa upplýsingar um ef
- tirspurn og ávöxtunarkröfu.
+ r útboð. Getur breyst.\n\nÁrsfjórðungsáætlun 30. desember 2026: Á
+ ætlað er að bjóða ríkisbréf til sölu fyrir 50–80 ma.kr. á fjór
+ ðungnum\, m.a. fyrirhugaða nýja flokka með gjalddaga 2030 og 2031 og f
+ rekari útgáfu RIKS 39 1115. Skiptiútboð RIKB 27 0415 halda áfram. Fj
+ árhæðin er fyrir fjórðunginn\, ekki þetta tiltekna útboð\; flokkar
+  og skilmálar tilkynntir tveimur virkum dögum fyrir útboð.\nHeimildir:
+  https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar\nhttps://www
+ .lanamal.is/asset/14028/1.arsfj.aaetlun-2027.pdf\n\n───────
+ ─────────\nÚTSKÝRING – Hvað þýðir þetta?\nRíki
+ sbréf eru skuldabréf útgefin af ríkissjóði. Í útboði geta hæfir 
+ markaðsaðilar lagt fram tilboð samkvæmt útboðsskilmálum. Niðurstö
+ ður gefa upplýsingar um eftirspurn og ávöxtunarkröfu.
 URL:https://www.lanamal.is/EN/news/gdm-calendar/auction-calendar
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -2641,6 +2762,25 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:isf-agm-2027@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Ísfélag – Aðalfundur 2027
+DESCRIPTION:Dagsetning samkvæmt opinberu fjárhagsdagatali útgefanda\; ge
+ tur breyst.\nHeimild: https://view.news.eu.nasdaq.com/view?id=ba9a8bc3d059
+ 3c5cd1f2804188ea5f1ae&lang=is&src=listed\n\n──────────
+ ──────\nÚTSKÝRING – Hvað þýðir þetta?\nAðalfundur er
+  formlegur fundur hluthafa þar sem meðal annars er fjallað um ársreikn
+ ing\, stjórnarkjör og ráðstöfun hagnaðar. Fundardagur einn staðfest
+ ir ekki arðgreiðslu.
+URL:https://view.news.eu.nasdaq.com/view?id=ba9a8bc3d0593c5cd1f2804188ea5f1
+ ae&lang=is&src=listed
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cbi-pensions-2027-02@fjarmal.island-dagatal
 DTSTAMP:20261230T144418Z
 SEQUENCE:0
@@ -2700,17 +2840,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdm-rikb-27-0415-maturity@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20270101T144332Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:RIKB 27 0415 – Gjalddagi ríkisbréfs
-DESCRIPTION:Gjalddagi og lokagreiðsla samkvæmt útgáfulýsingu.\nHeimild
- : https://www.lanamal.is/asset/13558/description-of-treasury-bond-rikb-27-
- 0415.pdf\n\n────────────────\nÚTSKÝRING 
- – Hvað þýðir þetta?\nGjalddagi er sá dagur þegar höfuðstóll sk
- uldabréfsins kemur til greiðslu samkvæmt skilmálum þess\, ásamt öð
- rum greiðslum ef við á.
+DESCRIPTION:Gjalddagi og lokagreiðsla samkvæmt útgáfulýsingu.\n\nSamkv
+ æmt ársáætlun sem birt var 30. desember 2026 er nafnvirði flokksins 1
+ 08\,9 ma.kr. og stefnt að áframhaldandi skiptiútboðum á fyrsta ársfj
+ órðungi.\nHeimildir: https://www.lanamal.is/asset/13558/description-of-t
+ reasury-bond-rikb-27-0415.pdf\nhttps://www.lanamal.is/asset/14029/arsaaetl
+ un-2027.pdf\nhttps://www.lanamal.is/asset/14028/1.arsfj.aaetlun-2027.pdf\n
+ \n────────────────\nÚTSKÝRING – Hvað 
+ þýðir þetta?\nGjalddagi er sá dagur þegar höfuðstóll skuldabréfs
+ ins kemur til greiðslu samkvæmt skilmálum þess\, ásamt öðrum greið
+ slum ef við á.
 URL:https://www.lanamal.is/asset/13558/description-of-treasury-bond-rikb-27
  -0415.pdf
 STATUS:CONFIRMED
@@ -3027,6 +3171,22 @@ DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
  álpar til við að bera rekstur saman við fyrri tímabil og meta þróun
   tekna\, hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.blaalonidhf.is/en/investors/fjarhagsupplysingar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skagi-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Skagi – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Dagsetning samkvæmt opinberu fjárhagsdagatali útgefanda\; ge
+ tur breyst.\nHeimild: https://skagi.is/fjarhagsdagatal\n\n─────
+ ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
+ nÁrshlutauppgjör lýsir rekstri og fjárhagsstöðu félags á tilteknu 
+ tímabili og auðveldar samanburð við fyrri tímabil.
+URL:https://skagi.is/fjarhagsdagatal
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3498,18 +3658,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kald-q1-2027-trading@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20270101T144332Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:Kaldalón – Rekstraruppfærsla (1. ársfj. 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nRe
- kstraruppfærsla veitir upplýsingar um framvindu rekstrar og valda rekstr
- arvísa. Hún er ekki endilega fullbúinn árshlutareikningur og getur haf
- t takmarkaðra umfang en hefðbundið fjárhagsuppgjör.
+ tgefanda.\n\nÚtgefandi hefur birt tilkynningu um fjárhagsdagatal 2027 og
+  tilgreinir birtingu eftir lokun markaða. Viðhengið með nákvæmum dag
+ setningum var ekki aðgengilegt við yfirferð\; dagsetningin er áfram ó
+ staðfest í frumheimild.\nHeimildir: https://www.akkur.net/is/dagatal\nht
+ tps://view.news.eu.nasdaq.com/view?id=b90e33014fa02ab97d3e3aa09eebd0790&la
+ ng=en&src=listed\n\n────────────────\nÚTS
+ KÝRING – Hvað þýðir þetta?\nRekstraruppfærsla veitir upplýsingar
+  um framvindu rekstrar og valda rekstrarvísa. Hún er ekki endilega fullb
+ úinn árshlutareikningur og getur haft takmarkaðra umfang en hefðbundi
+ ð fjárhagsuppgjör.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -3977,6 +4142,24 @@ DESCRIPTION:Dagsetning samkvæmt fjárhagsdagatali útgefanda. Birting efti
  un tekna\, hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.globenewswire.com/news-release/2026/12/21/3425533/0/is/hamp
  i%C3%B0jan-hf-fj%C3%A1rhagsdagatal-2027.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isf-q1-2027@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Ísfélag – Uppgjör (1. ársfj. 2027)
+DESCRIPTION:Dagsetning samkvæmt opinberu fjárhagsdagatali útgefanda\; ge
+ tur breyst.\nHeimild: https://view.news.eu.nasdaq.com/view?id=ba9a8bc3d059
+ 3c5cd1f2804188ea5f1ae&lang=is&src=listed\n\n──────────
+ ──────\nÚTSKÝRING – Hvað þýðir þetta?\nÁrshlutauppgj
+ ör lýsir rekstri og fjárhagsstöðu félags á tilteknu tímabili og au
+ ðveldar samanburð við fyrri tímabil.
+URL:https://view.news.eu.nasdaq.com/view?id=ba9a8bc3d0593c5cd1f2804188ea5f1
+ ae&lang=is&src=listed
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4630,6 +4813,26 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:gdm-eur-xs2852055651-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Ríkissjóður – Gjalddagi evruskuldabréfs 3\,4% (2027)
+DESCRIPTION:Samningsbundinn gjalddagi 28.6.2027 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Skuldabréf ríkissjóðs í EU
+ R\, ISIN: XS2852055651. Fastir vextir 3\,4%. Í ársáætlun 2027 kemur fr
+ am að útgáfan á gjalddaga í júní nemi 50 milljónum evra.\nHeimildi
+ r: https://lanamal.is/asset/14011/market-information-november-2026.pdf\nht
+ tps://www.lanamal.is/asset/14029/arsaaetlun-2027.pdf\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nGj
+ alddagi er sá dagur þegar höfuðstóll skuldabréfsins kemur til greið
+ slu samkvæmt skilmálum þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hag-household-income-2027-q1@fjarmal.island-dagatal
 DTSTAMP:20261230T144418Z
 SEQUENCE:0
@@ -4772,6 +4975,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:skagi-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Skagi – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Dagsetning samkvæmt opinberu fjárhagsdagatali útgefanda\; ge
+ tur breyst.\nHeimild: https://skagi.is/fjarhagsdagatal\n\n─────
+ ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
+ nÁrshlutauppgjör lýsir rekstri og fjárhagsstöðu félags á tilteknu 
+ tímabili og auðveldar samanburð við fyrri tímabil.
+URL:https://skagi.is/fjarhagsdagatal
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cbi-fx-transactions-2027-06@fjarmal.island-dagatal
 DTSTAMP:20261230T144418Z
 SEQUENCE:0
@@ -4839,6 +5058,27 @@ DESCRIPTION:Áætluð dagsetning samkvæmt birtingarreglu HMS (þriðji þr
   en segir ekki til um nákvæmt verð einstakrar eignar.
 URL:https://hms.is/frettir/breyttur-birtingartimi-visitalna-hms
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rikv-27-0721-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:RIKV 27 0721 – Gjalddagi ríkisvíxils
+DESCRIPTION:Samningsbundinn gjalddagi 21.7.2027 samkvæmt Lánamálum ríki
+ sins. ISIN: IS0000039741. Útistandandi nafnverð 31. október 2026: 12\,2
+  ma.kr.\nHeimildir: https://lanamal.is/asset/14011/market-information-nove
+ mber-2026.pdf\nhttps://lanamal.is/EN/treasury-securities/treasury-bills/na
+ nar/12261/treasury-bill-auction-announcement-rikv-27-0120-rikv-27-0721\nht
+ tps://www.lanamal.is/EN/treasury-securities/treasury-bills/nanar/12272/auc
+ tion-result-of-treasury-bills-rikv-27-0120-rikv-27-0721\n\n─────
+ ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
+ nÁ gjalddaga ríkisvíxils kemur nafnverð víxilsins til greiðslu samkv
+ æmt skilmálum hans.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5287,6 +5527,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:skel-h1-2027@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Skel – Uppgjör (1. árshelmingur 2027)
+DESCRIPTION:Dagsetning samkvæmt opinberu fjárhagsdagatali útgefanda\; ge
+ tur breyst. Birting eftir lokun markaða.\nHeimild: https://skel.is/fjarfe
+ star/fjarhagsdagatal\n\n────────────────\n
+ ÚTSKÝRING – Hvað þýðir þetta?\nÁrshlutauppgjör lýsir rekstri o
+ g fjárhagsstöðu félags á tilteknu tímabili og auðveldar samanburð 
+ við fyrri tímabil.
+URL:https://skel.is/fjarfestar/fjarhagsdagatal
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gdm-bill-2027-08@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -5617,19 +5874,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kald-h1-2027@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20270101T144332Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270824
 DTEND;VALUE=DATE:20270825
 SUMMARY:Kaldalón – Uppgjör (1. árshelmingur 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nÁ
- rshlutauppgjör veitir upplýsingar um afkomu og fjárhagsstöðu félagsi
- ns á tilteknu tímabili. Það hjálpar til við að bera rekstur saman v
- ið fyrri tímabil og meta þróun tekna\, hagnaðar\, skulda og sjóðstr
- eymis eftir því sem birt er.
+ tgefanda.\n\nÚtgefandi hefur birt tilkynningu um fjárhagsdagatal 2027 og
+  tilgreinir birtingu eftir lokun markaða. Viðhengið með nákvæmum dag
+ setningum var ekki aðgengilegt við yfirferð\; dagsetningin er áfram ó
+ staðfest í frumheimild.\nHeimildir: https://www.akkur.net/is/dagatal\nht
+ tps://view.news.eu.nasdaq.com/view?id=b90e33014fa02ab97d3e3aa09eebd0790&la
+ ng=en&src=listed\n\n────────────────\nÚTS
+ KÝRING – Hvað þýðir þetta?\nÁrshlutauppgjör veitir upplýsingar 
+ um afkomu og fjárhagsstöðu félagsins á tilteknu tímabili. Það hjá
+ lpar til við að bera rekstur saman við fyrri tímabil og meta þróun t
+ ekna\, hagnaðar\, skulda og sjóðstreymis eftir því sem birt er.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -5755,6 +6016,24 @@ DESCRIPTION:Birtingardagur samkvæmt opinberu fjárhagsdagatali útgefanda.
  ra rekstur saman við fyrri tímabil og meta þróun tekna\, hagnaðar\, s
  kulda og sjóðstreymis eftir því sem birt er.
 URL:https://icelandseafood.com/investors/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isf-q2-2027@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Ísfélag – Uppgjör (2. ársfj. 2027)
+DESCRIPTION:Dagsetning samkvæmt opinberu fjárhagsdagatali útgefanda\; ge
+ tur breyst.\nHeimild: https://view.news.eu.nasdaq.com/view?id=ba9a8bc3d059
+ 3c5cd1f2804188ea5f1ae&lang=is&src=listed\n\n──────────
+ ──────\nÚTSKÝRING – Hvað þýðir þetta?\nÁrshlutauppgj
+ ör lýsir rekstri og fjárhagsstöðu félags á tilteknu tímabili og au
+ ðveldar samanburð við fyrri tímabil.
+URL:https://view.news.eu.nasdaq.com/view?id=ba9a8bc3d0593c5cd1f2804188ea5f1
+ ae&lang=is&src=listed
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -6441,6 +6720,22 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:skagi-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Skagi – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Dagsetning samkvæmt opinberu fjárhagsdagatali útgefanda\; ge
+ tur breyst.\nHeimild: https://skagi.is/fjarhagsdagatal\n\n─────
+ ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
+ nÁrshlutauppgjör lýsir rekstri og fjárhagsstöðu félags á tilteknu 
+ tímabili og auðveldar samanburð við fyrri tímabil.
+URL:https://skagi.is/fjarhagsdagatal
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hms-rent-2027-10@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -7004,18 +7299,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kald-q3-2027-trading@fjarmal.island-dagatal
-DTSTAMP:20261226T074030Z
-SEQUENCE:1
+DTSTAMP:20270101T144332Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20271105
 DTEND;VALUE=DATE:20271106
 SUMMARY:Kaldalón – Rekstraruppfærsla (3. ársfj. 2027)
 DESCRIPTION:Fyrirhuguð birting samkvæmt uppgjörsdagatali AKKUR sem vísa
  r í tilkynningar félaganna. Dagsetning getur breyst\; staðfesta hjá ú
- tgefanda.\nHeimild: https://www.akkur.net/is/dagatal\n\n──────
- ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nRe
- kstraruppfærsla veitir upplýsingar um framvindu rekstrar og valda rekstr
- arvísa. Hún er ekki endilega fullbúinn árshlutareikningur og getur haf
- t takmarkaðra umfang en hefðbundið fjárhagsuppgjör.
+ tgefanda.\n\nÚtgefandi hefur birt tilkynningu um fjárhagsdagatal 2027 og
+  tilgreinir birtingu eftir lokun markaða. Viðhengið með nákvæmum dag
+ setningum var ekki aðgengilegt við yfirferð\; dagsetningin er áfram ó
+ staðfest í frumheimild.\nHeimildir: https://www.akkur.net/is/dagatal\nht
+ tps://view.news.eu.nasdaq.com/view?id=b90e33014fa02ab97d3e3aa09eebd0790&la
+ ng=en&src=listed\n\n────────────────\nÚTS
+ KÝRING – Hvað þýðir þetta?\nRekstraruppfærsla veitir upplýsingar
+  um framvindu rekstrar og valda rekstrarvísa. Hún er ekki endilega fullb
+ úinn árshlutareikningur og getur haft takmarkaðra umfang en hefðbundi
+ ð fjárhagsuppgjör.
 URL:https://www.akkur.net/is/dagatal
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -7452,6 +7752,24 @@ DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Hagstofu Íslands
  sa meðal annars atvinnuþátttöku\, fjölda starfandi og atvinnuleysi. 
  Þær gefa vísbendingar um stöðu og þróun vinnumarkaðarins.
 URL:https://hagstofa.is/utgafur/frettasafn/birtingaraaetlun/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isf-q3-2027@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Ísfélag – Uppgjör (3. ársfj. 2027)
+DESCRIPTION:Dagsetning samkvæmt opinberu fjárhagsdagatali útgefanda\; ge
+ tur breyst.\nHeimild: https://view.news.eu.nasdaq.com/view?id=ba9a8bc3d059
+ 3c5cd1f2804188ea5f1ae&lang=is&src=listed\n\n──────────
+ ──────\nÚTSKÝRING – Hvað þýðir þetta?\nÁrshlutauppgj
+ ör lýsir rekstri og fjárhagsstöðu félags á tilteknu tímabili og au
+ ðveldar samanburð við fyrri tímabil.
+URL:https://view.news.eu.nasdaq.com/view?id=ba9a8bc3d0593c5cd1f2804188ea5f1
+ ae&lang=is&src=listed
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -8122,6 +8440,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:skel-fy2027@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280210
+DTEND;VALUE=DATE:20280211
+SUMMARY:Skel – Ársuppgjör og uppgjör 2. árshelmings 2027
+DESCRIPTION:Dagsetning samkvæmt opinberu fjárhagsdagatali útgefanda\; ge
+ tur breyst. Birting eftir lokun markaða.\nHeimild: https://skel.is/fjarfe
+ star/fjarhagsdagatal\n\n────────────────\n
+ ÚTSKÝRING – Hvað þýðir þetta?\nÍ ársuppgjöri eru birtar upplý
+ singar um rekstur og fjárhagsstöðu félags á liðnu reikningsári. Ar
+ ðstillaga kann að fylgja en er ekki staðfest greiðsla.
+URL:https://skel.is/fjarfestar/fjarhagsdagatal
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:eik-q4-2027@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -8179,6 +8514,26 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:kald-fy2027@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280215
+DTEND;VALUE=DATE:20280216
+SUMMARY:Kaldalón – Ársuppgjör 2027
+DESCRIPTION:Áætluð dagsetning samkvæmt AKKUR\, sem vísar í fjárhagsd
+ agatal Kaldalóns. Útgefandi segir að fjárhagsupplýsingar verði birta
+ r eftir lokun markaða. Nákvæm dagsetning í viðhengi útgefanda hefur 
+ ekki fengist staðfest við yfirferð.\nHeimildir: https://www.akkur.net/i
+ s/dagatal\nhttps://view.news.eu.nasdaq.com/view?id=b90e33014fa02ab97d3e3aa
+ 09eebd0790&lang=en&src=listed\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nÍ ársuppgjöri eru bi
+ rtar upplýsingar um rekstur og fjárhagsstöðu félags á liðnu reiknin
+ gsári. Arðstillaga kann að fylgja en er ekki staðfest greiðsla.
+URL:https://www.akkur.net/is/dagatal
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cbi-fx-transactions-2028-01@fjarmal.island-dagatal
 DTSTAMP:20261230T144418Z
 SEQUENCE:0
@@ -8192,6 +8547,23 @@ DESCRIPTION:Birting samkvæmt opinberri birtingaráætlun Seðlabanka Ísla
  ósi á umsvif á gjaldeyrismarkaði og þróun viðskipta.
 URL:https://cb.is/news-and-publications/events/event/foreign-exchange-trans
  actions-2027-12-15
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skagi-fy2027@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280216
+DTEND;VALUE=DATE:20280217
+SUMMARY:Skagi – Ársuppgjör 2027
+DESCRIPTION:Dagsetning samkvæmt opinberu fjárhagsdagatali útgefanda\; ge
+ tur breyst.\nHeimild: https://skagi.is/fjarhagsdagatal\n\n─────
+ ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
+ nÍ ársuppgjöri eru birtar upplýsingar um rekstur og fjárhagsstöðu f
+ élags á liðnu reikningsári. Arðstillaga kann að fylgja en er ekki st
+ aðfest greiðsla.
+URL:https://skagi.is/fjarhagsdagatal
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -8500,6 +8872,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:skel-agm-2028@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280309
+DTEND;VALUE=DATE:20280310
+SUMMARY:Skel – Aðalfundur 2028
+DESCRIPTION:Dagsetning samkvæmt opinberu fjárhagsdagatali útgefanda\; ge
+ tur breyst.\nHeimild: https://skel.is/fjarfestar/fjarhagsdagatal\n\n──
+ ──────────────\nÚTSKÝRING – Hvað þýðir
+  þetta?\nAðalfundur er formlegur fundur hluthafa þar sem meðal annars 
+ er fjallað um ársreikning\, stjórnarkjör og ráðstöfun hagnaðar. Fu
+ ndardagur einn staðfestir ekki arðgreiðslu.
+URL:https://skel.is/fjarfestar/fjarhagsdagatal
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:reitir-agm-2028@fjarmal.island-dagatal
 DTSTAMP:20261226T074030Z
 SEQUENCE:1
@@ -8516,6 +8905,23 @@ DESCRIPTION:Fyrirhugaður viðburður samkvæmt fjárhagsdagatali útgefand
  ndarins\; fundardagurinn einn staðfestir ekki arðgreiðslu.
 URL:https://www.reitir.is/fjarfestar/fjarfestafrettir/2026/12/16/3422815/re
  itir-fj%C3%A1rhagsdagatal-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skagi-agm-2028@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280315
+DTEND;VALUE=DATE:20280316
+SUMMARY:Skagi – Aðalfundur 2028
+DESCRIPTION:Dagsetning samkvæmt opinberu fjárhagsdagatali útgefanda\; ge
+ tur breyst.\nHeimild: https://skagi.is/fjarhagsdagatal\n\n─────
+ ───────────\nÚTSKÝRING – Hvað þýðir þetta?\
+ nAðalfundur er formlegur fundur hluthafa þar sem meðal annars er fjalla
+ ð um ársreikning\, stjórnarkjör og ráðstöfun hagnaðar. Fundardagur
+  einn staðfestir ekki arðgreiðslu.
+URL:https://skagi.is/fjarhagsdagatal
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -8617,6 +9023,24 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:gdm-eur-xs2293755125-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280415
+DTEND;VALUE=DATE:20280416
+SUMMARY:Ríkissjóður – Gjalddagi evruskuldabréfs 0\,0% (2028)
+DESCRIPTION:Samningsbundinn gjalddagi 15.4.2028 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Skuldabréf ríkissjóðs í EU
+ R\, ISIN: XS2293755125. Fastir vextir 0\,0%.\nHeimild: https://lanamal.is/
+ asset/14011/market-information-november-2026.pdf\n\n───────
+ ─────────\nÚTSKÝRING – Hvað þýðir þetta?\nGjald
+ dagi er sá dagur þegar höfuðstóll skuldabréfsins kemur til greiðslu
+  samkvæmt skilmálum þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:kaldvik-annual-report-2027@fjarmal.island-dagatal
 DTSTAMP:20261230T144418Z
 SEQUENCE:0
@@ -8672,5 +9096,401 @@ URL:https://ritsyn.is/opnunarhof/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 LOCATION:Laugardalshöll\, Engjavegur 8\, Reykjavík\, Ísland
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-rikb-28-1115-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20281115
+DTEND;VALUE=DATE:20281116
+SUMMARY:RIKB 28 1115 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 15.11.2028 samkvæmt markaðsupplýsi
+ ngum Lánamála ríkisins (nóvember 2026). Óverðtryggt ríkisbréf í I
+ SK\, fastir vextir 5\,00%. ISIN: IS0000028249. Greiðslufyrirkomulag fer e
+ ftir skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market
+ -information-november-2026.pdf\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur 
+ þegar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmá
+ lum þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-rikb-29-0416-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20290416
+DTEND;VALUE=DATE:20290417
+SUMMARY:RIKB 29 0416 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 16.4.2029 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Óverðtryggt ríkisbréf í IS
+ K\, fastir vextir 7\,75%. ISIN: IS0000039121. Greiðslufyrirkomulag fer ef
+ tir skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-
+ information-november-2026.pdf\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur 
+ þegar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmá
+ lum þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-riks-29-0917-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20290917
+DTEND;VALUE=DATE:20290918
+SUMMARY:RIKS 29 0917 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 17.9.2029 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Verðtryggt ríkisbréf í ISK\
+ , fastir vextir 3\,50%. ISIN: IS0000037711. Greiðslufyrirkomulag fer efti
+ r skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-in
+ formation-november-2026.pdf\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur þe
+ gar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmálum
+  þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-eur-xs3081371554-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20300527
+DTEND;VALUE=DATE:20300528
+SUMMARY:Ríkissjóður – Gjalddagi evruskuldabréfs 2\,625% (2030)
+DESCRIPTION:Samningsbundinn gjalddagi 27.5.2030 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Skuldabréf ríkissjóðs í EU
+ R\, ISIN: XS3081371554. Fastir vextir 2\,625%.\nHeimild: https://lanamal.i
+ s/asset/14011/market-information-november-2026.pdf\n\n──────
+ ──────────\nÚTSKÝRING – Hvað þýðir þetta?\nGj
+ alddagi er sá dagur þegar höfuðstóll skuldabréfsins kemur til greið
+ slu samkvæmt skilmálum þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-riks-30-0701-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20300701
+DTEND;VALUE=DATE:20300702
+SUMMARY:RIKS 30 0701 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 1.7.2030 samkvæmt markaðsupplýsing
+ um Lánamála ríkisins (nóvember 2026). Verðtryggt ríkisbréf í ISK\,
+  fastir vextir 3\,25%. ISIN: IS0000020576. Greiðslufyrirkomulag fer eftir
+  skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-inf
+ ormation-november-2026.pdf\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur þe
+ gar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmálum
+  þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-rikb-31-0124-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20310124
+DTEND;VALUE=DATE:20310125
+SUMMARY:RIKB 31 0124 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 24.1.2031 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Óverðtryggt ríkisbréf í IS
+ K\, fastir vextir 6\,50%. ISIN: IS0000020386. Greiðslufyrirkomulag fer ef
+ tir skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-
+ information-november-2026.pdf\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur 
+ þegar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmá
+ lum þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-eur-xs3388350434-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20310527
+DTEND;VALUE=DATE:20310528
+SUMMARY:Ríkissjóður – Gjalddagi evruskuldabréfs 3\,25% (2031)
+DESCRIPTION:Samningsbundinn gjalddagi 27.5.2031 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Skuldabréf ríkissjóðs í EU
+ R\, ISIN: XS3388350434. Fastir vextir 3\,25%.\nHeimild: https://lanamal.is
+ /asset/14011/market-information-november-2026.pdf\n\n───────
+ ─────────\nÚTSKÝRING – Hvað þýðir þetta?\nGjald
+ dagi er sá dagur þegar höfuðstóll skuldabréfsins kemur til greiðslu
+  samkvæmt skilmálum þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-rikb-32-1015-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20321015
+DTEND;VALUE=DATE:20321016
+SUMMARY:RIKB 32 1015 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 15.10.2032 samkvæmt markaðsupplýsi
+ ngum Lánamála ríkisins (nóvember 2026). Óverðtryggt ríkisbréf í I
+ SK\, fastir vextir 7\,00%. ISIN: IS0000037752. Greiðslufyrirkomulag fer e
+ ftir skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market
+ -information-november-2026.pdf\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur 
+ þegar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmá
+ lum þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-riks-33-0321-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20330321
+DTEND;VALUE=DATE:20330322
+SUMMARY:RIKS 33 0321 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 21.3.2033 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Verðtryggt ríkisbréf í ISK\
+ , fastir vextir 3\,00%. ISIN: IS0000021251. Greiðslufyrirkomulag fer efti
+ r skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-in
+ formation-november-2026.pdf\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur þe
+ gar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmálum
+  þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-eur-xs2788435050-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20340321
+DTEND;VALUE=DATE:20340322
+SUMMARY:Ríkissjóður – Gjalddagi evruskuldabréfs 3\,5% (2034)
+DESCRIPTION:Samningsbundinn gjalddagi 21.3.2034 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Skuldabréf ríkissjóðs í EU
+ R\, ISIN: XS2788435050. Fastir vextir 3\,5%.\nHeimild: https://lanamal.is/
+ asset/14011/market-information-november-2026.pdf\n\n───────
+ ─────────\nÚTSKÝRING – Hvað þýðir þetta?\nGjald
+ dagi er sá dagur þegar höfuðstóll skuldabréfsins kemur til greiðslu
+  samkvæmt skilmálum þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-riks-34-1016-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20341016
+DTEND;VALUE=DATE:20341017
+SUMMARY:RIKS 34 1016 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 16.10.2034 samkvæmt markaðsupplýsi
+ ngum Lánamála ríkisins (nóvember 2026). Verðtryggt ríkisbréf í ISK
+ \, fastir vextir 3\,50%. ISIN: IS0000037737. Greiðslufyrirkomulag fer eft
+ ir skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-i
+ nformation-november-2026.pdf\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur þe
+ gar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmálum
+  þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-rikb-35-0917-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20350917
+DTEND;VALUE=DATE:20350918
+SUMMARY:RIKB 35 0917 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 17.9.2035 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Óverðtryggt ríkisbréf í IS
+ K\, fastir vextir 7\,00%. ISIN: IS0000035574. Greiðslufyrirkomulag fer ef
+ tir skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-
+ information-november-2026.pdf\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur 
+ þegar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmá
+ lum þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-riks-36-0815-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20360815
+DTEND;VALUE=DATE:20360816
+SUMMARY:RIKS 36 0815 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 15.8.2036 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Verðtryggt ríkisbréf í ISK\
+ , fastir vextir 3\,50%. ISIN: IS0000037729. Greiðslufyrirkomulag fer efti
+ r skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-in
+ formation-november-2026.pdf\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur þe
+ gar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmálum
+  þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-riks-37-0115-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20370115
+DTEND;VALUE=DATE:20370116
+SUMMARY:RIKS 37 0115 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 15.1.2037 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Verðtryggt ríkisbréf í ISK\
+ , fastir vextir 1\,00%. ISIN: IS0000033793. Greiðslufyrirkomulag fer efti
+ r skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-in
+ formation-november-2026.pdf\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur þe
+ gar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmálum
+  þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-rikb-38-0215-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20380215
+DTEND;VALUE=DATE:20380216
+SUMMARY:RIKB 38 0215 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 15.2.2038 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Óverðtryggt ríkisbréf í IS
+ K\, fastir vextir 6\,50%. ISIN: IS0000037265. Greiðslufyrirkomulag fer ef
+ tir skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-
+ information-november-2026.pdf\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur 
+ þegar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmá
+ lum þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-riks-39-1115-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20391115
+DTEND;VALUE=DATE:20391116
+SUMMARY:RIKS 39 1115 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 15.11.2039 samkvæmt markaðsupplýsi
+ ngum Lánamála ríkisins (nóvember 2026). Verðtryggt ríkisbréf í ISK
+ \, fastir vextir 3\,50%. ISIN: IS0000037745. Greiðslufyrirkomulag fer eft
+ ir skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-i
+ nformation-november-2026.pdf\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur þe
+ gar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmálum
+  þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-riks-41-0815-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20410815
+DTEND;VALUE=DATE:20410816
+SUMMARY:RIKS 41 0815 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 15.8.2041 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Verðtryggt ríkisbréf í ISK\
+ , fastir vextir 3\,50%. ISIN: IS0000037760. Greiðslufyrirkomulag fer efti
+ r skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-in
+ formation-november-2026.pdf\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur þe
+ gar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmálum
+  þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-rikb-42-0217-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20420217
+DTEND;VALUE=DATE:20420218
+SUMMARY:RIKB 42 0217 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 17.2.2042 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Óverðtryggt ríkisbréf í IS
+ K\, fastir vextir 4\,50%. ISIN: IS0000033884. Greiðslufyrirkomulag fer ef
+ tir skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-
+ information-november-2026.pdf\n\n─────────────
+ ───\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur 
+ þegar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmá
+ lum þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-riks-44-1017-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20441017
+DTEND;VALUE=DATE:20441018
+SUMMARY:RIKS 44 1017 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 17.10.2044 samkvæmt markaðsupplýsi
+ ngum Lánamála ríkisins (nóvember 2026). Verðtryggt ríkisbréf í ISK
+ \, fastir vextir 3\,50%. ISIN: IS0000037778. Greiðslufyrirkomulag fer eft
+ ir skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-i
+ nformation-november-2026.pdf\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur þe
+ gar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmálum
+  þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-riks-47-1115-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20471115
+DTEND;VALUE=DATE:20471116
+SUMMARY:RIKS 47 1115 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 15.11.2047 samkvæmt markaðsupplýsi
+ ngum Lánamála ríkisins (nóvember 2026). Verðtryggt ríkisbréf í ISK
+ \, fastir vextir 3\,50%. ISIN: IS0000037786. Greiðslufyrirkomulag fer eft
+ ir skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-i
+ nformation-november-2026.pdf\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur þe
+ gar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmálum
+  þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gdm-riks-50-0915-maturity@fjarmal.island-dagatal
+DTSTAMP:20270101T144332Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20500915
+DTEND;VALUE=DATE:20500916
+SUMMARY:RIKS 50 0915 – Gjalddagi ríkisbréfs
+DESCRIPTION:Samningsbundinn gjalddagi 15.9.2050 samkvæmt markaðsupplýsin
+ gum Lánamála ríkisins (nóvember 2026). Verðtryggt ríkisbréf í ISK\
+ , fastir vextir 3\,50%. ISIN: IS0000037794. Greiðslufyrirkomulag fer efti
+ r skilmálum bréfsins.\nHeimild: https://lanamal.is/asset/14011/market-in
+ formation-november-2026.pdf\n\n──────────────
+ ──\nÚTSKÝRING – Hvað þýðir þetta?\nGjalddagi er sá dagur þe
+ gar höfuðstóll skuldabréfsins kemur til greiðslu samkvæmt skilmálum
+  þess\, ásamt öðrum greiðslum ef við á.
+URL:https://lanamal.is/asset/14011/market-information-november-2026.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
